@@ -31,6 +31,9 @@ THEMES = {
 }
 
 
+TEXT_EXT = ('.cfg', '.txt', '.md', '.ini', '.json', '.yml')  # written into the tars with LF, whatever the checkout has
+
+
 def asset_name(folder):
     return folder.replace(' ', '_') + '.tar'
 
@@ -48,7 +51,13 @@ def make_tar(folder_path, folder):
                 t.addfile(ti)
             else:
                 with open(path, 'rb') as f:
-                    t.addfile(ti, f)
+                    data = f.read()
+                # git stores the configs and texts with LF; a Windows checkout (core.autocrlf) hands them over with CRLF,
+                # which made another tar and another digest, so RIPPS2's THEMES page offered an update that was none
+                if path.lower().endswith(TEXT_EXT):
+                    data = data.replace(b'\r\n', b'\n')
+                ti.size = len(data)
+                t.addfile(ti, io.BytesIO(data))
         add(folder_path, folder)
         for dirpath, dirnames, filenames in os.walk(folder_path):
             dirnames.sort()
