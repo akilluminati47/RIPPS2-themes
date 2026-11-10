@@ -7,11 +7,13 @@ Port to a theme folder: NathanNeurotic (Ripto), 11/10/2026, from RiptOPL rebuild
 Ported with Berion's agreement and NathanNeurotic's.
 The images were made 8-bit palette PNGs with tools/png8.py, as this kit asks; most convert exactly, the busy
 spinner, disc and button glyphs lose a little (worst channel error 16 of 255, mean under 1).
-Font: PoeVeticaNew.ttf is POE Vetica New by Dan P. Lyons, copyright The Powerhouse of Entertainment, Inc. 2016;
-POE Vetica New is a registered trademark of The Powerhouse of Entertainment, Inc. It is the face RiptOPL embeds,
-shipped here unchanged so the theme reads as it does in RiptOPL.
-Sounds: sound/*.adp are RiptOPL's own eight sounds (audio/ in RiptOPL). Music: sound/bgm.ogg is the track RiptOPL's
-release ships beside the ELF (APP_RIPTOPL/bgm.ogg); its maker is not recorded in RiptOPL's history.
+Font: IstokWeb-Regular.ttf is Istok Web by Andrey V. Panov, under the SIL Open Font License 1.1 (IstokWeb-OFL.txt),
+shipped unchanged. RiptOPL's own face, POE Vetica New, is all rights reserved and is not shipped; Istok Web is
+the free face nearest it (RIPPS2-fonts carries it too).
+apps.png: the drive row with APPS lit (RiptOPL's app.png). On a PS2 drive app.png and APP.png are one file, so
+the row takes its own name and APP.png stays the APP badge.
+Sounds: sound/*.adp are RiptOPL's own eight sounds (audio/ in RiptOPL).
+No music: RiptOPL's bgm.ogg has no recorded maker, so it is left out until its source is known.
 
 Licence: the layout is RiptOPL's, under RiptOPL's Academic Free License 3.0 (AFL-3.0). The images are Berion's
 art as RiptOPL ships it in its Korium edition; credit Berion, KrahJohlito and Ripto when you share or change it.

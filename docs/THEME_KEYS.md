@@ -231,6 +231,17 @@ instead: one even tint over the whole panel.
 | `frame` | `0` / `1` (default 1) | 79 | The thin frame line. `0` for layers that are not panels. |
 | `tilt*` | | 70 | Right-stick tilt (below). |
 
+### `PSBBNFlow` (build 103)
+The covers fanned in perspective toward a focal cover, as in the PSBBN Definitive Project's Game Collection
+(RiptOPL's PSBBN Flow view). It takes Coverflow's keys (`default`, the overlays, `reflection`), and `x`, `y` place
+the focal cover's centre (default: 186 px in from the right, mid-height). Declare an `ItemsList` with `hidden=1`
+on the same page, as for Coverflow. Left / Right turn the fan.
+
+### `SaveIcon` (build 103)
+The chosen PS2 game's 3D save icon, from the game's own VMC or else a memory card, turning in the element's box
+(`x`, `y`, `width`, `height`; default 64 x 64, centred). It draws nothing while Settings > 3D Save Icons is off, on
+a row that is not a PS2 game, or when there is no save, so a theme can place it on every page.
+
 ### `Grid` (build 78)
 The game list as a page of covers in rows, backed by the cover art (`COV`).
 
