@@ -7,13 +7,29 @@
   "en": "0c45826c8579",
   "t": "## Bëje tënden"
  },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Vendose temën tënde në botim (dhe në faqen THEMES të çdo RIPPS2)"
+ },
  "1144ffa53adf": {
   "en": "1144ffa53adf",
   "t": "## Temat"
  },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: kutitë e Korium në një karusel, emri sipër. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: kopertinat e hapura në erashkë, në perspektivë, mbi një mjegullnajë. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: kuadri i PSBBN Flow me një listë dhe kopertinën e zgjedhur. |"
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** nis rrjetin dhe i pyet GitHub çfarë ka në [botimin rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) të këtij depoje."
+ },
  "1a94fa398820": {
   "en": "1a94fa398820",
   "t": "| `tools/png8.py` | E bën çdo imazh PNG me paletë 8-bitëshe: RIPPS2 i mban si tekstura 8-bitëshe, një të katërtën e VRAM-it. |"
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Zgjidhe te **Settings > Interface > Theme**."
  },
  "2652c582cb93": {
   "en": "2652c582cb93",
@@ -27,9 +43,25 @@
   "en": "3e0cae90dd36",
   "t": "| **Tingulli** | Një dosje `sound/` me cilëndo nga 15 ngjarjet (nisja, kursori, konfirmimi, hyrja dhe dalja e faqes, nisja e lojës, disku...) dhe `sound/bgm.ogg` për muzikën e vet. |"
  },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates** tregon sa tema ke (`2 themes installed`) para se të dalë në internet."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Bëj fork këtij depoje** dhe vendos temën tënde te `themes/thm_<Name>/`: `conf_theme.cfg`, imazhet, shkronjat dhe `sound/` opsional,\n   të gjitha në atë një dosje (PS2 lexon një dosje)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Ndiq [AGENTS.md](AGENTS.md)**: kokën e krijimit në krye të `conf_theme.cfg` (emri, krijuesi, datat e krijimit dhe përditësimit,\n   krijuesi i çdo burimi), fjalorin e çelësave, çdo PNG me paletë 8-bit (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
  "446021ba8a7b": {
   "en": "446021ba8a7b",
   "t": "| **RIPGRID** *(i integruar në RIPPS2 që nga build 91: zgjidhe te Cilësimet > Ndërfaqja > Tema)* | Ekrani i mjegulluar dhe shiriti anësor i Adapt me lojërat në një rrjetë kopertinash 4x2, në qendër; përzgjedhja merr frymë me një shkëlqim të butë dhe anon me levën e djathtë, lojërat pa kopertinë tregojnë numrin serial me shkronja pikselësh, dhe Rrethi ndërron burimet. Mbajtja e levës së djathtë për 0,42 s e kthen kutinë e zgjedhur në anën e pasme (build 97; mbetet e kthyer), faqet hyjnë e dalin me L2 / R2 ose në skajin e një rreshti, disku i lojës shfaqet kur nis, dhe emri i lojës së zgjedhur qëndron poshtë rrjetës me RIPPS2 Sleek Bold. Vjen brenda ELF-it, ndaj nuk është më në këtë paketë. | i integruar |"
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. Pasi të provohet dhe bashkohet, merr rreshtin e vet te `tools/make_release_assets.py`, `.tar`-i dhe rreshti i `themes.txt` shkojnë te\n   botimi rolling, GIF-i shkon te `media/themes` i RIPPS2, dhe faqja THEMES e RIPPS2 ia ofron të gjithëve. Krijuesi i saj përmendet te koka dhe te\n   [themes/README.md](themes/README.md)."
  },
  "4e08d416026d": {
   "en": "4e08d416026d",
@@ -47,6 +79,10 @@
   "en": "53285e51ab94",
   "t": "- **Mbaj SELECT për 4,2 sekonda** në listën e lojërave për të kaluar te tema tjetër (një shtypje e shkurtër ende e rifreskon listën)."
  },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Drejt në PS2: faqja THEMES (RIPPS2 build 162 e më vonë)"
+ },
  "619d902079f1": {
   "en": "619d902079f1",
   "t": "<h1 align=\"center\">Temat e RIPPS2</h1>"
@@ -54,6 +90,10 @@
  "679a2187fbce": {
   "en": "679a2187fbce",
   "t": "Çdo `conf_theme.cfg` këtu nis me kokën e krijimit (emri, autori, datat e krijimit dhe përditësimit, falënderime), pastaj **fjalorthin e çelësave** ([docs/key_glossary.cfg](docs/key_glossary.cfg): çdo çelës që mund të përdorë një temë, si komente), pastaj temën. Kopjoje fjalorthin në konfigurimin e temës sate që ta kesh pranë."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Pamjet e integruara të RiptOPL si dosje temash, dhe një paraqitje e dytë për secilën. Korium: lista mbi qymyr, loja e zgjedhur në kutinë e saj blu me diskun, disqet si një rresht ikonash të shndritshme. Korium Coverflow: të njëjtat kuti në Coverflow të RiptOPL (tre ose pesë, sipas Settings > Flow and Grid). PSBBN Flow: kopertinat e hapura në erashkë, në perspektivë, mbi një mjegullnajë, sipas Game Collection të PSBBN Definitive Project. PSBBN List: mjegullnaja e saj me një listë dhe kopertinën e zgjedhur. Të dyja temat PSBBN i mbajnë shiritat e zinj të kokës dhe të këshillave në çdo faqe, dhe faqja e tyre e informacionit është paraqitja e RIPFLOW midis tyre (stemat e RIPPS2, vlerësimi, dy pamje ekrani me radhë); emri i lojës së zgjedhur qëndron në qendër sipër në Roboto në të katër. Stemat e vetë Korium janë në dosje vlerash (`vmode/ntsc_Vmode.png` ...), ku RIPPS2 i kërkon për një temë dosjeje. Secila sjell imazhet e RiptOPL dhe tetë tinguj, shkronjat falas Istok Web në vend të shkronjave të vetë RiptOPL dhe një `CREDITS.txt`; kategoritë janë në menynë START (`category_layout=menu`). Kreditet: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` i PSBBN Flow) |"
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
@@ -67,9 +107,21 @@
   "en": "7051ebfe012c",
   "t": "| **Lëvizja** | Anim me levën e djathtë që lëviz një faqe të tërë si një fletë (ose një kopertinë), kalime mes listës dhe faqes së informacionit, imazhe që hyjnë butë, përshkrime që rrotullohen, shfaqje sllajdesh në faqen e informacionit, emri i burimit si njoftim. |"
  },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES** liston çdo temë atje me madhësinë dhe një përshkrim të shkurtër, secila **Current**, **Update** ose **Not installed**,\n   dhe poshtë tyre, **Added by hand**: temat në dosjen tënde `THM` që nuk janë në botim (të tuat, ose një temë RiptOPL që\n   e ke kopjuar), që t'i shohësh të gjitha në një vend."
+ },
  "731008b29b9b": {
   "en": "731008b29b9b",
   "t": "| **Pamja** | Panele xhami të mjegulluar mbi imazhin e çdo loje, një shtresë e mjegulluar në gjithë ekranin, shirita anësorë, xham i tejdukshëm, një **rrjetë** kopertinash, kutia e RIPPS2 me pasqyrim, pamje 4:3 në 16:9, sfonde të prera gjerë, kulla po ose jo. |"
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Hap një pull request** me emrin e temës, një përshkrim një rreshtësh për faqen THEMES, build-in e RIPPS2 ku e provove, dhe\n   një klip të shkurtër ose disa pamje ekrani në vetë pull request-in (fotot nuk ngarkohen në depo)."
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Shkarko temat](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; secila me `.tar` të vet, një botim, gjithmonë më i riu) | Adapt kërkon [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ose më të ri, pamjet e RiptOPL build 163 | **RIPGRID** dhe **RIPFLOW** janë të integruara në RIPPS2: s'ka çfarë të kopjosh | [RIPPS2](https://github.com/akilluminati47/RIPPS2), ndërfaqja e PS2 | trego temën tënde ose pyet për një në [temën e RIPPS2 në psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -86,6 +138,10 @@
  "8e9c8a7f0e1e": {
   "en": "8e9c8a7f0e1e",
   "t": "| **Adapt** / **Adapt Rx** | Adapt i akilluminati47 (RiptOPL): imazhi i çdo loje nën xham të mjegulluar (i zmadhuar, jo i tendosur, në 16:9) me shiritin anësor të Adapt si rrip i mjegulluar në të majtë, kopertina e lojës në kutinë e RIPPS2 me pasqyrimin e saj dhe disku në njërën anë, lista mbi xham të tejdukshëm në anën tjetër (Rx i ndërron vendet listës dhe kutisë dhe e vendos LAUNCH DISC në të djathtë të shiritit, mbi diskun e saj). Disku qëndron gjithmonë menjëherë poshtë LAUNCH DISC. Faqja e informacionit mbi xham të tejdukshëm me pamje 4:3, që anon me levën e djathtë si një fletë e vetme; kalime mes faqeve, Cilësimet mbi shtyllat, pa kulla në faqet e lojërave. Pa tinguj të vetët (që nga 12.10.2026): luajnë tingujt që ke nxjerrë në dosjen AUDIO. Emri i burimit shfaqet befas (që nga build 81 si njoftim: ALL GAMES, HDD GAMES...). Që nga botimi 113 tri kategoritë janë glife në shiritin anësor të mjegulluar (`category_layout=sidebar`, build 113): Majtas në listë hap sirtarin e secilës pranë saj. Që nga botimi 115 çdo temë është `conf_theme.cfg` dhe `SCR43.png` e vet. Kutia e listës tregon kopertinën, pastaj pjesën e pasme, me shkrirje; faqja e informacionit e vendos tekstin në anën e kundërt nga lista (Adapt djathtas, Adapt Rx majtas). | build 80 |"
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Kontrolloje**: `python3 tools/check_theme.py themes/thm_<Name>` pa gabime, pastaj ekzekutoje në PCSX2 (System > Start File,\n   RIPPS2.elf) ose në një PS2: pamja, lëvizja dhe zbehjet shfaqen vetëm atje."
  },
  "92c67cd0325f": {
   "en": "92c67cd0325f",
@@ -111,17 +167,45 @@
   "en": "ba4e6cde3c2e",
   "t": "| **Ngjyra** | Ngjyrat e temës dhe **Colors and More** e saj: tema e ngjyrave (RIPPS2, Ember, Blood, Ectoplasm, Amethyst, Bone), shiriti i kategorive, këshillat, glifet, rendi i kategorive. Fjalën e fundit e ka gjithmonë përdoruesi. |"
  },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "Botimi e mban çdo temë si `thm_<Name>.tar` të vetin plus `themes.txt` (një rresht për temë: skedari, dosja, emri, përshkrimi),\ndhe asgjë tjetër: për ta instaluar me dorë, shpaketo `.tar`-in e saj në dosjen tënde `THM`. Një temë në botim shfaqet te faqja THEMES e çdo RIPPS2\nnë kontrollin e radhës."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Pyetje ose një temë për ta treguar së pari: [Discord](https://discord.gg/Z7m9u5kby) ose\n[tema e RIPPS2 në psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 i instalon vetë këto tema përmes rrjetit, një nga një, pa PC dhe pa zip:"
+ },
  "cadea0c18980": {
   "en": "cadea0c18980",
   "t": "Instalimi: kopjo një dosje `thm_...` në një dosje `THM` në diskun tënd (USB, HDD, MMCE, kartë memorieje), si për çdo temë OPL, pastaj zgjidhe te Cilësimet > Ndërfaqja > Tema e RIPPS2, ose mbaj SELECT në listën e lojërave për 4,2 sekonda për të kaluar nëpër tema. RIPGRID dhe RIPFLOW janë tashmë aty."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: arti i çdo loje nën xham të mjegullt, lista në xham të pastër pranë tij. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt i pasqyruar, lista majtas dhe kutia djathtas. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(e integruar)*: lista e lojërave në xham mbi shtyllat. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
   "t": "| `tools/gen_adapt_family.py` | Shkruan Adapt dhe Adapt Rx nga një paraqitje, secilën me kokën dhe fjalorthin e vet (ndrysho këtë, jo `conf_theme.cfg` e tyre; vendos `EDITION_DATE` kur ndryshojnë). |"
  },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** e instalon atë temë në `THM` në diskun tënd. Vjen përmes HTTPS, kontrollohet me përmbledhjen SHA-256 të GitHub\n   dhe e zëvendëson dosjen e vjetër vetëm kur është e plotë, kështu një shkarkim i ndërprerë e mban temën që kishe."
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Krijuesit e temave janë të mirëpritur, përfshirë ata të RiptOPL: një temë RiptOPL punon tashmë në motorin e RIPPS2, dhe\n[THEME_KEYS.md](docs/THEME_KEYS.md) shton çfarë tjetër mund të bëjë RIPPS2."
+ },
  "e5e575c74786": {
   "en": "e5e575c74786",
   "t": "| | Çfarë mund të bëjë një temë |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(e integruar)*: lojërat si një rrjedhë kopertinash. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(e integruar)*: lojërat si një rrjetë pllakash mbi artin e lojës së zgjedhur. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium i RiptOPL: lista mbi qymyr, loja e zgjedhur në kutinë e saj me diskun. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

@@ -63,7 +63,60 @@ ELF를 다시 빌드할 필요가 없습니다. 빌드를 믿고, 테마를 입�
 </p>
 <p align="center"><sub>사람과 코딩 에이전트 모두를 위해 썼습니다: <a href="AGENTS.md">AGENTS.md</a>에 규칙이 있고(<code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>.github/copilot-instructions.md</code>가 이를 가리킵니다), <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a>에 엔진이 하는 모든 일이 있으며, 도구가 테마를 PS2에 닿기 전에 검사합니다.</sub></p>
 
-> **[테마 다운로드](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; 에디션 136, 2026/11/03: 사이드바에서는 소스 이름을 목록 위에도, 카테고리가 위에 있을 때는 Pop In만; 테마마다 `conf_theme.cfg`와 `SCR43.png` 두 파일, 나머지는 모두 RIPPS2 자체의 것; 릴리스는 하나, 항상 최신) | [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 이상 필요(내장 글꼴, 배지, 케이스, 대기 표시 때문) | **RIPGRID**와 **RIPFLOW**는 RIPPS2에 내장: 복사할 것 없음 | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2 프런트엔드 | 테마를 보여 주거나 질문하려면 [psx-place의 RIPPS2 스레드](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)로
+> **[테마 다운로드](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; 각각 별도의 `.tar`, 릴리스는 하나, 항상 최신) | Adapt는 [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 이상이, RiptOPL 룩은 build 163이 필요 | **RIPGRID**와 **RIPFLOW**는 RIPPS2에 내장: 복사할 것 없음 | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2 프런트엔드 | 내 테마를 보여 주거나 궁금한 점은 [psx-place의 RIPPS2 글](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)에 남기세요
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## PS2에서 바로: THEMES 페이지 (RIPPS2 build 162 이상)
+
+RIPPS2는 이 테마들을 네트워크로 직접, 하나씩 설치합니다. PC도 zip도 필요 없습니다:
+
+1. **STATUS > Downloads and Updates**는 온라인에 접속하기 전에 설치된 테마 수 (`2 themes installed`)를 보여 줍니다.
+2. **CHECK FOR UPDATES**는 네트워크를 시작하고 이 저장소의 [rolling 릴리스](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling)에 무엇이 있는지 GitHub에 묻습니다.
+3. **THEMES**는 그곳의 모든 테마를 크기와 짧은 설명과 함께 보여 주며, 각각 **Current**, **Update**, **Not installed** 중 하나입니다.
+   그 아래 **Added by hand**에는 릴리스에 없는 `THM` 폴더의 테마 (직접 만든 것이나 복사해 온 RiptOPL 테마)가 나오므로,
+   가진 것을 한곳에서 모두 볼 수 있습니다.
+4. **Cross**는 그 테마 하나를 드라이브의 `THM`에 설치합니다. HTTPS로 받아 GitHub의 SHA-256 다이제스트로 확인하고,
+   완전할 때만 이전 폴더를 교체하므로 다운로드가 끊겨도 가지고 있던 테마는 유지됩니다.
+5. **Settings > Interface > Theme**에서 선택하세요.
+
+릴리스에는 각 테마가 별도의 `thm_<Name>.tar`로, 그리고 `themes.txt` (테마당 한 줄: 파일, 폴더, 이름, 설명)만 들어 있습니다.
+수동으로 설치하려면 `.tar`를 `THM` 폴더에 풀면 됩니다. 릴리스에 있는 테마는 다음 확인 때 모든 RIPPS2의
+THEMES 페이지에 나타납니다.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: 각 게임의 아트가 젖빛 유리 아래에, 목록은 그 옆 투명 유리 위에. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt를 좌우 반전한 것: 목록은 왼쪽, 케이스는 오른쪽. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(내장)*: 기둥 위 유리에 놓인 게임 목록. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(내장)*: 게임을 커버의 흐름으로 표시. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(내장)*: 선택한 게임의 아트 위에 게임을 타일 격자로 표시. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: RiptOPL의 Korium: 목록은 숯색 위에, 선택한 게임은 디스크가 든 케이스 안에. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: Korium의 케이스를 회전목마로, 이름은 위에. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: 커버를 성운 위에 원근감 있게 부채꼴로 펼친 모습. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: PSBBN Flow의 틀에 목록과 선택한 커버. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## 내 테마를 릴리스에 올리기 (모든 RIPPS2의 THEMES 페이지에도)
+
+테마 제작자는 누구나 환영하며 RiptOPL 테마 제작자도 마찬가지입니다. RiptOPL 테마는 이미 RIPPS2 엔진에서 돌아가고,
+[THEME_KEYS.md](docs/THEME_KEYS.md)에는 RIPPS2가 그 위에 더 할 수 있는 것이 정리되어 있습니다.
+
+1. **이 저장소를 fork**하고 테마를 `themes/thm_<Name>/`에 넣으세요: `conf_theme.cfg`, 이미지, 글꼴, 선택 사항인 `sound/`을
+   모두 그 한 폴더에 (PS2는 폴더 하나를 읽습니다).
+2. **[AGENTS.md](AGENTS.md)를 따르세요**: `conf_theme.cfg` 맨 위의 생성 헤더 (이름, 제작자, 생성일과 수정일,
+   모든 에셋의 제작자), 키 용어집, 모든 PNG는 8비트 팔레트로 (`python3 tools/png8.py themes/thm_<Name>`).
+3. **확인하세요**: `python3 tools/check_theme.py themes/thm_<Name>`가 오류 없이 끝나야 하고, 이어서 PCSX2 (System > Start File,
+   RIPPS2.elf)나 PS2에서 실행해 보세요. 레이아웃, 움직임, 페이드는 거기서만 보입니다.
+4. **pull request를 여세요**: 테마 이름, THEMES 페이지용 한 줄 설명, 테스트한 RIPPS2 build, 그리고
+   짧은 클립이나 스크린샷 몇 장을 pull request 안에 넣습니다 (그림은 저장소에 커밋하지 않습니다).
+5. 테스트를 마치고 병합되면 `tools/make_release_assets.py`에 한 줄이 추가되고, `.tar`와 `themes.txt` 줄이
+   rolling 릴리스에 올라가며, GIF는 RIPPS2의 `media/themes`로 들어가고, RIPPS2의 THEMES 페이지가 모두에게 제공합니다. 제작자는 헤더와
+   [themes/README.md](themes/README.md)에 표기됩니다.
+
+질문이나 먼저 보여 주고 싶은 테마는 [Discord](https://discord.gg/Z7m9u5kby) 또는
+[psx-place의 RIPPS2 글](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)로.
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ ELF를 다시 빌드할 필요가 없습니다. 빌드를 믿고, 테마를 입�
 | 테마 | 모습 | 필요한 RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | akilluminati47의 Adapt(RiptOPL): 각 게임의 아트를 반투명 유리 아래에(16:9에서 늘리지 않고 확대), 왼쪽에 Adapt의 사이드바를 반투명 띠로, 한쪽에는 반사가 있는 RIPPS2 케이스 속 게임 표지와 디스크, 다른 쪽에는 투명 유리 위의 목록(Rx는 목록과 케이스를 바꾸고 LAUNCH DISC를 바 오른쪽, 디스크 위에 둡니다). 디스크는 항상 LAUNCH DISC 바로 아래에 있습니다. 정보 페이지는 4:3 스크린샷이 있는 투명 유리이며 오른쪽 스틱으로 한 장처럼 기울어집니다. 페이지 전환, 기둥 위의 설정, 게임 페이지에는 타워 없음. 자체 사운드 없음(2026/10/12부터): AUDIO 폴더에 립한 소리가 납니다. 소스 이름이 튀어나옵니다(build 81부터 토스트로: ALL GAMES, HDD GAMES...). 에디션 113부터 세 카테고리는 반투명 사이드바의 글리프입니다(`category_layout=sidebar`, build 113): 목록에서 왼쪽을 누르면 각 카테고리의 서랍이 옆에 열립니다. 에디션 115부터 각 테마는 자기 `conf_theme.cfg`와 `SCR43.png`뿐입니다. 목록의 케이스는 앞표지, 다음 뒤표지를 크로스페이드로 보여 주고, 정보 페이지는 텍스트를 목록 반대편에 둡니다(Adapt는 오른쪽, Adapt Rx는 왼쪽). | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | RiptOPL 내장 룩을 테마 폴더로 만든 것이며, 각각 두 번째 레이아웃이 있습니다. Korium: 목록은 숯색 위에, 선택한 게임은 디스크가 든 파란 케이스 안에, 드라이브는 반짝이는 아이콘 한 줄로. Korium Coverflow: 같은 케이스를 RiptOPL의 Coverflow에 (Settings > Flow and Grid 설정에 따라 세 개 또는 다섯 개). PSBBN Flow: PSBBN Definitive Project의 Game Collection을 본떠, 커버를 성운 위에 원근감 있게 부채꼴로 펼친 모습. PSBBN List: 같은 성운에 목록과 선택한 커버. 두 PSBBN 테마는 모든 페이지에서 검은 헤더와 힌트 띠를 유지하고, 정보 페이지는 그 사이에 RIPFLOW 레이아웃을 둡니다 (RIPPS2 배지, 평점, 스크린샷 두 장이 번갈아). 선택한 게임 이름은 네 테마 모두 위쪽 가운데에 Roboto로 표시됩니다. Korium 자체 배지는 값 폴더 (`vmode/ntsc_Vmode.png` ...)에 있으며, RIPPS2는 폴더 테마용으로 그곳을 찾습니다. 각각 RiptOPL의 그림과 소리 여덟 개, RiptOPL 고유 글꼴 대신 무료 Istok Web, 그리고 `CREDITS.txt`를 담고 있습니다. 카테고리는 START 메뉴에 있습니다 (`category_layout=menu`). 크레딧: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (PSBBN Flow의 `type=PSBBNFlow`) |
 | **RIPGRID** *(build 91부터 RIPPS2에 내장: 설정 > 인터페이스 > 테마에서 선택)* | Adapt의 반투명 화면과 사이드바에 게임을 가운데 정렬한 4x2 표지 격자로; 선택 항목은 은은한 빛으로 숨 쉬고 오른쪽 스틱으로 기울며, 표지가 없는 게임은 시리얼을 픽셀 글자로 보여 주고, 동그라미로 소스를 바꿉니다. 오른쪽 스틱을 0.42초 유지하면 고른 케이스가 뒤표지로 뒤집히고(build 97; 그대로 유지), 페이지는 L2 / R2나 줄 끝에서 들어오고 나가며, 실행할 때 게임 디스크가 튀어나오고, 고른 게임의 이름은 격자 아래 RIPPS2 Sleek Bold로 표시됩니다. ELF 안에 들어 있어서 이 팩에는 더 이상 없습니다. | 내장 |
 
 설치: `thm_...` 폴더를 드라이브(USB, HDD, MMCE, 메모리 카드)의 `THM` 폴더에 복사한 뒤(여느 OPL 테마처럼), RIPPS2의 설정 > 인터페이스 > 테마에서 고르거나, 게임 목록에서 SELECT를 4.2초 누르고 있으면 테마를 차례로 바꿉니다. RIPGRID와 RIPFLOW는 이미 들어 있습니다.

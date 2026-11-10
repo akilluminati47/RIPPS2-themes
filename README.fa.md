@@ -65,7 +65,60 @@
 </p>
 <p align="center"><sub>هم برای آدم‌ها نوشته شده و هم برای عامل‌های برنامه‌نویسی: <a href="AGENTS.md">AGENTS.md</a> قوانین را دارد (<code>CLAUDE.md</code>، <code>GEMINI.md</code> و <code>.github/copilot-instructions.md</code> به آن ارجاع می‌دهند)، <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> هر کاری که موتور می‌کند، و ابزارها پوسته را پیش از رسیدن به PS2 بررسی می‌کنند.</sub></p>
 
-> **[پوسته‌ها را دانلود کنید](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt و Adapt Rx؛ نسخهٔ ۱۳۶، ۰۳/۱۱/۲۰۲۶: نام منبع بالای فهرست با نوار کناری، و فقط Pop In وقتی دسته‌ها در بالا هستند؛ دو فایل برای هر پوسته، `conf_theme.cfg` و `SCR43.png`، بقیه از خود RIPPS2 است؛ یک انتشار، همیشه تازه‌ترین) | به [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) یا تازه‌تر نیاز دارد (قلم درونی، نشان‌ها، جعبه و نشانهٔ انتظارش) | **RIPGRID** و **RIPFLOW** درون RIPPS2 هستند: چیزی برای کپی نیست | [RIPPS2](https://github.com/akilluminati47/RIPPS2)، فرانت‌اند PS2 | پوسته‌تان را نشان دهید یا دربارهٔ یکی بپرسید در [رشتهٔ RIPPS2 در psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[تم‌ها را دانلود کنید](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt، Adapt Rx، Korium، Korium Coverflow، PSBBN Flow، PSBBN List؛ هرکدام `.tar` جداگانه، یک انتشار، همیشه جدیدترین) | Adapt به [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) یا بالاتر نیاز دارد، ظاهرهای RiptOPL به build 163 | **RIPGRID** و **RIPFLOW** در RIPPS2 داخلی هستند: چیزی برای کپی نیست | [RIPPS2](https://github.com/akilluminati47/RIPPS2)، رابط PS2 | تم خود را نشان بدهید یا دربارهٔ یکی در [تاپیک RIPPS2 در psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) بپرسید
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## مستقیم روی PS2: صفحهٔ THEMES (RIPPS2 build 162 و بالاتر)
+
+RIPPS2 این تم‌ها را خودش از راه شبکه نصب می‌کند، یکی‌یکی، بدون کامپیوتر و بدون zip:
+
+1. **STATUS > Downloads and Updates** پیش از آنکه به اینترنت وصل شود نشان می‌دهد چند تم دارید (`2 themes installed`).
+2. **CHECK FOR UPDATES** شبکه را راه می‌اندازد و از GitHub می‌پرسد در [انتشار rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) این مخزن چه چیزی هست.
+3. **THEMES** هر تم آنجا را با اندازه و توضیحی کوتاه فهرست می‌کند، هرکدام **Current** یا **Update** یا **Not installed**،
+   و زیر آن‌ها **Added by hand**: تم‌های پوشهٔ `THM` شما که در انتشار نیستند (مال خودتان، یا تم RiptOPL که
+   کپی کرده‌اید)، تا همهٔ چیزهایی که دارید را در یک جا ببینید.
+4. **Cross** همان یک تم را در `THM` روی درایو شما نصب می‌کند. از راه HTTPS می‌آید، با چکیدهٔ SHA-256 گیت‌هاب بررسی می‌شود
+   و پوشهٔ قدیمی را فقط وقتی کامل شد جایگزین می‌کند، پس دانلود نیمه‌کاره تمی را که داشتید نگه می‌دارد.
+5. آن را در **Settings > Interface > Theme** انتخاب کنید.
+
+انتشار هر تم را به‌صورت `thm_<Name>.tar` جداگانه به‌علاوهٔ `themes.txt` دارد (هر تم یک خط: فایل، پوشه، نام، توضیح)،
+و چیز دیگری نیست: برای نصب دستی، `.tar` آن را در پوشهٔ `THM` باز کنید. تمی که در انتشار باشد در صفحهٔ THEMES هر RIPPS2
+بار بعد که بررسی کند دیده می‌شود.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: تصویر هر بازی زیر شیشهٔ مات، فهرست روی شیشهٔ شفاف کنارش. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt آینه‌ای: فهرست در چپ و قاب در راست. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(داخلی)*: فهرست بازی‌ها در شیشه روی ستون‌ها. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(داخلی)*: بازی‌ها به‌صورت جریانی از جلدها. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(داخلی)*: بازی‌ها به‌صورت شبکه‌ای از کاشی‌ها روی تصویر بازی انتخاب‌شده. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: Korium از RiptOPL: فهرست روی رنگ زغالی، بازی انتخاب‌شده در قاب خود با دیسک. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: قاب‌های Korium در یک چرخ‌وفلک، نام بالا. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: جلدها در پرسپکتیو مثل بادبزن روی یک سحابی باز شده‌اند. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: چارچوب PSBBN Flow با یک فهرست و جلد انتخاب‌شده. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## تم خود را در انتشار بگذارید (و در صفحهٔ THEMES هر RIPPS2)
+
+سازندگان تم خوش‌آمدند، از جمله سازندگان تم RiptOPL: تم RiptOPL از قبل روی موتور RIPPS2 اجرا می‌شود و
+[THEME_KEYS.md](docs/THEME_KEYS.md) آنچه RIPPS2 افزون بر آن می‌تواند را اضافه می‌کند.
+
+1. **این مخزن را fork کنید** و تم خود را در `themes/thm_<Name>/` بگذارید: `conf_theme.cfg`، تصاویر، فونت‌ها و `sound/` اختیاری،
+   همه در همان یک پوشه (PS2 یک پوشه می‌خواند).
+2. **از [AGENTS.md](AGENTS.md) پیروی کنید**: سرآیند ساخت در بالای `conf_theme.cfg` (نام، سازنده، تاریخ ساخت و به‌روزرسانی،
+   سازندهٔ هر فایل)، واژه‌نامهٔ کلیدها، هر PNG با پالت ۸ بیتی (`python3 tools/png8.py themes/thm_<Name>`).
+3. **بررسی کنید**: `python3 tools/check_theme.py themes/thm_<Name>` بدون خطا، سپس در PCSX2 (System > Start File،
+   RIPPS2.elf) یا روی یک PS2 اجرا کنید: چیدمان، حرکت و محوشدن‌ها فقط آنجا دیده می‌شوند.
+4. **یک pull request باز کنید** با نام تم، توضیحی یک‌خطی برای صفحهٔ THEMES، build از RIPPS2 که روی آن آزمودید، و
+   یک کلیپ کوتاه یا چند اسکرین‌شات در خود pull request (تصاویر در مخزن commit نمی‌شوند).
+5. پس از آزمایش و ادغام، خطی در `tools/make_release_assets.py` می‌گیرد، فایل `.tar` و خط `themes.txt` آن به
+   انتشار rolling می‌روند، GIF آن در `media/themes` در RIPPS2 قرار می‌گیرد و صفحهٔ THEMES در RIPPS2 آن را به همه عرضه می‌کند. سازنده‌اش در سرآیند و در
+   [themes/README.md](themes/README.md) نام برده می‌شود.
+
+پرسش یا تمی که می‌خواهید اول نشان دهید: [Discord](https://discord.gg/Z7m9u5kby) یا
+[تاپیک RIPPS2 در psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/).
 
 <a id="the-themes"></a>
 
@@ -74,6 +127,7 @@
 | پوسته | ظاهر | RIPPS2 لازم |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | Adapt ساختهٔ akilluminati47 ‏(RiptOPL): تصویر هر بازی زیر شیشهٔ مات (بزرگ‌شده، نه کشیده، در 16:9) با نوار کناری Adapt به‌صورت باریکه‌ای مات در چپ، جلد بازی در جعبهٔ RIPPS2 با بازتابش و دیسک در یک سو، و فهرست روی شیشهٔ شفاف در سوی دیگر (Rx جای فهرست و جعبه را عوض می‌کند و LAUNCH DISC را سمت راست نوار، بالای دیسکش، می‌گذارد). دیسک همیشه درست زیر LAUNCH DISC است. صفحهٔ اطلاعات روی شیشهٔ شفاف با تصویرهای 4:3، که با استیک راست مثل یک برگ کج می‌شود؛ گذار میان صفحه‌ها، تنظیمات بالای ستون‌ها، بی‌برج در صفحه‌های بازی. صدای خودش را ندارد (از ۱۲/۱۰/۲۰۲۶): صداهایی که در پوشهٔ AUDIO استخراج کرده‌اید پخش می‌شوند. نام منبع ناگهان ظاهر می‌شود (از بیلد ۸۱ به‌صورت اعلان: ALL GAMES، HDD GAMES...). از نسخهٔ ۱۱۳ سه دسته نشانه‌هایی در نوار کناری مات‌اند (`category_layout=sidebar`، بیلد ۱۱۳): چپ روی فهرست کشوی هر کدام را کنارش باز می‌کند. از نسخهٔ ۱۱۵ هر پوسته همان `conf_theme.cfg` و `SCR43.png` خودش است. جعبهٔ فهرست جلد رو و سپس پشت را با محوشدن نشان می‌دهد؛ صفحهٔ اطلاعات متنش را در سوی مقابل فهرست می‌گذارد (Adapt راست، Adapt Rx چپ). | بیلد ۸۰ |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | ظاهرهای داخلی RiptOPL به‌صورت پوشهٔ تم، و چیدمان دومی برای هرکدام. Korium: فهرست روی رنگ زغالی، بازی انتخاب‌شده در قاب آبی خود با دیسک، درایوها به‌صورت ردیفی از آیکون‌های براق. Korium Coverflow: همان قاب‌ها در Coverflow مخصوص RiptOPL (سه یا پنج، طبق Settings > Flow and Grid). PSBBN Flow: جلدها در پرسپکتیو مثل بادبزن روی یک سحابی باز شده‌اند، به‌پیروی از Game Collection در PSBBN Definitive Project. PSBBN List: همان سحابی با یک فهرست و جلد انتخاب‌شده. هر دو تم PSBBN نوارهای سیاه سرآیند و راهنما را در هر صفحه نگه می‌دارند و صفحهٔ اطلاعات آن‌ها چیدمان RIPFLOW میان آن دو است (نشان‌های RIPPS2، امتیاز، دو اسکرین‌شات به‌نوبت)؛ نام بازی انتخاب‌شده در هر چهار تم وسط بالا با فونت Roboto قرار می‌گیرد. نشان‌های خود Korium در پوشه‌های مقدار هستند (`vmode/ntsc_Vmode.png` ...)، جایی که RIPPS2 برای تم پوشه‌ای دنبالشان می‌گردد. هرکدام تصاویر RiptOPL و هشت صدا، فونت رایگان Istok Web به‌جای فونت خود RiptOPL و یک `CREDITS.txt` دارد؛ دسته‌ها در منوی START هستند (`category_layout=menu`). سپاس: Berion، KrahJohlito، Ripto، darkladark، CosmicScale. | build 103 (`type=PSBBNFlow` در PSBBN Flow) |
 | **RIPGRID** *(از بیلد ۹۱ درون RIPPS2: از تنظیمات > رابط > پوسته انتخابش کنید)* | صفحهٔ مات و نوار کناری Adapt با بازی‌ها در شبکهٔ جلدهای ۴x۲ در میانه؛ گزینهٔ انتخاب‌شده با درخششی نرم نفس می‌کشد و با استیک راست کج می‌شود، بازی‌های بی‌جلد شمارهٔ سریالشان را با حروف پیکسلی نشان می‌دهند، و دایره میان منبع‌ها می‌گردد. نگه‌داشتن استیک راست به مدت ۰٫۴۲ ثانیه جعبهٔ انتخاب‌شده را به پشت جلدش برمی‌گرداند (بیلد ۹۷؛ همان‌طور می‌ماند)، صفحه‌ها با L2 / R2 یا در لبهٔ یک ردیف وارد و خارج می‌شوند، دیسک بازی هنگام اجرا ظاهر می‌شود، و نام بازی انتخاب‌شده زیر شبکه با قلم RIPPS2 Sleek Bold می‌آید. درون ELF است، پس دیگر در این بسته نیست. | درونی |
 
 نصب: یک پوشهٔ `thm_...` را در یک پوشهٔ `THM` روی درایوتان (USB، HDD، MMCE، کارت حافظه) کپی کنید، مثل هر پوستهٔ OPL، سپس آن را از تنظیمات > رابط > پوسته در RIPPS2 انتخاب کنید، یا SELECT را روی فهرست بازی‌ها ۴٫۲ ثانیه نگه دارید تا میان پوسته‌ها بگردید. RIPGRID و RIPFLOW از پیش آن‌جا هستند.

@@ -134,5 +134,89 @@
  "f81bd15c8d50": {
   "en": "f81bd15c8d50",
   "t": "| [docs/key_glossary.cfg](docs/key_glossary.cfg) | Всеки ключ на една страница, като коментари `#`: речникът в началото на всеки `conf_theme.cfg` тук. |"
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Изтеглете темите](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; всяка в свой `.tar`, едно издание, винаги най-новото) | Adapt изисква [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) или по-нов, RiptOPL изгледите build 163 | **RIPGRID** и **RIPFLOW** са вградени в RIPPS2: няма какво да копирате | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end за PS2 | покажете темата си или попитайте за някоя в [темата за RIPPS2 в psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+ },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Направо на PS2: страницата THEMES (RIPPS2 build 162 и по-нов)"
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 сам инсталира тези теми по мрежата, една по една, без компютър и без zip:"
+ },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates** показва колко теми имате (`2 themes installed`), преди нещо да излезе в мрежата."
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** стартира мрежата и пита GitHub какво има в [rolling изданието](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) на това хранилище."
+ },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES** изброява всяка тема оттам с размер и кратко описание, всяка като **Current**, **Update** или **Not installed**,\n   а под тях **Added by hand**: темите във вашата папка `THM`, които не са в изданието (ваши или RiptOPL тема, която\n   сте копирали), за да виждате всичко, което имате, на едно място."
+ },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** инсталира тази тема в `THM` на вашия диск. Идва по HTTPS, проверява се със SHA-256 сумата от GitHub\n   и заменя старата папка едва когато е цялата, така че прекъснато изтегляне запазва темата, която сте имали."
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Изберете я от **Settings > Interface > Theme**."
+ },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "Изданието носи всяка тема като свой `thm_<Name>.tar` плюс `themes.txt` (един ред на тема: файл, папка, име, описание),\nи нищо друго: за ръчна инсталация разархивирайте нейния `.tar` във вашата папка `THM`. Тема в изданието се появява на страницата THEMES на всеки RIPPS2 при\nследващата проверка."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: изображението на всяка игра под матово стъкло, списъкът на прозрачно стъкло отстрани. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt огледално, списъкът вляво и кутията вдясно. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(вградена)*: списъкът с игри в стъкло пред колоните. |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(вградена)*: игрите като поток от корици. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(вградена)*: игрите като мрежа от плочки върху изображението на избраната игра.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium на RiptOPL: списъкът върху антрацит, избраната игра в своята кутия с диска. |"
+ },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: кутиите на Korium във въртележка, името отгоре. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: кориците на ветрило в перспектива над мъглявина. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: рамката на PSBBN Flow със списък и избраната корица. |"
+ },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Качете темата си в изданието (и на страницата THEMES на всеки RIPPS2)"
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Създателите на теми са добре дошли, и тези за RiptOPL: тема за RiptOPL вече работи на двигателя на RIPPS2, а\n[THEME_KEYS.md](docs/THEME_KEYS.md) добавя какво още може RIPPS2."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Направете fork на това хранилище** и сложете темата си в `themes/thm_<Name>/`: нейния `conf_theme.cfg`, изображения, шрифтове и по желание `sound/`,\n   всичко в тази една папка (PS2 чете една папка)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Следвайте [AGENTS.md](AGENTS.md)**: заглавната част за създаването най-горе в `conf_theme.cfg` (име, автор, дати на създаване и\n   обновяване, авторът на всеки ресурс), речника на ключовете, всеки PNG с 8-битова палитра (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Проверете я**: `python3 tools/check_theme.py themes/thm_<Name>` без грешки, после я пуснете в PCSX2 (System > Start File,\n   RIPPS2.elf) или на PS2: разположението, движението и избледняването се виждат само там."
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Отворете pull request** с името на темата, едноредово описание за страницата THEMES, build на RIPPS2, на който сте тествали, и\n   кратък клип или няколко снимки на екрана в самия pull request (изображенията не се commit-ват в хранилището)."
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. След като бъде тествана и слята, получава свой ред в `tools/make_release_assets.py`, нейният `.tar` и редът ѝ в `themes.txt` отиват в\n   rolling изданието, нейният GIF отива в `media/themes` на RIPPS2, а страницата THEMES на RIPPS2 я предлага на всички. Авторът е посочен в заглавната част и в\n   [themes/README.md](themes/README.md)."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Въпроси или тема, която искате да покажете първа: [Discord](https://discord.gg/Z7m9u5kby) или\n[темата за RIPPS2 в psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Вградените изгледи на RiptOPL като папки с теми, всеки с второ разположение. Korium: списъкът върху антрацит, избраната игра в синята си кутия с диска, устройствата като ред лъскави икони. Korium Coverflow: същите кутии в Coverflow на RiptOPL (три или пет, според Settings > Flow and Grid). PSBBN Flow: кориците на ветрило в перспектива над мъглявина, по Game Collection на PSBBN Definitive Project. PSBBN List: неговата мъглявина със списък и избраната корица. И двете PSBBN теми запазват черните ленти за заглавие и подсказки на всяка страница, а информационната им страница е разположението на RIPFLOW между тях (значките на RIPPS2, оценката, две снимки на екрана последователно); името на избраната игра стои центрирано отгоре с Roboto и при четирите. Собствените значки на Korium са в папки със стойности (`vmode/ntsc_Vmode.png` ...), където RIPPS2 ги търси при тема-папка. Всяка носи изображенията и осемте звука на RiptOPL, свободния Istok Web вместо собствения шрифт на RiptOPL и `CREDITS.txt`; категориите са в менюто START (`category_layout=menu`). Благодарности: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` на PSBBN Flow) |"
  }
 }

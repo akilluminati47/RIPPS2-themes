@@ -134,5 +134,89 @@
  "f81bd15c8d50": {
   "en": "f81bd15c8d50",
   "t": "| [docs/key_glossary.cfg](docs/key_glossary.cfg) | Každý klíč na jedné stránce, jako komentáře `#`: slovníček na začátku každého `conf_theme.cfg` zde. |"
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Stáhnout motivy](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; každý ve vlastním `.tar`, jedno vydání, vždy nejnovější) | Adapt vyžaduje [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) nebo novější, vzhledy RiptOPL build 163 | **RIPGRID** a **RIPFLOW** jsou součástí RIPPS2: není co kopírovat | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end pro PS2 | ukaž svůj motiv nebo se zeptej na nějaký ve [vlákně RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+ },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Rovnou na PS2: stránka THEMES (RIPPS2 build 162 a novější)"
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 tyto motivy instaluje samo přes síť, jeden po druhém, bez počítače a bez zipu:"
+ },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates** ukáže, kolik motivů máš (`2 themes installed`), než se cokoli připojí."
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** spustí síť a zeptá se GitHubu, co je v [rolling vydání](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) tohoto repozitáře."
+ },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES** vypíše každý motiv odtud s velikostí a krátkým popisem, každý jako **Current**, **Update** nebo **Not installed**,\n   a pod nimi **Added by hand**: motivy ve tvé složce `THM`, které ve vydání nejsou (tvoje, nebo motiv RiptOPL, který jsi\n   zkopíroval), takže vidíš vše, co máš, na jednom místě."
+ },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** nainstaluje ten jeden motiv do `THM` na tvém disku. Přijde přes HTTPS, ověří se proti otisku SHA-256 z GitHubu\n   a starou složku nahradí, až když je celý, takže přerušené stahování ponechá motiv, který jsi měl."
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Vyber ho v **Settings > Interface > Theme**."
+ },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "Vydání obsahuje každý motiv jako vlastní `thm_<Name>.tar` plus `themes.txt` (jeden řádek na motiv: soubor, složka, název, popis),\na nic jiného: chceš-li jeden nainstalovat ručně, rozbal jeho `.tar` do své složky `THM`. Motiv ve vydání se objeví na stránce THEMES každého RIPPS2 při\ndalší kontrole."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: obrázek každé hry pod mléčným sklem, vedle seznam na čirém skle. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt zrcadlově, seznam vlevo a krabice vpravo. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(vestavěný)*: seznam her ve skle nad pilíři. |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(vestavěný)*: hry jako proud obalů. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(vestavěný)*: hry jako mřížka dlaždic nad obrázkem vybrané hry.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium z RiptOPL: seznam na antracitu, vybraná hra ve své krabici s diskem. |"
+ },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: krabice Korium v karuselu, název nahoře. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: obaly rozložené do vějíře v perspektivě nad mlhovinou. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: rámec PSBBN Flow se seznamem a vybraným obalem. |"
+ },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Dostaň svůj motiv do vydání (a na stránku THEMES každého RIPPS2)"
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Tvůrci motivů jsou vítáni, včetně tvůrců pro RiptOPL: motiv RiptOPL už běží na enginu RIPPS2 a\n[THEME_KEYS.md](docs/THEME_KEYS.md) přidává, co RIPPS2 umí navíc."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Udělej fork tohoto repozitáře** a dej svůj motiv do `themes/thm_<Name>/`: jeho `conf_theme.cfg`, obrázky, písma a volitelný `sound/`,\n   vše v té jedné složce (PS2 čte jednu složku)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Řiď se [AGENTS.md](AGENTS.md)**: záhlaví o vzniku na začátku `conf_theme.cfg` (název, autor, data vzniku a\n   aktualizace, autor každého prvku), slovník klíčů, každé PNG s 8bitovou paletou (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Zkontroluj ho**: `python3 tools/check_theme.py themes/thm_<Name>` bez chyb, pak ho spusť v PCSX2 (System > Start File,\n   RIPPS2.elf) nebo na PS2: rozvržení, pohyb a prolínání uvidíš jen tam."
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Otevři pull request** s názvem motivu, jednořádkovým popisem pro stránku THEMES, buildem RIPPS2, na kterém jsi testoval, a\n   krátkým klipem nebo pár snímky obrazovky přímo v pull requestu (obrázky se do repozitáře necommitují)."
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. Po otestování a sloučení dostane svůj řádek v `tools/make_release_assets.py`, jeho `.tar` a řádek `themes.txt` jdou do\n   rolling vydání, jeho GIF jde do `media/themes` v RIPPS2 a stránka THEMES v RIPPS2 ho nabídne všem. Autor je uveden v záhlaví a v\n   [themes/README.md](themes/README.md)."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Otázky nebo motiv, který chceš ukázat jako první: [Discord](https://discord.gg/Z7m9u5kby) nebo\n[vlákno RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Vestavěné vzhledy RiptOPL jako složky motivů, každý s druhým rozvržením. Korium: seznam na antracitu, vybraná hra v modré krabici s diskem, jednotky jako řada lesklých ikon. Korium Coverflow: tytéž krabice v Coverflow z RiptOPL (tři nebo pět, podle Settings > Flow and Grid). PSBBN Flow: obaly rozložené do vějíře v perspektivě nad mlhovinou, podle Game Collection z PSBBN Definitive Project. PSBBN List: jeho mlhovina se seznamem a vybraným obalem. Oba motivy PSBBN mají na každé stránce černé pruhy záhlaví a nápověd a jejich stránka s informacemi je rozvržení RIPFLOW mezi nimi (odznaky RIPPS2, hodnocení, dva snímky obrazovky střídavě); název vybrané hry je u všech čtyř uprostřed nahoře písmem Roboto. Vlastní odznaky Korium jsou ve složkách hodnot (`vmode/ntsc_Vmode.png` ...), kde je RIPPS2 u složkového motivu hledá. Každý nese obrázky a osm zvuků RiptOPL, volné písmo Istok Web místo vlastního písma RiptOPL a `CREDITS.txt`; kategorie jsou v nabídce START (`category_layout=menu`). Poděkování: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` u PSBBN Flow) |"
  }
 }

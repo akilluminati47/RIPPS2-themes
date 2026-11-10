@@ -63,7 +63,60 @@ RIPPS2 的每种外观都只差一个主题文件夹：一个 <code>conf_theme.c
 </p>
 <p align="center"><sub>同时写给人和编程代理：<a href="AGENTS.md">AGENTS.md</a> 写着规则（<code>CLAUDE.md</code>、<code>GEMINI.md</code> 和 <code>.github/copilot-instructions.md</code> 都指向它），<a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> 写着引擎能做的一切，工具会在主题碰到 PS2 之前先检查它。</sub></p>
 
-> **[下载主题](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)**（Adapt、Adapt Rx；第 136 版，2026/11/03：有侧边栏时来源名称也显示在列表上方，类别在顶部时只弹出显示；每个主题两个文件，`conf_theme.cfg` 和 `SCR43.png`，其余都是 RIPPS2 自带；只有一个发布，始终是最新） | 需要 [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 或更新（用到它内置的字体、徽章、游戏盒和等待标记） | **RIPGRID** 和 **RIPFLOW** 内置于 RIPPS2：无需复制 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)，PS2 前端 | 展示你的主题或提问，请到 [psx-place 上的 RIPPS2 帖子](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[下载主题](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt、Adapt Rx、Korium、Korium Coverflow、PSBBN Flow、PSBBN List；各有独立的 `.tar`，只有一个发布版，永远是最新的) | Adapt 需要 [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 或更新版本，RiptOPL 外观需要 build 163 | **RIPGRID** 和 **RIPFLOW** 已内置于 RIPPS2：无需复制 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)，PS2 前端 | 展示你的主题或提问，请到 [psx-place 上的 RIPPS2 帖子](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## 直接在 PS2 上：THEMES 页面 (RIPPS2 build 162 及以后)
+
+RIPPS2 自己通过网络逐个安装这些主题，无需电脑，也无需 zip：
+
+1. **STATUS > Downloads and Updates** 会在联网之前显示你已有多少个主题 (`2 themes installed`)。
+2. **CHECK FOR UPDATES** 启动网络，并向 GitHub 询问本仓库的 [rolling 发布版](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) 里有什么。
+3. **THEMES** 列出那里的每个主题，附带大小和一句简介，每个标为 **Current**、**Update** 或 **Not installed**，
+   其下是 **Added by hand**：你的 `THM` 文件夹中不在发布版里的主题 (你自己的，或你复制过来的 RiptOPL 主题)，
+   这样你拥有的一切都能在一处看到。
+4. **Cross** 把那一个主题安装到你驱动器的 `THM` 中。它通过 HTTPS 下载，用 GitHub 的 SHA-256 摘要校验，
+   只有完整后才替换旧文件夹，所以下载中断时会保留你原有的主题。
+5. 在 **Settings > Interface > Theme** 中选择它。
+
+发布版把每个主题作为独立的 `thm_<Name>.tar` 提供，另有 `themes.txt` (每个主题一行：文件、文件夹、名称、简介)，
+没有别的内容：手动安装时，把它的 `.tar` 解压到你的 `THM` 文件夹即可。发布版里的主题会在每台 RIPPS2 下次检查时
+出现在其 THEMES 页面上。
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**： 每款游戏的图片在磨砂玻璃下，列表在旁边的透明玻璃上。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**： Adapt 的镜像：列表在左，盒子在右。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(内置)*： 游戏列表在立柱之上的玻璃里。 |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(内置)*： 游戏以封面流的形式排列。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(内置)*： 游戏以磁贴网格的形式排列在所选游戏的图片之上。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**： RiptOPL 的 Korium：列表在炭灰色上，所选游戏连同光盘在它的盒子里。 |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**： Korium 的盒子排成转盘，名称在上方。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**： 封面在星云之上以透视方式扇形展开。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**： PSBBN Flow 的框架，配有列表和所选封面。 |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## 把你的主题放进发布版 (以及每台 RIPPS2 的 THEMES 页面)
+
+欢迎主题作者，包括 RiptOPL 主题作者：RiptOPL 主题本来就能在 RIPPS2 的引擎上运行，
+[THEME_KEYS.md](docs/THEME_KEYS.md) 补充了 RIPPS2 在此之上还能做什么。
+
+1. **Fork 本仓库**，把你的主题放进 `themes/thm_<Name>/`：它的 `conf_theme.cfg`、图片、字体和可选的 `sound/`，
+   全都在这一个文件夹里 (PS2 只读一个文件夹)。
+2. **遵循 [AGENTS.md](AGENTS.md)**：`conf_theme.cfg` 顶部的创建头信息 (名称、作者、创建和更新日期、
+   每个素材的作者)、键名词汇表，每个 PNG 用 8 位调色板 (`python3 tools/png8.py themes/thm_<Name>`)。
+3. **检查**：`python3 tools/check_theme.py themes/thm_<Name>` 无报错，然后在 PCSX2 (System > Start File，
+   RIPPS2.elf) 或 PS2 上运行：布局、动效和淡入淡出只有在那里才看得到。
+4. **提交 pull request**，写明主题名称、给 THEMES 页面的一句简介、你测试所用的 RIPPS2 build，并在
+   pull request 里附上一段短视频或几张截图 (图片不会提交到仓库)。
+5. 测试并合并后，它会在 `tools/make_release_assets.py` 中获得一行，它的 `.tar` 和 `themes.txt` 行放到
+   rolling 发布版上，它的 GIF 放进 RIPPS2 的 `media/themes`，RIPPS2 的 THEMES 页面就会向所有人提供它。作者会在其头信息和
+   [themes/README.md](themes/README.md) 中署名。
+
+有问题或想先展示主题：请到 [Discord](https://discord.gg/Z7m9u5kby) 或
+[psx-place 上的 RIPPS2 帖子](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)。
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ RIPPS2 的每种外观都只差一个主题文件夹：一个 <code>conf_theme.c
 | 主题 | 外观 | 需要的 RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | akilluminati47 的 Adapt（RiptOPL）：每个游戏的美术图在磨砂玻璃下（在 16:9 中放大而非拉伸），左侧是 Adapt 的侧边栏，呈磨砂条带；一边是装在 RIPPS2 游戏盒里的游戏封面及其倒影和光盘，另一边是透明玻璃上的列表（Rx 交换列表和游戏盒，并把 LAUNCH DISC 放在侧边栏右侧、光盘上方）。光盘总在 LAUNCH DISC 的正下方。信息页是带 4:3 截图的透明玻璃，用右摇杆像一张纸一样倾斜；页面间有过渡，设置界面在柱子之上，游戏页没有塔。没有自带音效（自 2026/10/12 起）：播放你提取到 AUDIO 文件夹的声音。来源名称会弹出（自 build 81 起以提示形式：ALL GAMES、HDD GAMES...）。自第 113 版起，三个分类是磨砂侧边栏中的图标（`category_layout=sidebar`，build 113）：在列表上按左，会在旁边打开各自的抽屉。自第 115 版起，每个主题只有它的 `conf_theme.cfg` 和 `SCR43.png`。列表中的游戏盒先显示正面封面，再以交叉淡化显示背面；信息页把文字放在与列表相反的一侧（Adapt 在右，Adapt Rx 在左）。 | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | RiptOPL 内置外观做成的主题文件夹，每个都另有第二种布局。Korium：列表在炭灰色上，所选游戏连同光盘在蓝色盒子里，驱动器是一排光亮的图标。Korium Coverflow：同样的盒子放在 RiptOPL 的 Coverflow 里 (三个或五个，由 Settings > Flow and Grid 决定)。PSBBN Flow：封面在星云之上以透视方式扇形展开，仿照 PSBBN Definitive Project 的 Game Collection。PSBBN List：同一片星云，配有列表和所选封面。两个 PSBBN 主题在每一页都保留黑色的页眉和提示栏，信息页是它们之间的 RIPFLOW 布局 (RIPPS2 的徽章、评分、轮流显示的两张截图)；所选游戏的名称在四个主题中都用 Roboto 居中显示在顶部。Korium 自己的徽章在值文件夹里 (`vmode/ntsc_Vmode.png` ...)，RIPPS2 会到那里为文件夹主题查找。每个主题都带有 RiptOPL 的图片和八个声音，用免费的 Istok Web 代替 RiptOPL 自己的字体，以及一个 `CREDITS.txt`；分类在 START 菜单里 (`category_layout=menu`)。致谢：Berion、KrahJohlito、Ripto、darkladark、CosmicScale。 | build 103 (PSBBN Flow 的 `type=PSBBNFlow`) |
 | **RIPGRID** *（自 build 91 起内置于 RIPPS2：在 设置 > 界面 > 主题 中选择）* | Adapt 的磨砂屏幕和侧边栏，游戏以居中的 4x2 封面网格排列；选中项带柔和光晕呼吸，并随右摇杆倾斜，没有封面的游戏以像素字体显示序列号，圆圈键切换来源。按住右摇杆 0.42 秒会把选中的游戏盒翻到背面（build 97；保持翻转），页面随 L2 / R2 或在一行的边缘滑入滑出，启动时游戏光盘会弹出，选中游戏的名称以 RIPPS2 Sleek Bold 显示在网格下方。它随 ELF 一起提供，所以不再包含在这个包里。 | 内置 |
 
 安装：把一个 `thm_...` 文件夹复制到你设备（USB、HDD、MMCE、记忆卡）上的 `THM` 文件夹中，和任何 OPL 主题一样；然后在 RIPPS2 的 设置 > 界面 > 主题 中选择，或在游戏列表上按住 SELECT 4.2 秒依次切换主题。RIPGRID 和 RIPFLOW 已经在里面。

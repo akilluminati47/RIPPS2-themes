@@ -63,7 +63,60 @@ Không phải dựng lại ELF. Tin vào bản dựng, khoác giao diện cho n�
 </p>
 <p align="center"><sub>Viết cho cả người và tác tử lập trình: <a href="AGENTS.md">AGENTS.md</a> chứa các quy tắc (<code>CLAUDE.md</code>, <code>GEMINI.md</code> và <code>.github/copilot-instructions.md</code> đều trỏ đến nó), <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> mọi thứ engine làm, và các công cụ kiểm tra giao diện trước khi nó đến gần một chiếc PS2.</sub></p>
 
-> **[Tải các giao diện](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; phiên bản 136, 03/11/2026: tên nguồn phía trên danh sách khi có thanh bên, chỉ Pop In khi danh mục ở trên cùng; hai tệp mỗi giao diện, `conf_theme.cfg` và `SCR43.png`, mọi thứ khác là của RIPPS2; chỉ một bản phát hành, luôn là bản mới nhất) | cần [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) trở lên (phông chữ tích hợp, huy hiệu, hộp đĩa và dấu chờ của nó) | **RIPGRID** và **RIPFLOW** có sẵn trong RIPPS2: không cần sao chép | [RIPPS2](https://github.com/akilluminati47/RIPPS2), giao diện mặt trước cho PS2 | khoe giao diện của bạn hoặc hỏi về một giao diện trong [chủ đề RIPPS2 trên psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[Tải các theme](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; mỗi theme một `.tar` riêng, một bản phát hành, luôn là bản mới nhất) | Adapt cần [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) trở lên, giao diện RiptOPL cần build 163 | **RIPGRID** và **RIPFLOW** có sẵn trong RIPPS2: không cần chép gì | [RIPPS2](https://github.com/akilluminati47/RIPPS2), giao diện cho PS2 | khoe theme của bạn hoặc hỏi về một theme trong [chủ đề RIPPS2 trên psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## Ngay trên PS2: trang THEMES (RIPPS2 build 162 trở lên)
+
+RIPPS2 tự cài các theme này qua mạng, từng cái một, không cần PC và không cần zip:
+
+1. **STATUS > Downloads and Updates** cho biết bạn có bao nhiêu theme (`2 themes installed`) trước khi kết nối mạng.
+2. **CHECK FOR UPDATES** bật mạng và hỏi GitHub xem [bản phát hành rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) của kho này có gì.
+3. **THEMES** liệt kê mọi theme ở đó cùng dung lượng và mô tả ngắn, mỗi theme là **Current**, **Update** hoặc **Not installed**,
+   và bên dưới là **Added by hand**: các theme trong thư mục `THM` của bạn mà không có trong bản phát hành (của bạn, hoặc theme RiptOPL
+   bạn đã chép sang), để bạn thấy mọi thứ mình có ở một chỗ.
+4. **Cross** cài đúng theme đó vào `THM` trên ổ của bạn. Nó tải qua HTTPS, được đối chiếu với mã SHA-256 của GitHub,
+   và chỉ thay thư mục cũ khi đã đủ, nên tải bị ngắt vẫn giữ nguyên theme bạn đang có.
+5. Chọn nó trong **Settings > Interface > Theme**.
+
+Bản phát hành chứa mỗi theme dưới dạng `thm_<Name>.tar` riêng cùng `themes.txt` (mỗi theme một dòng: tệp, thư mục, tên, mô tả),
+và không có gì khác: để cài thủ công, hãy giải nén `.tar` vào thư mục `THM` của bạn. Theme có trong bản phát hành sẽ hiện trên trang THEMES của mọi RIPPS2
+ở lần kiểm tra kế tiếp.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: ảnh của mỗi game dưới lớp kính mờ, danh sách trên kính trong suốt bên cạnh. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt lật gương: danh sách bên trái, hộp bên phải. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(có sẵn)*: danh sách game bằng kính phía trên các cột trụ. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(có sẵn)*: các game như một dòng chảy bìa. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(có sẵn)*: các game như lưới ô vuông phía trên ảnh của game đang chọn. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: Korium của RiptOPL: danh sách trên nền than, game đang chọn trong hộp cùng đĩa. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: các hộp của Korium trong một vòng quay, tên ở trên cùng. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: các bìa xòe quạt theo phối cảnh trên một tinh vân. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: khung của PSBBN Flow với một danh sách và bìa đang chọn. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## Đưa theme của bạn vào bản phát hành (và trang THEMES của mọi RIPPS2)
+
+Hoan nghênh người làm theme, kể cả người làm theme RiptOPL: theme RiptOPL vốn đã chạy trên engine của RIPPS2, và
+[THEME_KEYS.md](docs/THEME_KEYS.md) bổ sung những gì RIPPS2 làm được thêm.
+
+1. **Fork kho này** và đặt theme của bạn vào `themes/thm_<Name>/`: `conf_theme.cfg`, hình ảnh, phông chữ và `sound/` tùy chọn,
+   tất cả trong một thư mục đó (PS2 đọc một thư mục).
+2. **Làm theo [AGENTS.md](AGENTS.md)**: phần đầu tạo ở đầu `conf_theme.cfg` (tên, tác giả, ngày tạo và cập nhật,
+   tác giả của từng tài nguyên), bảng thuật ngữ khóa, mọi PNG dùng bảng màu 8 bit (`python3 tools/png8.py themes/thm_<Name>`).
+3. **Kiểm tra**: `python3 tools/check_theme.py themes/thm_<Name>` không lỗi, rồi chạy nó trong PCSX2 (System > Start File,
+   RIPPS2.elf) hoặc trên PS2: bố cục, chuyển động và hiệu ứng mờ chỉ thấy được ở đó.
+4. **Mở một pull request** với tên theme, một dòng mô tả cho trang THEMES, build RIPPS2 bạn đã thử, và
+   một clip ngắn hoặc vài ảnh chụp màn hình ngay trong pull request (ảnh không được commit vào kho).
+5. Khi đã thử nghiệm và hợp nhất, nó có một dòng trong `tools/make_release_assets.py`, tệp `.tar` và dòng `themes.txt` của nó vào
+   bản phát hành rolling, GIF của nó vào `media/themes` của RIPPS2, và trang THEMES của RIPPS2 cung cấp nó cho mọi người. Tác giả được ghi công trong phần đầu của nó và trong
+   [themes/README.md](themes/README.md).
+
+Câu hỏi hoặc theme muốn khoe trước: [Discord](https://discord.gg/Z7m9u5kby) hoặc
+[chủ đề RIPPS2 trên psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/).
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ Không phải dựng lại ELF. Tin vào bản dựng, khoác giao diện cho n�
 | Giao diện | Diện mạo | Cần RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | Adapt của akilluminati47 (RiptOPL): ảnh của từng trò chơi dưới kính mờ (phóng to, không kéo giãn, ở 16:9) với thanh bên của Adapt là một dải mờ bên trái, bìa trò chơi trong hộp RIPPS2 kèm bóng phản chiếu và đĩa ở một bên, danh sách trên kính trong ở bên kia (Rx đổi chỗ danh sách và hộp, và đặt LAUNCH DISC bên phải thanh, phía trên đĩa). Đĩa luôn nằm ngay dưới LAUNCH DISC. Trang thông tin trên kính trong với ảnh chụp 4:3, nghiêng bằng cần phải như một tờ giấy; chuyển cảnh giữa các trang, Cài đặt phía trên các cột, không có tháp ở trang trò chơi. Không có âm thanh riêng (từ 12/10/2026): âm thanh bạn trích vào thư mục AUDIO sẽ phát. Tên nguồn bật ra (từ build 81 dưới dạng thông báo: ALL GAMES, HDD GAMES...). Từ phiên bản 113, ba danh mục là các glyph trên thanh bên kính mờ (`category_layout=sidebar`, build 113): bấm Trái trong danh sách sẽ mở ngăn kéo của từng mục bên cạnh. Từ phiên bản 115, mỗi giao diện chỉ là `conf_theme.cfg` và `SCR43.png` của nó. Hộp đĩa trong danh sách hiện bìa trước rồi bìa sau, chuyển mờ; trang thông tin đặt chữ ở phía đối diện với danh sách (Adapt bên phải, Adapt Rx bên trái). | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Các giao diện có sẵn của RiptOPL làm thành thư mục theme, mỗi cái có thêm một bố cục thứ hai. Korium: danh sách trên nền than, game đang chọn trong hộp xanh cùng đĩa, các ổ là một hàng biểu tượng bóng. Korium Coverflow: cũng những hộp đó trong Coverflow của RiptOPL (ba hoặc năm, theo Settings > Flow and Grid). PSBBN Flow: các bìa xòe quạt theo phối cảnh trên một tinh vân, theo Game Collection của PSBBN Definitive Project. PSBBN List: tinh vân đó với một danh sách và bìa đang chọn. Cả hai theme PSBBN giữ dải tiêu đề và dải gợi ý màu đen ở mọi trang, còn trang thông tin là bố cục của RIPFLOW nằm giữa chúng (huy hiệu của RIPPS2, điểm đánh giá, hai ảnh chụp màn hình luân phiên); tên game đang chọn nằm giữa phía trên bằng Roboto ở cả bốn. Huy hiệu riêng của Korium nằm trong các thư mục giá trị (`vmode/ntsc_Vmode.png` ...), nơi RIPPS2 tìm chúng cho theme dạng thư mục. Mỗi theme kèm hình ảnh của RiptOPL và tám âm thanh, phông miễn phí Istok Web thay cho phông riêng của RiptOPL, và một `CREDITS.txt`; các danh mục nằm trong menu START (`category_layout=menu`). Ghi công: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` của PSBBN Flow) |
 | **RIPGRID** *(có sẵn trong RIPPS2 từ build 91: chọn ở Cài đặt > Giao diện > Chủ đề)* | Màn hình kính mờ và thanh bên của Adapt với các trò chơi trong lưới bìa 4x2, căn giữa; mục chọn "thở" với ánh sáng dịu và nghiêng bằng cần phải, trò chơi không có bìa hiện số sê-ri bằng chữ pixel, và Tròn chuyển nguồn. Giữ cần phải 0,42 giây sẽ lật hộp đã chọn sang bìa sau (build 97; giữ nguyên trạng thái lật), các trang trượt vào ra bằng L2 / R2 hoặc ở mép một hàng, đĩa trò chơi bật ra khi khởi chạy, và tên trò chơi đã chọn nằm dưới lưới bằng RIPPS2 Sleek Bold. Nó có sẵn trong ELF, nên không còn trong gói này. | có sẵn |
 
 Cài đặt: chép một thư mục `thm_...` vào thư mục `THM` trên ổ của bạn (USB, HDD, MMCE, thẻ nhớ), như với mọi giao diện OPL, rồi chọn nó ở Cài đặt > Giao diện > Chủ đề của RIPPS2, hoặc giữ SELECT trên danh sách trò chơi 4,2 giây để chuyển lần lượt các giao diện. RIPGRID và RIPFLOW đã có sẵn ở đó.

@@ -63,7 +63,60 @@ Nema ponovnog pravljenja ELF-a. Oslonite se na build, dajte mu temu.</p>
 </p>
 <p align="center"><sub>Napisano i za ljude i za programerske agente: <a href="AGENTS.md">AGENTS.md</a> sadrži pravila (<code>CLAUDE.md</code>, <code>GEMINI.md</code> i <code>.github/copilot-instructions.md</code> upućuju na njega), <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> sve što pogon radi, a alati provere temu pre nego što se približi PS2-u.</sub></p>
 
-> **[Preuzmite teme](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; izdanje 136, 3. 11. 2026: naziv izvora iznad liste sa bočnom trakom, samo Pop In sa kategorijama gore; dve datoteke po temi, `conf_theme.cfg` i `SCR43.png`, sve ostalo je RIPPS2-ovo; jedno izdanje, uvek najnovije) | potreban je [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ili noviji (njegov ugrađeni font, značke, kutija i oznaka čekanja) | **RIPGRID** i **RIPFLOW** su ugrađeni u RIPPS2: ništa za kopiranje | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end za PS2 | pokažite svoju temu ili pitajte o nekoj u [RIPPS2 temi na psx-place-u](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[Preuzmite teme](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; svaka u svom `.tar`, jedno izdanje, uvek najnovije) | Adapt traži [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ili noviji, RiptOPL izgledi build 163 | **RIPGRID** i **RIPFLOW** su ugrađeni u RIPPS2: nema šta da se kopira | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end za PS2 | pokažite svoju temu ili pitajte za neku u [RIPPS2 temi na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## Pravo na PS2: stranica THEMES (RIPPS2 build 162 i noviji)
+
+RIPPS2 sam instalira ove teme preko mreže, jednu po jednu, bez računara i bez zipa:
+
+1. **STATUS > Downloads and Updates** pokazuje koliko tema imate (`2 themes installed`) pre nego što bilo šta ode na mrežu.
+2. **CHECK FOR UPDATES** pokreće mrežu i pita GitHub šta je u [rolling izdanju](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) ovog repozitorijuma.
+3. **THEMES** navodi svaku temu odatle sa veličinom i kratkim opisom, svaku kao **Current**, **Update** ili **Not installed**,
+   a ispod njih **Added by hand**: teme u vašem folderu `THM` kojih nema u izdanju (vaše, ili RiptOPL tema koju ste
+   kopirali), da sve što imate vidite na jednom mestu.
+4. **Cross** instalira tu jednu temu u `THM` na vašem disku. Stiže preko HTTPS-a, proverava se prema GitHub SHA-256 sažetku
+   i zamenjuje stari folder tek kad je cela, pa prekinuto preuzimanje zadržava temu koju ste imali.
+5. Izaberite je u **Settings > Interface > Theme**.
+
+Izdanje sadrži svaku temu kao poseban `thm_<Name>.tar` plus `themes.txt` (jedan red po temi: datoteka, folder, naziv, opis),
+i ništa drugo: za ručnu instalaciju raspakujte njen `.tar` u svoj folder `THM`. Tema u izdanju se pojavljuje na stranici THEMES svakog RIPPS2 pri
+sledećoj proveri.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: slika svake igre pod mat staklom, lista na bistrom staklu pored nje. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt u ogledalu, lista levo i kutija desno. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(ugrađeno)*: lista igara u staklu iznad stubova. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(ugrađeno)*: igre kao tok korica. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(ugrađeno)*: igre kao mreža pločica iznad slike izabrane igre.  | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: RiptOPL-ov Korium: lista na antracitu, izabrana igra u svojoj kutiji sa diskom. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: Koriumove kutije u vrtešci, naziv na vrhu. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: korice u lepezi u perspektivi iznad magline. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: okvir PSBBN Flowa sa listom i izabranim koricama. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## Stavite svoju temu u izdanje (i na stranicu THEMES svakog RIPPS2)
+
+Autori tema su dobrodošli, i oni za RiptOPL: RiptOPL tema već radi na RIPPS2 pogonu, a
+[THEME_KEYS.md](docs/THEME_KEYS.md) dodaje ono što RIPPS2 može povrh toga.
+
+1. **Napravite fork ovog repozitorijuma** i stavite svoju temu u `themes/thm_<Name>/`: njen `conf_theme.cfg`, slike, fontove i neobavezni `sound/`,
+   sve u tom jednom folderu (PS2 čita jedan folder).
+2. **Pratite [AGENTS.md](AGENTS.md)**: zaglavlje o nastanku na vrhu `conf_theme.cfg` (naziv, autor, datumi nastanka i
+   ažuriranja, autor svakog resursa), rečnik ključeva, svaki PNG sa 8-bitnom paletom (`python3 tools/png8.py themes/thm_<Name>`).
+3. **Proverite je**: `python3 tools/check_theme.py themes/thm_<Name>` bez grešaka, zatim je pokrenite u PCSX2 (System > Start File,
+   RIPPS2.elf) ili na PS2: raspored, kretanje i prelazi vide se samo tamo.
+4. **Otvorite pull request** sa nazivom teme, opisom u jednom redu za stranicu THEMES, RIPPS2 buildom na kom ste testirali, i
+   kratkim snimkom ili nekoliko slika ekrana u samom pull requestu (slike se ne commituju u repozitorijum).
+5. Kad je testirana i spojena, dobija svoj red u `tools/make_release_assets.py`, njen `.tar` i red `themes.txt` idu u
+   rolling izdanje, njen GIF ide u `media/themes` u RIPPS2, a RIPPS2 stranica THEMES nudi je svima. Autor je naveden u zaglavlju i u
+   [themes/README.md](themes/README.md).
+
+Pitanja ili tema koju želite prvo da pokažete: [Discord](https://discord.gg/Z7m9u5kby) ili
+[RIPPS2 tema na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/).
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ Nema ponovnog pravljenja ELF-a. Oslonite se na build, dajte mu temu.</p>
 | Tema | Izgled | Potreban RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | Adapt autora akilluminati47 (RiptOPL): slika svake igre pod mutnim staklom (uvećana, ne razvučena, u 16:9) sa Adaptovom bočnom trakom kao mutnom prugom levo, omot igre u RIPPS2 kutiji sa odrazom i disk sa jedne strane, lista na providnom staklu sa druge (Rx zameni listu i kutiju i stavi LAUNCH DISC desno u traku, iznad diska). Disk je uvek odmah ispod LAUNCH DISC. Stranica informacija na providnom staklu sa snimcima 4:3, koja se naginje desnom palicom kao jedan list; prelazi između stranica, Podešavanja iznad stubova, bez kula na stranicama igara. Bez sopstvenih zvukova (od 12. 10. 2026): sviraju vaši zvuci izvučeni u fasciklu AUDIO. Ime izvora iskoči (od builda 81 kao obaveštenje: ALL GAMES, HDD GAMES...). Od izdanja 113 tri kategorije su glifovi u mutnoj bočnoj traci (`category_layout=sidebar`, build 113): Levo na listi otvara fioku svake pored nje. Od izdanja 115 svaka tema je njen `conf_theme.cfg` i njen `SCR43.png`. Kutija na listi pokazuje prednju pa zadnju stranu, sa pretapanjem; stranica informacija stavlja tekst na suprotnu stranu od liste (Adapt desno, Adapt Rx levo). | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | RiptOPL-ovi ugrađeni izgledi kao folderi tema, svaki sa drugim rasporedom. Korium: lista na antracitu, izabrana igra u plavoj kutiji sa diskom, uređaji kao red sjajnih ikona. Korium Coverflow: iste kutije u RiptOPL-ovom Coverflowu (tri ili pet, kako postavlja Settings > Flow and Grid). PSBBN Flow: korice u lepezi u perspektivi iznad magline, prema Game Collection iz PSBBN Definitive Projecta. PSBBN List: njegova maglina sa listom i izabranim koricama. Obe PSBBN teme zadržavaju crne trake zaglavlja i saveta na svakoj stranici, a njihova stranica sa informacijama je RIPFLOW-ov raspored između njih (RIPPS2 značke, ocena, dve slike ekrana naizmenično); naziv izabrane igre stoji centriran pri vrhu fontom Roboto na sve četiri. Koriumove sopstvene značke su u folderima vrednosti (`vmode/ntsc_Vmode.png` ...), gde ih RIPPS2 traži u temi-folderu. Svaka nosi RiptOPL-ove slike i osam zvukova, slobodni Istok Web umesto RiptOPL-ovog sopstvenog fonta i `CREDITS.txt`; kategorije su u meniju START (`category_layout=menu`). Zasluge: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` kod PSBBN Flowa) |
 | **RIPGRID** *(ugrađen u RIPPS2 od builda 91: izaberite ga u Podešavanja > Interfejs > Tema)* | Adaptov mutni ekran i bočna traka sa igrama u centriranoj mreži omota 4x2; izbor diše blagim sjajem i naginje se desnom palicom, igre bez omota pokazuju serijski broj pikselnim slovima, a Krug menja izvore. Držanje desne palice 0,42 s okreće izabranu kutiju na poleđinu (build 97; ostaje okrenuta), stranice klize unutra i napolje sa L2 / R2 ili na ivici reda, disk igre iskoči pri pokretanju, a ime izabrane igre stoji ispod mreže u RIPPS2 Sleek Bold. Dolazi u ELF-u, pa ga više nema u ovom paketu. | ugrađen |
 
 Instalacija: kopirajte fasciklu `thm_...` u fasciklu `THM` na svom uređaju (USB, HDD, MMCE, memorijska kartica), kao za svaku OPL temu, pa je izaberite u RIPPS2 u Podešavanja > Interfejs > Tema, ili držite SELECT na listi igara 4,2 sekunde za prolaz kroz teme. RIPGRID i RIPFLOW su već tamo.

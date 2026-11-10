@@ -7,13 +7,29 @@
   "en": "0c45826c8579",
   "t": "## Fă-ți propria temă"
  },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Pune-ți tema în versiune (și pe pagina THEMES a oricărui RIPPS2)"
+ },
  "1144ffa53adf": {
   "en": "1144ffa53adf",
   "t": "## Temele"
  },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: cutiile Korium într-un carusel, numele deasupra. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: coperțile desfăcute în evantai, în perspectivă, peste o nebuloasă. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: cadrul PSBBN Flow cu o listă și coperta aleasă. |"
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** pornește rețeaua și întreabă GitHub ce se află în [versiunea rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) a acestui depozit."
+ },
  "1a94fa398820": {
   "en": "1a94fa398820",
   "t": "| `tools/png8.py` | Face din fiecare imagine un PNG cu paletă pe 8 biți: RIPPS2 le ține ca texturi pe 8 biți, un sfert din VRAM. |"
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Alege-o din **Settings > Interface > Theme**."
  },
  "2652c582cb93": {
   "en": "2652c582cb93",
@@ -27,9 +43,25 @@
   "en": "3e0cae90dd36",
   "t": "| **Sunet** | Un folder `sound/` cu oricare dintre cele 15 evenimente (pornire, cursor, confirmare, intrare și ieșire de pagină, lansare, disc...) și `sound/bgm.ogg` pentru propria muzică. |"
  },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates** arată câte teme ai (`2 themes installed`) înainte să se conecteze la internet."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Fă fork acestui depozit** și pune tema în `themes/thm_<Name>/`: `conf_theme.cfg`, imaginile, fonturile și `sound/` opțional,\n   toate în acel singur folder (PS2 citește un singur folder)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Urmează [AGENTS.md](AGENTS.md)**: antetul de creare din capul fișierului `conf_theme.cfg` (nume, autor, datele creării și\n   actualizării, autorul fiecărui element), glosarul de chei, fiecare PNG cu paletă pe 8 biți (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
  "446021ba8a7b": {
   "en": "446021ba8a7b",
   "t": "| **RIPGRID** *(integrat în RIPPS2 din build 91: alege-l din Setări > Interfață > Temă)* | Ecranul mat și bara laterală Adapt, cu jocurile într-o grilă de coperte 4x2, centrată; selecția respiră cu o strălucire blândă și se înclină cu stick-ul drept, jocurile fără copertă își arată numărul de serie cu litere pixelate, iar Cerc schimbă sursele. Ținerea stick-ului drept 0,42 s întoarce carcasa aleasă pe spate (build 97; rămâne întoarsă), paginile intră și ies cu L2 / R2 sau la marginea unui rând, discul jocului apare la pornire, iar numele jocului ales stă sub grilă în RIPPS2 Sleek Bold. Vine în ELF, așa că nu mai e în acest pachet. | integrat |"
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. După ce este testată și îmbinată, primește o linie în `tools/make_release_assets.py`, `.tar`-ul și linia din `themes.txt` merg\n   în versiunea rolling, GIF-ul ei merge în `media/themes` din RIPPS2, iar pagina THEMES din RIPPS2 o oferă tuturor. Autorul este menționat în antet și în\n   [themes/README.md](themes/README.md)."
  },
  "4e08d416026d": {
   "en": "4e08d416026d",
@@ -47,6 +79,10 @@
   "en": "53285e51ab94",
   "t": "- **Ține apăsat SELECT 4,2 secunde** pe lista de jocuri ca să treci la tema următoare (o apăsare scurtă reîmprospătează în continuare lista)."
  },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Direct pe PS2: pagina THEMES (RIPPS2 build 162 și mai nou)"
+ },
  "619d902079f1": {
   "en": "619d902079f1",
   "t": "<h1 align=\"center\">Teme RIPPS2</h1>"
@@ -54,6 +90,10 @@
  "679a2187fbce": {
   "en": "679a2187fbce",
   "t": "Fiecare `conf_theme.cfg` de aici începe cu antetul de creare (nume, autor, datele creării și actualizării, mulțumiri), apoi **glosarul de chei** ([docs/key_glossary.cfg](docs/key_glossary.cfg): fiecare cheie pe care o poate folosi o temă, ca comentarii), apoi tema. Copiază glosarul în configurația temei tale ca să-l ai la îndemână."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Aspectele încorporate ale RiptOPL ca foldere de teme, plus un al doilea aranjament pentru fiecare. Korium: lista pe cărbune, jocul ales în cutia lui albastră cu discul, unitățile ca un rând de pictograme lucioase. Korium Coverflow: aceleași cutii în Coverflow-ul RiptOPL (trei sau cinci, după Settings > Flow and Grid). PSBBN Flow: coperțile desfăcute în evantai, în perspectivă, peste o nebuloasă, după Game Collection din PSBBN Definitive Project. PSBBN List: aceeași nebuloasă cu o listă și coperta aleasă. Ambele teme PSBBN păstrează pe fiecare pagină benzile negre de antet și de indicii, iar pagina lor de informații este aranjamentul RIPFLOW între ele (insignele RIPPS2, nota, două capturi de ecran pe rând); numele jocului ales stă centrat sus, în Roboto, la toate patru. Insignele proprii Korium sunt în foldere de valori (`vmode/ntsc_Vmode.png` ...), unde RIPPS2 le caută pentru o temă folder. Fiecare vine cu imaginile RiptOPL și opt sunete, fontul gratuit Istok Web în locul fontului propriu RiptOPL și un `CREDITS.txt`; categoriile sunt în meniul START (`category_layout=menu`). Mulțumiri: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` de la PSBBN Flow) |"
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
@@ -67,9 +107,21 @@
   "en": "7051ebfe012c",
   "t": "| **Mișcare** | Înclinare cu stick-ul drept care mută o pagină întreagă ca o foaie (sau o copertă), tranziții între listă și pagina de informații, imagini care intră lin, descrieri care derulează, prezentări pe pagina de informații, numele sursei ca notificare. |"
  },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES** listează fiecare temă de acolo cu mărimea și o scurtă descriere, fiecare fiind **Current**, **Update** sau **Not installed**,\n   iar sub ele, **Added by hand**: temele din folderul tău `THM` care nu sunt în versiune (ale tale sau o temă RiptOPL\n   copiată), ca să vezi tot ce ai într-un singur loc."
+ },
  "731008b29b9b": {
   "en": "731008b29b9b",
   "t": "| **Aspect** | Panouri de sticlă mată peste imaginea fiecărui joc, un strat mat pe tot ecranul, bare laterale, sticlă transparentă, o **grilă** de coperte, carcasa RIPPS2 cu reflexie, capturi 4:3 pe 16:9, fundaluri decupate lat, turnuri da sau nu. |"
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Deschide un pull request** cu numele temei, o descriere de o linie pentru pagina THEMES, build-ul RIPPS2 pe care ai testat și\n   un clip scurt sau câteva capturi de ecran chiar în pull request (imaginile nu se comit în depozit)."
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Descarcă temele](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; fiecare cu `.tar` propriu, o singură versiune, mereu cea mai nouă) | Adapt cere [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) sau mai nou, aspectele RiptOPL cer build 163 | **RIPGRID** și **RIPFLOW** sunt încorporate în RIPPS2: nu ai ce copia | [RIPPS2](https://github.com/akilluminati47/RIPPS2), interfața PS2 | arată-ți tema sau întreabă despre una în [firul RIPPS2 de pe psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -86,6 +138,10 @@
  "8e9c8a7f0e1e": {
   "en": "8e9c8a7f0e1e",
   "t": "| **Adapt** / **Adapt Rx** | Adapt de la akilluminati47 (RiptOPL): imaginea fiecărui joc sub sticlă mată (mărită, nu întinsă, în 16:9) cu bara laterală Adapt ca fâșie mată în stânga, coperta jocului în carcasa RIPPS2 cu reflexia ei și discul pe o parte, lista pe sticlă transparentă pe cealaltă (Rx inversează lista și carcasa și pune LAUNCH DISC în dreapta barei, deasupra discului). Discul stă mereu chiar sub LAUNCH DISC. Pagina de informații pe sticlă transparentă cu capturi 4:3, care se înclină cu stick-ul drept ca o singură foaie; tranziții între pagini, Setări deasupra stâlpilor, fără turnuri pe paginile jocurilor. Fără sunete proprii (din 12.10.2026): se aud sunetele extrase în folderul AUDIO. Numele sursei apare brusc (din build 81 ca notificare: ALL GAMES, HDD GAMES...). Din ediția 113 cele trei categorii sunt glife în bara laterală mată (`category_layout=sidebar`, build 113): Stânga pe listă deschide sertarul fiecăreia alături. Din ediția 115 fiecare temă este `conf_theme.cfg`-ul și `SCR43.png`-ul ei. Carcasa din listă arată coperta, apoi spatele, cu tranziție; pagina de informații își pune textul pe partea opusă listei (Adapt în dreapta, Adapt Rx în stânga). | build 80 |"
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Verifică**: `python3 tools/check_theme.py themes/thm_<Name>` fără erori, apoi rulează-o în PCSX2 (System > Start File,\n   RIPPS2.elf) sau pe un PS2: aspectul, mișcarea și estomparea se văd doar acolo."
  },
  "92c67cd0325f": {
   "en": "92c67cd0325f",
@@ -111,17 +167,45 @@
   "en": "ba4e6cde3c2e",
   "t": "| **Culoare** | Culorile temei și propriul **Colors and More**: temă de culoare (RIPPS2, Ember, Blood, Ectoplasm, Amethyst, Bone), bara de categorii, indicii, glife, ordinea categoriilor. Ultimul cuvânt îl are mereu utilizatorul. |"
  },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "Versiunea conține fiecare temă ca propriul `thm_<Name>.tar`, plus `themes.txt` (o linie pe temă: fișier, folder, nume, descriere),\nși nimic altceva: pentru o instalare manuală, despachetează `.tar`-ul în folderul `THM`. O temă din versiune apare pe pagina THEMES a oricărui RIPPS2\ndata viitoare când verifică."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Întrebări sau o temă de arătat mai întâi: [Discord](https://discord.gg/Z7m9u5kby) sau\n[firul RIPPS2 de pe psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 instalează singur aceste teme prin rețea, pe rând, fără PC și fără zip:"
+ },
  "cadea0c18980": {
   "en": "cadea0c18980",
   "t": "Instalare: copiază un folder `thm_...` într-un folder `THM` de pe unitatea ta (USB, HDD, MMCE, card de memorie), ca pentru orice temă OPL, apoi alege-l în Setări > Interfață > Temă din RIPPS2, sau ține apăsat SELECT pe lista de jocuri 4,2 secunde ca să treci prin teme. RIPGRID și RIPFLOW sunt deja acolo."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: arta fiecărui joc sub sticlă mată, lista pe sticlă transparentă alături. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt în oglindă, lista în stânga și cutia în dreapta. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(încorporată)*: lista de jocuri în sticlă peste piloni. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
   "t": "| `tools/gen_adapt_family.py` | Scrie Adapt și Adapt Rx dintr-un singur aranjament, fiecare cu antetul și glosarul (editează-l pe acesta, nu `conf_theme.cfg`-urile lor; setează-i `EDITION_DATE` când se schimbă). |"
  },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** instalează tema aleasă în `THM` pe unitatea ta. Vine prin HTTPS, este verificată cu rezumatul SHA-256 de la GitHub\n   și înlocuiește vechiul folder abia când este completă, așa că o descărcare întreruptă păstrează tema pe care o aveai."
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Creatorii de teme sunt bineveniți, inclusiv cei de teme RiptOPL: o temă RiptOPL rulează deja pe motorul RIPPS2, iar\n[THEME_KEYS.md](docs/THEME_KEYS.md) explică ce poate RIPPS2 în plus."
+ },
  "e5e575c74786": {
   "en": "e5e575c74786",
   "t": "| | Ce poate face o temă |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(încorporată)*: jocurile ca un șir de coperți. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(încorporată)*: jocurile ca o grilă de dale peste arta jocului ales. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium de la RiptOPL: lista pe cărbune, jocul ales în cutia lui, cu discul. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

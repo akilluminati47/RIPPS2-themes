@@ -134,5 +134,89 @@
  "f81bd15c8d50": {
   "en": "f81bd15c8d50",
   "t": "| [docs/key_glossary.cfg](docs/key_glossary.cfg) | Svaki ključ na jednoj stranici, kao komentari `#`: pojmovnik na vrhu svakog `conf_theme.cfg` ovdje. |"
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Preuzmi teme](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; svaka u svom `.tar`, jedno izdanje, uvijek najnovije) | Adapt treba [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ili noviji, RiptOPL izgledi build 163 | **RIPGRID** i **RIPFLOW** ugrađeni su u RIPPS2: ništa za kopirati | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end za PS2 | pokaži svoju temu ili pitaj za neku u [RIPPS2 niti na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+ },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Izravno na PS2: stranica THEMES (RIPPS2 build 162 i noviji)"
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 sam instalira ove teme preko mreže, jednu po jednu, bez računala i bez zipa:"
+ },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates** pokazuje koliko tema imaš (`2 themes installed`) prije nego išta ode na mrežu."
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** pokreće mrežu i pita GitHub što je u [rolling izdanju](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) ovog repozitorija."
+ },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES** navodi svaku temu odande s veličinom i kratkim opisom, svaku kao **Current**, **Update** ili **Not installed**,\n   a ispod njih **Added by hand**: teme u tvojoj mapi `THM` kojih nema u izdanju (tvoje, ili RiptOPL tema koju si\n   kopirao), da sve što imaš vidiš na jednom mjestu."
+ },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** instalira tu jednu temu u `THM` na tvom disku. Stiže preko HTTPS-a, provjerava se prema GitHubovu SHA-256 sažetku\n   i zamjenjuje staru mapu tek kad je cijela, pa prekinuto preuzimanje zadržava temu koju si imao."
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Odaberi je u **Settings > Interface > Theme**."
+ },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "Izdanje sadrži svaku temu kao zaseban `thm_<Name>.tar` plus `themes.txt` (jedan redak po temi: datoteka, mapa, naziv, opis),\ni ništa drugo: za ručnu instalaciju raspakiraj njezin `.tar` u svoju mapu `THM`. Tema u izdanju pojavljuje se na stranici THEMES svakog RIPPS2 pri\nsljedećoj provjeri."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: slika svake igre pod mat staklom, popis na bistrom staklu pokraj nje. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt zrcalno, popis lijevo i kutija desno. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(ugrađeno)*: popis igara u staklu iznad stupova. |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(ugrađeno)*: igre kao tok naslovnica. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(ugrađeno)*: igre kao mreža pločica iznad slike odabrane igre.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL-ov Korium: popis na ugljenosivom, odabrana igra u svojoj kutiji s diskom. |"
+ },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Koriumove kutije u vrtuljku, naziv na vrhu. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: naslovnice u lepezi u perspektivi iznad maglice. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: okvir PSBBN Flowa s popisom i odabranom naslovnicom. |"
+ },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Stavi svoju temu u izdanje (i na stranicu THEMES svakog RIPPS2)"
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Izrađivači tema su dobrodošli, i oni za RiptOPL: RiptOPL tema već radi na RIPPS2 pogonu, a\n[THEME_KEYS.md](docs/THEME_KEYS.md) dodaje ono što RIPPS2 može povrh toga."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Napravi fork ovog repozitorija** i stavi svoju temu u `themes/thm_<Name>/`: njezin `conf_theme.cfg`, slike, fontove i neobvezni `sound/`,\n   sve u toj jednoj mapi (PS2 čita jednu mapu)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Prati [AGENTS.md](AGENTS.md)**: zaglavlje o nastanku na vrhu `conf_theme.cfg` (naziv, autor, datumi nastanka i\n   ažuriranja, autor svakog resursa), rječnik ključeva, svaki PNG s 8-bitnom paletom (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Provjeri je**: `python3 tools/check_theme.py themes/thm_<Name>` bez grešaka, zatim je pokreni u PCSX2 (System > Start File,\n   RIPPS2.elf) ili na PS2: raspored, kretanje i prijelazi vide se samo tamo."
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Otvori pull request** s nazivom teme, opisom u jednom retku za stranicu THEMES, RIPPS2 buildom na kojem si testirao, te\n   kratkim isječkom ili nekoliko snimaka zaslona u samom pull requestu (slike se ne commitaju u repozitorij)."
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. Kad je testirana i spojena, dobiva svoj redak u `tools/make_release_assets.py`, njezin `.tar` i redak `themes.txt` idu u\n   rolling izdanje, njezin GIF ide u `media/themes` u RIPPS2, a RIPPS2 stranica THEMES nudi je svima. Autor je naveden u zaglavlju i u\n   [themes/README.md](themes/README.md)."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Pitanja ili tema koju želiš prvo pokazati: [Discord](https://discord.gg/Z7m9u5kby) ili\n[RIPPS2 nit na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | RiptOPL-ovi ugrađeni izgledi kao mape tema, svaki s drugim rasporedom. Korium: popis na ugljenosivom, odabrana igra u plavoj kutiji s diskom, pogoni kao red sjajnih ikona. Korium Coverflow: iste kutije u RiptOPL-ovu Coverflowu (tri ili pet, kako postavlja Settings > Flow and Grid). PSBBN Flow: naslovnice u lepezi u perspektivi iznad maglice, prema Game Collection iz PSBBN Definitive Projecta. PSBBN List: njegova maglica s popisom i odabranom naslovnicom. Obje PSBBN teme zadržavaju crne trake zaglavlja i savjeta na svakoj stranici, a njihova stranica s informacijama je RIPFLOW-ov raspored između njih (RIPPS2 značke, ocjena, dvije snimke zaslona naizmjence); naziv odabrane igre stoji središnje pri vrhu fontom Roboto na sve četiri. Koriumove vlastite značke su u mapama vrijednosti (`vmode/ntsc_Vmode.png` ...), gdje ih RIPPS2 traži u temi-mapi. Svaka nosi RiptOPL-ove slike i osam zvukova, slobodni Istok Web umjesto RiptOPL-ova vlastitog fonta i `CREDITS.txt`; kategorije su u izborniku START (`category_layout=menu`). Zasluge: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` kod PSBBN Flowa) |"
  }
 }

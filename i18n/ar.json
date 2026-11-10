@@ -7,13 +7,29 @@
   "en": "0c45826c8579",
   "t": "## اصنع سمتك"
  },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## ضع ثيمك في الإصدار (وفي صفحة THEMES لكل RIPPS2)"
+ },
  "1144ffa53adf": {
   "en": "1144ffa53adf",
   "t": "## السمات"
  },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: علب Korium في دوّار، والاسم في الأعلى. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: الأغلفة مفرودة كالمروحة بمنظور فوق سديم. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: إطار PSBBN Flow مع قائمة والغلاف المختار. |"
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. يشغّل **CHECK FOR UPDATES** الشبكة ويسأل GitHub عمّا في [الإصدار rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) لهذا المستودع."
+ },
  "1a94fa398820": {
   "en": "1a94fa398820",
   "t": "| `tools/png8.py` | يجعل كل صورة PNG بلوحة ألوان 8 بت: يحتفظ بها RIPPS2 كخامات 8 بت، ربع ذاكرة VRAM. |"
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. اخترْه من **Settings > Interface > Theme**."
  },
  "2652c582cb93": {
   "en": "2652c582cb93",
@@ -27,9 +43,25 @@
   "en": "3e0cae90dd36",
   "t": "| **الصوت** | مجلد `sound/` بأي من الأحداث الخمسة عشر (الإقلاع، المؤشر، التأكيد، دخول الصفحة وخروجها، التشغيل، القرص...) و`sound/bgm.ogg` لموسيقاها الخاصة. |"
  },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. يعرض **STATUS > Downloads and Updates** عدد الثيمات لديك (`2 themes installed`) قبل أن يتصل بالإنترنت."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **اعمل fork لهذا المستودع** وضع ثيمك في `themes/thm_<Name>/`: ملف `conf_theme.cfg` والصور والخطوط و`sound/` الاختياري،\n   كلها في ذلك المجلد الواحد (PS2 يقرأ مجلداً واحداً)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **اتبع [AGENTS.md](AGENTS.md)**: ترويسة الإنشاء في أعلى `conf_theme.cfg` (الاسم، الصانع، تاريخا الإنشاء والتحديث،\n   صانع كل ملف)، وقاموس المفاتيح، وكل PNG بلوحة ألوان 8 بت (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
  "446021ba8a7b": {
   "en": "446021ba8a7b",
   "t": "| **RIPGRID** *(مدمجة في RIPPS2 منذ البناء 91: اخترها من الإعدادات > الواجهة > السمة)* | شاشة Adapt المصنفرة وشريطها الجانبي والألعاب في شبكة أغلفة 4x2 في المنتصف؛ يتنفس الاختيار بتوهج ناعم ويميل بالعصا اليمنى، وتعرض الألعاب بلا غلاف رقمها التسلسلي بخط بكسلي، وتتنقل الدائرة بين المصادر. إبقاء العصا اليمنى 0,42 ث يقلب العلبة المختارة إلى ظهرها (البناء 97؛ وتبقى مقلوبة)، وتدخل الصفحات وتخرج بـ L2 / R2 أو عند حافة الصف، ويظهر قرص اللعبة عند تشغيلها، ويقف اسم اللعبة المختارة تحت الشبكة بخط RIPPS2 Sleek Bold. تأتي داخل ELF، لذا لم تعد في هذه الحزمة. | مدمجة |"
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. بعد اختباره ودمجه، يحصل على سطره في `tools/make_release_assets.py`، ويذهب ملف `.tar` وسطر `themes.txt` إلى\n   الإصدار rolling، ويذهب GIF الخاص به إلى `media/themes` في RIPPS2، وتعرضه صفحة THEMES في RIPPS2 للجميع. يُذكر صانعه في ترويسته وفي\n   [themes/README.md](themes/README.md)."
  },
  "4e08d416026d": {
   "en": "4e08d416026d",
@@ -47,6 +79,10 @@
   "en": "53285e51ab94",
   "t": "- **أبقِ SELECT مضغوطًا 4,2 ثوانٍ** على قائمة الألعاب للانتقال إلى السمة التالية (الضغطة السريعة ما زالت تحدّث القائمة)."
  },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## مباشرة على PS2: صفحة THEMES (RIPPS2 build 162 فما فوق)"
+ },
  "619d902079f1": {
   "en": "619d902079f1",
   "t": "<h1 align=\"center\">سمات RIPPS2</h1>"
@@ -54,6 +90,10 @@
  "679a2187fbce": {
   "en": "679a2187fbce",
   "t": "يبدأ كل `conf_theme.cfg` هنا بترويسة الإنشاء (الاسم، والصانع، وتاريخا الإنشاء والتحديث، والشكر)، ثم **مسرد المفاتيح** ([docs/key_glossary.cfg](docs/key_glossary.cfg): كل مفتاح يمكن للسمة استخدامه، كتعليقات)، ثم السمة. انسخ المسرد إلى إعدادات سمتك ليبقى في متناول يدك."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | مظاهر RiptOPL المدمجة كمجلدات ثيمات، مع تخطيط ثانٍ لكل منها. Korium: القائمة على لون الفحم، واللعبة المختارة في علبتها الزرقاء مع القرص، والأقراص كصف من الأيقونات اللامعة. Korium Coverflow: العلب نفسها في Coverflow الخاص بـ RiptOPL (ثلاث أو خمس، حسب Settings > Flow and Grid). PSBBN Flow: الأغلفة مفرودة كالمروحة بمنظور فوق سديم، على غرار Game Collection في PSBBN Definitive Project. PSBBN List: سديمه مع قائمة والغلاف المختار. يحتفظ ثيما PSBBN بشريطي الترويسة والتلميحات الأسودين في كل صفحة، وصفحة المعلومات فيهما هي تخطيط RIPFLOW بينهما (شارات RIPPS2 والتقييم ولقطتا شاشة بالتناوب)؛ ويقع اسم اللعبة المختارة في منتصف الأعلى بخط Roboto في الأربعة جميعاً. شارات Korium الخاصة في مجلدات القيم (`vmode/ntsc_Vmode.png` ...)، حيث يبحث عنها RIPPS2 لثيم المجلد. يحمل كل منها صور RiptOPL وثمانية أصوات، وخط Istok Web المجاني بدلاً من خط RiptOPL الخاص، وملف `CREDITS.txt`؛ والتصنيفات في قائمة START (`category_layout=menu`). الشكر: Berion وKrahJohlito وRipto وdarkladark وCosmicScale. | build 103 (`type=PSBBNFlow` الخاص بـ PSBBN Flow) |"
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
@@ -67,9 +107,21 @@
   "en": "7051ebfe012c",
   "t": "| **الحركة** | ميل بالعصا اليمنى يحرك صفحة كاملة كورقة واحدة (أو غلافًا واحدًا)، وانتقالات بين القائمة وصفحة المعلومات، وصور تدخل بنعومة، وأوصاف تتمرر، وعروض شرائح في صفحة المعلومات، واسم المصدر كإشعار. |"
  },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. يسرد **THEMES** كل ثيم هناك مع حجمه ونبذة قصيرة، وكل واحد **Current** أو **Update** أو **Not installed**،\n   وتحتها **Added by hand**: الثيمات في مجلد `THM` لديك وليست في الإصدار (ثيماتك، أو ثيم RiptOPL\n   نسخته)، لترى كل ما لديك في مكان واحد."
+ },
  "731008b29b9b": {
   "en": "731008b29b9b",
   "t": "| **المظهر** | ألواح زجاج مصنفر فوق صورة كل لعبة، وطبقة مصنفرة بملء الشاشة، وأشرطة جانبية، وزجاج شفاف، و**شبكة** أغلفة، وعلبة RIPPS2 مع انعكاس، ولقطات 4:3 على 16:9، وخلفيات مقصوصة عريضة، والأبراج أو بدونها. |"
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **افتح pull request** باسم الثيم، ونبذة من سطر واحد لصفحة THEMES، وbuild الـ RIPPS2 الذي جرّبت عليه، ومقطعاً\n   قصيراً أو بضع لقطات شاشة في الـ pull request نفسه (الصور لا تُضاف إلى المستودع)."
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[نزّل الثيمات](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt وAdapt Rx وKorium وKorium Coverflow وPSBBN Flow وPSBBN List؛ لكل منها ملف `.tar` خاص، إصدار واحد، دائماً الأحدث) | يحتاج Adapt إلى [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) أو أحدث، ومظاهر RiptOPL إلى build 163 | **RIPGRID** و**RIPFLOW** مدمجان في RIPPS2: لا شيء لنسخه | [RIPPS2](https://github.com/akilluminati47/RIPPS2)، واجهة PS2 | اعرض ثيمك أو اسأل عن أحدها في [موضوع RIPPS2 على psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -86,6 +138,10 @@
  "8e9c8a7f0e1e": {
   "en": "8e9c8a7f0e1e",
   "t": "| **Adapt** / **Adapt Rx** | سمة Adapt من akilluminati47 ‏(RiptOPL): صورة كل لعبة تحت زجاج مصنفر (مكبّرة لا ممطوطة، بنسبة 16:9) مع الشريط الجانبي لـ Adapt كشريط مصنفر على اليسار، وغلاف اللعبة في علبة RIPPS2 مع انعكاسه والقرص في جانب، والقائمة على زجاج شفاف في الجانب الآخر (تبدّل Rx مكان القائمة والعلبة، وتضع LAUNCH DISC على يمين الشريط فوق قرصها). يقع القرص دائمًا تحت LAUNCH DISC مباشرة. صفحة معلومات على زجاج شفاف مع لقطات 4:3، تميل بالعصا اليمنى كورقة واحدة؛ انتقالات بين الصفحات، والإعدادات فوق الأعمدة، ولا أبراج في صفحات الألعاب. لا أصوات خاصة بها (منذ 12/10/2026): تُشغَّل الأصوات التي استخرجتها في مجلد AUDIO. يظهر اسم المصدر فجأة (منذ البناء 81 كإشعار: ALL GAMES، HDD GAMES...). منذ الإصدار 113 صارت الفئات الثلاث رموزًا في الشريط الجانبي المصنفر (`category_layout=sidebar`، البناء 113): يفتح زر اليسار في القائمة درج كل فئة بجانبها. منذ الإصدار 115 كل سمة هي ملفها `conf_theme.cfg` وملفها `SCR43.png`. تعرض علبة القائمة الغلاف الأمامي ثم الخلفي بتلاشٍ متداخل؛ وتضع صفحة المعلومات نصها في الجهة المقابلة للقائمة (Adapt يمينًا، Adapt Rx يسارًا). | البناء 80 |"
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **افحصه**: `python3 tools/check_theme.py themes/thm_<Name>` دون أخطاء، ثم شغّله في PCSX2 (System > Start File،\n   RIPPS2.elf) أو على PS2: التخطيط والحركة والتلاشي لا تظهر إلا هناك."
  },
  "92c67cd0325f": {
   "en": "92c67cd0325f",
@@ -111,17 +167,45 @@
   "en": "ba4e6cde3c2e",
   "t": "| **اللون** | ألوان السمة و**Colors and More** الخاص بها: سمة الألوان (RIPPS2، Ember، Blood، Ectoplasm، Amethyst، Bone)، وشريط الفئات، والتلميحات، والرموز، وترتيب الفئات. والكلمة الأخيرة دائمًا للمستخدم. |"
  },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "يحمل الإصدار كل ثيم كملف `thm_<Name>.tar` خاص به إضافة إلى `themes.txt` (سطر لكل ثيم: الملف، المجلد، الاسم، النبذة)،\nولا شيء غير ذلك: للتثبيت يدوياً، فك ضغط ملف `.tar` في مجلد `THM`. يظهر الثيم الموجود في الإصدار في صفحة THEMES لكل RIPPS2\nعند الفحص التالي."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "أسئلة أو ثيم تريد عرضه أولاً: [Discord](https://discord.gg/Z7m9u5kby) أو\n[موضوع RIPPS2 على psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "يثبّت RIPPS2 هذه الثيمات بنفسه عبر الشبكة، واحداً تلو الآخر، دون كمبيوتر ودون zip:"
+ },
  "cadea0c18980": {
   "en": "cadea0c18980",
   "t": "التثبيت: انسخ مجلد `thm_...` إلى مجلد `THM` على وحدة التخزين (USB أو HDD أو MMCE أو بطاقة الذاكرة)، كأي سمة لـ OPL، ثم اخترها من الإعدادات > الواجهة > السمة في RIPPS2، أو أبقِ SELECT مضغوطًا على قائمة الألعاب 4,2 ثوانٍ للتنقل بين السمات. RIPGRID وRIPFLOW موجودتان أصلًا."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: صورة كل لعبة تحت زجاج مصنفر، والقائمة على زجاج شفاف بجانبها. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt معكوس: القائمة على اليسار والعلبة على اليمين. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(مدمج)*: قائمة الألعاب في زجاج فوق الأعمدة. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
   "t": "| `tools/gen_adapt_family.py` | يكتب Adapt وAdapt Rx من تخطيط واحد، كلًّا بترويسته والمسرد (حرّر هذا الملف لا ملفات `conf_theme.cfg` الخاصة بهما؛ واضبط `EDITION_DATE` الخاص به حين يتغيران). |"
  },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. يثبّت **Cross** ذلك الثيم في `THM` على قرصك. يأتي عبر HTTPS، ويُتحقق منه ببصمة SHA-256 من GitHub،\n   ولا يستبدل المجلد القديم إلا بعد اكتماله، فالتنزيل المقطوع يُبقي الثيم الذي لديك."
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "صنّاع الثيمات مرحّب بهم، ومنهم صنّاع ثيمات RiptOPL: ثيم RiptOPL يعمل أصلاً على محرك RIPPS2، ويضيف\n[THEME_KEYS.md](docs/THEME_KEYS.md) ما يستطيعه RIPPS2 فوق ذلك."
+ },
  "e5e575c74786": {
   "en": "e5e575c74786",
   "t": "| | ما يمكن للسمة فعله |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(مدمج)*: الألعاب كتدفق من الأغلفة. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(مدمج)*: الألعاب كشبكة من البلاط فوق صورة اللعبة المختارة. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium من RiptOPL: القائمة على لون الفحم، واللعبة المختارة في علبتها مع القرص. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

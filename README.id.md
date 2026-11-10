@@ -63,7 +63,60 @@ Tak perlu membangun ulang ELF. Andalkan build-nya, beri ia tema.</p>
 </p>
 <p align="center"><sub>Ditulis untuk manusia dan agen pemrograman sekaligus: <a href="AGENTS.md">AGENTS.md</a> berisi aturannya (<code>CLAUDE.md</code>, <code>GEMINI.md</code>, dan <code>.github/copilot-instructions.md</code> merujuk ke sana), <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> semua yang dilakukan mesin, dan alat-alatnya memeriksa tema sebelum mendekati PS2.</sub></p>
 
-> **[Unduh temanya](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; edisi 136, 03/11/2026: nama sumber di atas daftar dengan sidebar, hanya Pop In saat kategori di atas; dua berkas per tema, `conf_theme.cfg` dan `SCR43.png`, sisanya milik RIPPS2 sendiri; satu rilis, selalu yang terbaru) | butuh [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) atau lebih baru (fon bawaan, lencana, kotak, dan tanda tunggunya) | **RIPGRID** dan **RIPFLOW** sudah ada di dalam RIPPS2: tak ada yang perlu disalin | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end PS2 | pamerkan tema Anda atau tanyakan tentang tema di [utas RIPPS2 di psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[Unduh tema](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; masing-masing `.tar` sendiri, satu rilis, selalu yang terbaru) | Adapt butuh [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) atau lebih baru, tampilan RiptOPL butuh build 163 | **RIPGRID** dan **RIPFLOW** sudah bawaan RIPPS2: tidak perlu menyalin apa pun | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end PS2 | pamerkan temamu atau tanyakan soal tema di [utas RIPPS2 di psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## Langsung di PS2: halaman THEMES (RIPPS2 build 162 ke atas)
+
+RIPPS2 memasang tema-tema ini sendiri lewat jaringan, satu per satu, tanpa PC dan tanpa zip:
+
+1. **STATUS > Downloads and Updates** menunjukkan berapa tema yang kamu punya (`2 themes installed`) sebelum terhubung ke internet.
+2. **CHECK FOR UPDATES** menyalakan jaringan dan menanyakan ke GitHub apa saja isi [rilis rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) repo ini.
+3. **THEMES** mendaftar setiap tema di sana lengkap dengan ukuran dan deskripsi singkat, masing-masing **Current**, **Update**, atau **Not installed**,
+   dan di bawahnya, **Added by hand**: tema di folder `THM`-mu yang tidak ada di rilis (buatanmu, atau tema RiptOPL yang
+   kamu salin), jadi kamu bisa melihat semua yang kamu punya di satu tempat.
+4. **Cross** memasang satu tema itu ke `THM` di drive-mu. Datang lewat HTTPS, diperiksa dengan digest SHA-256 dari GitHub,
+   dan baru mengganti folder lama setelah utuh, jadi unduhan yang terputus tetap menyimpan tema yang kamu punya.
+5. Pilih di **Settings > Interface > Theme**.
+
+Rilis membawa tiap tema sebagai `thm_<Name>.tar` sendiri ditambah `themes.txt` (satu baris per tema: berkas, folder, nama, deskripsi),
+dan tidak ada yang lain: untuk memasang manual, ekstrak `.tar`-nya ke folder `THM`-mu. Tema di rilis muncul di halaman THEMES setiap RIPPS2
+pada pengecekan berikutnya.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: gambar tiap gim di bawah kaca buram, daftarnya di kaca bening di sebelahnya. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt dicerminkan, daftar di kiri dan kotak di kanan. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(bawaan)*: daftar gim dalam kaca di atas pilar. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(bawaan)*: gim sebagai aliran sampul. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(bawaan)*: gim sebagai kisi ubin di atas gambar gim yang dipilih. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: Korium dari RiptOPL: daftar di atas warna arang, gim yang dipilih dalam kotaknya dengan disc. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: kotak-kotak Korium dalam karusel, nama di atas. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: sampul terkipas dalam perspektif di atas nebula. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: bingkai PSBBN Flow dengan daftar dan sampul yang dipilih. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## Pasang temamu di rilis (dan di halaman THEMES setiap RIPPS2)
+
+Pembuat tema dipersilakan, termasuk pembuat tema RiptOPL: tema RiptOPL sudah berjalan di mesin RIPPS2, dan
+[THEME_KEYS.md](docs/THEME_KEYS.md) menambahkan apa lagi yang bisa dilakukan RIPPS2.
+
+1. **Fork repo ini** dan taruh temamu di `themes/thm_<Name>/`: `conf_theme.cfg`, gambar, font, dan `sound/` opsional,
+   semuanya dalam satu folder itu (PS2 membaca satu folder).
+2. **Ikuti [AGENTS.md](AGENTS.md)**: header pembuatan di bagian atas `conf_theme.cfg` (nama, pembuat, tanggal dibuat dan diperbarui,
+   pembuat setiap aset), glosarium kunci, setiap PNG berpalet 8 bit (`python3 tools/png8.py themes/thm_<Name>`).
+3. **Periksa**: `python3 tools/check_theme.py themes/thm_<Name>` tanpa galat, lalu jalankan di PCSX2 (System > Start File,
+   RIPPS2.elf) atau di PS2: tata letak, gerakan, dan efek pudar hanya terlihat di sana.
+4. **Buka pull request** dengan nama tema, deskripsi satu baris untuk halaman THEMES, build RIPPS2 tempat kamu mengujinya, dan
+   klip singkat atau beberapa tangkapan layar di pull request itu sendiri (gambar tidak di-commit ke repo).
+5. Setelah diuji dan digabung, tema itu mendapat barisnya di `tools/make_release_assets.py`, `.tar` dan baris `themes.txt`-nya masuk ke
+   rilis rolling, GIF-nya masuk ke `media/themes` milik RIPPS2, dan halaman THEMES RIPPS2 menawarkannya ke semua orang. Pembuatnya dicantumkan di headernya dan di
+   [themes/README.md](themes/README.md).
+
+Pertanyaan atau tema untuk dipamerkan dulu: [Discord](https://discord.gg/Z7m9u5kby) atau
+[utas RIPPS2 di psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/).
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ Tak perlu membangun ulang ELF. Andalkan build-nya, beri ia tema.</p>
 | Tema | Tampilan | Butuh RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | Adapt karya akilluminati47 (RiptOPL): gambar tiap gim di bawah kaca buram (diperbesar, tidak diregangkan, dalam 16:9) dengan bilah samping Adapt sebagai strip buram di kiri, sampul gim dalam kotak RIPPS2 dengan pantulannya dan cakram di satu sisi, daftar di atas kaca bening di sisi lain (Rx menukar daftar dan kotak, serta menaruh LAUNCH DISC di kanan bilah, di atas cakramnya). Cakram selalu tepat di bawah LAUNCH DISC. Halaman info di atas kaca bening dengan tangkapan layar 4:3, yang miring dengan stik kanan sebagai satu lembar; transisi antarhalaman, Pengaturan di atas pilar, tanpa menara di halaman gim. Tanpa suara sendiri (sejak 12/10/2026): suara yang Anda rip ke folder AUDIO yang diputar. Nama sumber muncul tiba-tiba (sejak build 81 sebagai notifikasi: ALL GAMES, HDD GAMES...). Sejak edisi 113 ketiga kategori menjadi glif di bilah samping buram (`category_layout=sidebar`, build 113): Kiri pada daftar membuka laci masing-masing di sebelahnya. Sejak edisi 115 tiap tema hanyalah `conf_theme.cfg` dan `SCR43.png`-nya. Kotak di daftar menampilkan sampul depan, lalu belakang, dengan transisi memudar; halaman info menaruh teksnya di sisi berlawanan dengan daftar (Adapt di kanan, Adapt Rx di kiri). | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Tampilan bawaan RiptOPL sebagai folder tema, dan tata letak kedua untuk masing-masing. Korium: daftar di atas warna arang, gim yang dipilih dalam kotak birunya dengan disc, drive sebagai deretan ikon mengilap. Korium Coverflow: kotak yang sama di Coverflow RiptOPL (tiga atau lima, sesuai Settings > Flow and Grid). PSBBN Flow: sampul terkipas dalam perspektif di atas nebula, mengikuti Game Collection dari PSBBN Definitive Project. PSBBN List: nebulanya dengan daftar dan sampul yang dipilih. Kedua tema PSBBN mempertahankan pita header dan petunjuk hitam di setiap halaman, dan halaman infonya adalah tata letak RIPFLOW di antara keduanya (lencana RIPPS2, peringkat, dua tangkapan layar bergantian); nama gim yang dipilih berada di tengah atas dengan Roboto pada keempatnya. Lencana milik Korium ada di folder nilai (`vmode/ntsc_Vmode.png` ...), tempat RIPPS2 mencarinya untuk tema folder. Masing-masing membawa gambar RiptOPL dan delapan suara, font gratis Istok Web sebagai pengganti font RiptOPL sendiri, dan `CREDITS.txt`; kategori ada di menu START (`category_layout=menu`). Kredit: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` milik PSBBN Flow) |
 | **RIPGRID** *(bawaan RIPPS2 sejak build 91: pilih di Pengaturan > Antarmuka > Tema)* | Layar buram dan bilah samping Adapt dengan gim dalam kisi sampul 4x2 di tengah; pilihan "bernapas" dengan cahaya lembut dan miring dengan stik kanan, gim tanpa sampul menampilkan nomor serinya dengan huruf piksel, dan Lingkaran mengganti sumber. Menahan stik kanan 0,42 detik membalik kotak yang dipilih ke sampul belakang (build 97; tetap terbalik), halaman masuk dan keluar dengan L2 / R2 atau di tepi baris, cakram gim muncul saat dijalankan, dan nama gim yang dipilih ada di bawah kisi dengan RIPPS2 Sleek Bold. Ia ada di dalam ELF, jadi tak lagi ada di paket ini. | bawaan |
 
 Pemasangan: salin folder `thm_...` ke folder `THM` di drive Anda (USB, HDD, MMCE, kartu memori), seperti tema OPL mana pun, lalu pilih di Pengaturan > Antarmuka > Tema RIPPS2, atau tahan SELECT di daftar gim selama 4,2 detik untuk berganti tema. RIPGRID dan RIPFLOW sudah ada di sana.

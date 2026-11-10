@@ -63,7 +63,60 @@ Walang ELF na kailangang i-build ulit. Umasa sa build, bigyan ito ng tema.</p>
 </p>
 <p align="center"><sub>Isinulat para sa mga tao at sa mga coding agent: nasa <a href="AGENTS.md">AGENTS.md</a> ang mga patakaran (tumuturo rito ang <code>CLAUDE.md</code>, <code>GEMINI.md</code> at <code>.github/copilot-instructions.md</code>), nasa <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> ang lahat ng ginagawa ng engine, at sinusuri ng mga tool ang tema bago pa ito lumapit sa isang PS2.</sub></p>
 
-> **[I-download ang mga tema](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; edisyon 136, 03/11/2026: ang pangalan ng source sa ibabaw ng listahan kapag may sidebar, Pop In lang kapag nasa itaas ang mga kategorya; dalawang file bawat tema, `conf_theme.cfg` at `SCR43.png`, ang iba ay sariling gamit ng RIPPS2; iisang release, laging pinakabago) | kailangan ang [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) o mas bago (ang built-in na font, badge, case at palatandaan ng paghihintay nito) | nakapaloob na sa RIPPS2 ang **RIPGRID** at **RIPFLOW**: walang kokopyahin | [RIPPS2](https://github.com/akilluminati47/RIPPS2), ang front end ng PS2 | ipakita ang iyong tema o magtanong tungkol sa isa sa [thread ng RIPPS2 sa psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[I-download ang mga tema](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; bawat isa ay may sariling `.tar`, isang release, laging pinakabago) | Kailangan ng Adapt ang [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) o mas bago, ang mga hitsura ng RiptOPL ay build 163 | Ang **RIPGRID** at **RIPFLOW** ay nakapaloob na sa RIPPS2: walang kokopyahin | [RIPPS2](https://github.com/akilluminati47/RIPPS2), ang front end ng PS2 | ipakita ang tema mo o magtanong tungkol sa isa sa [thread ng RIPPS2 sa psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## Diretso sa PS2: ang pahina ng THEMES (RIPPS2 build 162 at mas bago)
+
+Mismong ang RIPPS2 ang nag-i-install ng mga temang ito sa network, isa-isa, nang walang PC at walang zip:
+
+1. Ipinapakita ng **STATUS > Downloads and Updates** kung ilang tema ang mayroon ka (`2 themes installed`) bago pa kumonekta sa internet.
+2. Sinisimulan ng **CHECK FOR UPDATES** ang network at tinatanong ang GitHub kung ano ang nasa [rolling release](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) ng repo na ito.
+3. Inililista ng **THEMES** ang bawat tema roon kasama ang laki at maikling paglalarawan, bawat isa ay **Current**, **Update** o **Not installed**,
+   at sa ilalim nito, ang **Added by hand**: ang mga tema sa iyong `THM` folder na wala sa release (sa iyo, o isang tema ng RiptOPL na
+   kinopya mo), para makita mo ang lahat ng mayroon ka sa iisang lugar.
+4. Ini-install ng **Cross** ang temang iyon sa `THM` sa iyong drive. Dumarating ito sa HTTPS, sinusuri laban sa SHA-256 digest ng GitHub,
+   at pinapalitan lang ang lumang folder kapag buo na, kaya ang naputol na download ay nananatili sa temang mayroon ka.
+5. Piliin ito sa **Settings > Interface > Theme**.
+
+Dala ng release ang bawat tema bilang sarili nitong `thm_<Name>.tar` at `themes.txt` (isang linya bawat tema: file, folder, pangalan, paglalarawan),
+at wala nang iba: para mag-install nang mano-mano, i-unpack ang `.tar` nito sa iyong `THM` folder. Ang temang nasa release ay lalabas sa THEMES page ng bawat RIPPS2
+sa susunod na pagsuri nito.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: ang larawan ng bawat laro sa ilalim ng frosted glass, ang listahan sa malinaw na salamin sa tabi nito. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt na binaligtad: ang listahan sa kaliwa at ang case sa kanan. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(nakapaloob)*: ang listahan ng laro sa salamin sa ibabaw ng mga haligi. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(nakapaloob)*: ang mga laro bilang daloy ng mga cover. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(nakapaloob)*: ang mga laro bilang grid ng mga tile sa ibabaw ng larawan ng napiling laro. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: ang Korium ng RiptOPL: ang listahan sa uling na kulay, ang napiling laro sa case nito kasama ang disc. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: ang mga case ng Korium sa isang carousel, ang pangalan sa itaas. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: ang mga cover na nakabukadkad na parang pamaypay sa perspektiba sa ibabaw ng nebula. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: ang frame ng PSBBN Flow na may listahan at ang napiling cover. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## Ilagay ang tema mo sa release (at sa THEMES page ng bawat RIPPS2)
+
+Malugod na tinatanggap ang mga gumagawa ng tema, kasama ang mga gumagawa ng tema ng RiptOPL: tumatakbo na ang tema ng RiptOPL sa engine ng RIPPS2, at
+idinaragdag ng [THEME_KEYS.md](docs/THEME_KEYS.md) ang kaya pang gawin ng RIPPS2.
+
+1. **I-fork ang repo na ito** at ilagay ang tema mo sa `themes/thm_<Name>/`: ang `conf_theme.cfg` nito, mga larawan, font at opsyonal na `sound/`,
+   lahat sa iisang folder na iyon (iisang folder ang binabasa ng PS2).
+2. **Sundin ang [AGENTS.md](AGENTS.md)**: ang creation header sa itaas ng `conf_theme.cfg` (pangalan, gumawa, petsa ng paggawa at pag-update,
+   gumawa ng bawat asset), ang glosaryo ng mga key, bawat PNG ay 8-bit palette (`python3 tools/png8.py themes/thm_<Name>`).
+3. **Suriin ito**: `python3 tools/check_theme.py themes/thm_<Name>` nang walang error, saka patakbuhin sa PCSX2 (System > Start File,
+   RIPPS2.elf) o sa PS2: ang layout, galaw at fade ay makikita lang doon.
+4. **Magbukas ng pull request** na may pangalan ng tema, isang-linyang paglalarawan para sa THEMES page, ang RIPPS2 build na pinagsubukan mo, at
+   maikling clip o ilang screenshot sa mismong pull request (hindi kino-commit ang mga larawan sa repo).
+5. Kapag nasubukan at na-merge na, magkakaroon ito ng linya sa `tools/make_release_assets.py`, ang `.tar` nito at linya ng `themes.txt` ay mapupunta sa
+   rolling release, ang GIF nito ay mapupunta sa `media/themes` ng RIPPS2, at iaalok ito ng THEMES page ng RIPPS2 sa lahat. Binibigyan ng kredito ang gumawa sa header nito at sa
+   [themes/README.md](themes/README.md).
+
+Mga tanong o temang ipapakita muna: [Discord](https://discord.gg/Z7m9u5kby) o
+[ang thread ng RIPPS2 sa psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/).
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ Walang ELF na kailangang i-build ulit. Umasa sa build, bigyan ito ng tema.</p>
 | Tema | Itsura | Kailangang RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | Ang Adapt ni akilluminati47 (RiptOPL): ang larawan ng bawat laro sa ilalim ng frosted glass (pinalaki, hindi binanat, sa 16:9) na may sidebar ng Adapt bilang frosted na guhit sa kaliwa, ang cover ng laro sa case ng RIPPS2 kasama ang repleksiyon nito at ang disc sa isang gilid, ang listahan sa malinaw na salamin sa kabila (pinagpapalit ng Rx ang listahan at ang case, at inilalagay ang LAUNCH DISC sa kanan ng bar, sa ibabaw ng disc nito). Laging nasa ilalim mismo ng LAUNCH DISC ang disc. Info page sa malinaw na salamin na may 4:3 na screenshot, na tumatagilid sa kanang stick bilang iisang pahina; transisyon sa pagitan ng mga pahina, Settings sa ibabaw ng mga haligi, walang tore sa mga pahina ng laro. Walang sariling tunog (mula 12/10/2026): ang mga tunog na ni-rip mo sa AUDIO folder ang tumutugtog. Biglang lumilitaw ang pangalan ng source (mula build 81 bilang abiso: ALL GAMES, HDD GAMES...). Mula edisyon 113, glyph sa frosted na sidebar ang tatlong kategorya (`category_layout=sidebar`, build 113): binubuksan ng Kaliwa sa listahan ang drawer ng bawat isa sa tabi nito. Mula edisyon 115, ang bawat tema ay ang `conf_theme.cfg` at `SCR43.png` nito. Ipinapakita ng case sa listahan ang harapang cover, saka ang likod, na may crossfade; inilalagay ng info page ang teksto nito sa kabilang gilid ng listahan (Adapt sa kanan, Adapt Rx sa kaliwa). | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Ang mga built-in na hitsura ng RiptOPL bilang mga theme folder, at pangalawang layout ng bawat isa. Korium: ang listahan sa uling na kulay, ang napiling laro sa asul na case nito kasama ang disc, ang mga drive bilang hanay ng makikintab na icon. Korium Coverflow: ang parehong mga case sa Coverflow ng RiptOPL (tatlo o lima, ayon sa Settings > Flow and Grid). PSBBN Flow: ang mga cover na nakabukadkad na parang pamaypay sa perspektiba sa ibabaw ng nebula, ayon sa Game Collection ng PSBBN Definitive Project. PSBBN List: ang nebula nito na may listahan at ang napiling cover. Pinananatili ng parehong tema ng PSBBN ang itim na header at hint band sa bawat pahina, at ang info page nila ay ang layout ng RIPFLOW sa pagitan ng mga ito (mga badge ng RIPPS2, ang rating, dalawang screenshot na salitan); ang pangalan ng napiling laro ay nasa gitna sa itaas sa Roboto sa lahat ng apat. Ang sariling mga badge ng Korium ay nasa mga value folder (`vmode/ntsc_Vmode.png` ...), kung saan hinahanap ng RIPPS2 ang mga ito para sa folder theme. Bawat isa ay may dalang mga larawan ng RiptOPL at walong tunog, ang libreng Istok Web kapalit ng sariling font ng RiptOPL, at isang `CREDITS.txt`; ang mga kategorya ay nasa START menu (`category_layout=menu`). Mga kredito: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (ang `type=PSBBNFlow` ng PSBBN Flow) |
 | **RIPGRID** *(nakapaloob sa RIPPS2 mula build 91: piliin sa Settings > Interface > Theme)* | Ang frosted na screen at sidebar ng Adapt, ang mga laro ay nasa nakagitnang 4x2 na grid ng mga cover; humihinga ang napili nang may malambot na liwanag at tumatagilid sa kanang stick, ipinapakita ng mga larong walang cover ang serial nila sa pixel na letra, at pinapalitan ng Bilog ang mga source. Ang pagpindot sa kanang stick nang 0.42 s ay binabaligtad ang napiling case sa likod na cover nito (build 97; nananatili itong baligtad), pumapasok at lumalabas ang mga pahina sa L2 / R2 o sa gilid ng isang hanay, lumilitaw ang disc ng laro pagsisimula nito, at nasa ilalim ng grid ang pangalan ng napiling laro sa RIPPS2 Sleek Bold. Kasama na ito sa ELF, kaya wala na ito sa pack na ito. | built-in |
 
 Pag-install: kopyahin ang isang `thm_...` folder sa isang `THM` folder sa iyong drive (USB, HDD, MMCE, memory card), gaya ng anumang tema ng OPL, saka piliin ito sa Settings > Interface > Theme ng RIPPS2, o pindutin nang matagal ang SELECT sa listahan ng laro nang 4.2 segundo para lumipat-lipat ng tema. Naroon na ang RIPGRID at RIPFLOW.

@@ -134,5 +134,89 @@
  "f81bd15c8d50": {
   "en": "f81bd15c8d50",
   "t": "| [docs/key_glossary.cfg](docs/key_glossary.cfg) | Każdy klucz na jednej stronie, jako komentarze `#`: słowniczek na początku każdego `conf_theme.cfg` tutaj. |"
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Pobierz motywy](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; każdy we własnym `.tar`, jedno wydanie, zawsze najnowsze) | Adapt wymaga [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) lub nowszego, wyglądy RiptOPL build 163 | **RIPGRID** i **RIPFLOW** są wbudowane w RIPPS2: nic do kopiowania | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end na PS2 | pokaż swój motyw albo zapytaj o któryś w [wątku RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+ },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Prosto na PS2: strona THEMES (RIPPS2 build 162 i nowsze)"
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 sam instaluje te motywy przez sieć, jeden po drugim, bez komputera i bez zipa:"
+ },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates** pokazuje, ile masz motywów (`2 themes installed`), zanim cokolwiek pójdzie do sieci."
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** uruchamia sieć i pyta GitHub, co jest w [wydaniu rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) tego repozytorium."
+ },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES** wypisuje każdy motyw stamtąd z rozmiarem i krótkim opisem, każdy jako **Current**, **Update** lub **Not installed**,\n   a pod nimi **Added by hand**: motywy z twojego folderu `THM`, których nie ma w wydaniu (twoje albo motyw RiptOPL, który\n   skopiowałeś), żebyś widział wszystko, co masz, w jednym miejscu."
+ },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** instaluje ten jeden motyw w `THM` na twoim dysku. Przychodzi przez HTTPS, jest sprawdzany względem skrótu SHA-256 z GitHuba\n   i zastępuje stary folder dopiero wtedy, gdy jest kompletny, więc przerwane pobieranie zostawia motyw, który miałeś."
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Wybierz go w **Settings > Interface > Theme**."
+ },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "Wydanie zawiera każdy motyw jako osobny `thm_<Name>.tar` oraz `themes.txt` (jedna linia na motyw: plik, folder, nazwa, opis),\ni nic więcej: aby zainstalować jeden ręcznie, rozpakuj jego `.tar` do swojego folderu `THM`. Motyw z wydania pojawia się na stronie THEMES każdego RIPPS2 przy\nnastępnym sprawdzeniu."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: grafika każdej gry pod matowym szkłem, obok lista na przezroczystym szkle. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt w odbiciu lustrzanym, lista po lewej, pudełko po prawej. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(wbudowany)*: lista gier w szkle nad filarami. |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(wbudowany)*: gry jako strumień okładek. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(wbudowany)*: gry jako siatka kafelków nad grafiką wybranej gry.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium z RiptOPL: lista na grafitowym tle, wybrana gra w pudełku z płytą. |"
+ },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: pudełka Korium w karuzeli, nazwa na górze. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: okładki w wachlarzu w perspektywie nad mgławicą. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: rama PSBBN Flow z listą i wybraną okładką. |"
+ },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Umieść swój motyw w wydaniu (i na stronie THEMES każdego RIPPS2)"
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Twórcy motywów są mile widziani, także ci z RiptOPL: motyw RiptOPL już działa na silniku RIPPS2, a\n[THEME_KEYS.md](docs/THEME_KEYS.md) dodaje to, co RIPPS2 potrafi ponadto."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Zrób fork tego repozytorium** i umieść swój motyw w `themes/thm_<Name>/`: jego `conf_theme.cfg`, obrazy, czcionki i opcjonalny `sound/`,\n   wszystko w tym jednym folderze (PS2 czyta jeden folder)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Postępuj według [AGENTS.md](AGENTS.md)**: nagłówek tworzenia na górze `conf_theme.cfg` (nazwa, autor, daty utworzenia i\n   aktualizacji, autor każdego zasobu), słownik kluczy, każdy PNG z 8-bitową paletą (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Sprawdź go**: `python3 tools/check_theme.py themes/thm_<Name>` bez błędów, potem uruchom w PCSX2 (System > Start File,\n   RIPPS2.elf) albo na PS2: układ, ruch i zanikanie widać tylko tam."
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Otwórz pull request** z nazwą motywu, jednoliniowym opisem na stronę THEMES, buildem RIPPS2, na którym testowałeś, oraz\n   krótkim klipem lub kilkoma zrzutami ekranu w samym pull requeście (obrazów nie commituje się do repozytorium)."
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. Gdy zostanie przetestowany i scalony, dostaje swoją linię w `tools/make_release_assets.py`, jego `.tar` i linia `themes.txt` trafiają do\n   wydania rolling, jego GIF trafia do `media/themes` w RIPPS2, a strona THEMES w RIPPS2 oferuje go wszystkim. Autor jest wymieniony w nagłówku i w\n   [themes/README.md](themes/README.md)."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Pytania albo motyw do pokazania najpierw: [Discord](https://discord.gg/Z7m9u5kby) lub\n[wątek RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Wbudowane wyglądy RiptOPL jako foldery motywów, każdy z drugim układem. Korium: lista na grafitowym tle, wybrana gra w niebieskim pudełku z płytą, napędy jako rząd błyszczących ikon. Korium Coverflow: te same pudełka w Coverflow z RiptOPL (trzy lub pięć, zależnie od Settings > Flow and Grid). PSBBN Flow: okładki w wachlarzu w perspektywie nad mgławicą, na wzór Game Collection z PSBBN Definitive Project. PSBBN List: jego mgławica z listą i wybraną okładką. Oba motywy PSBBN zachowują czarne pasy nagłówka i podpowiedzi na każdej stronie, a ich strona informacji to układ RIPFLOW pomiędzy nimi (odznaki RIPPS2, ocena, dwa zrzuty ekranu na przemian); nazwa wybranej gry stoi na środku u góry czcionką Roboto we wszystkich czterech. Własne odznaki Korium są w folderach wartości (`vmode/ntsc_Vmode.png` ...), tam gdzie RIPPS2 szuka ich w motywie-folderze. Każdy zawiera obrazy i osiem dźwięków RiptOPL, wolną czcionkę Istok Web zamiast własnej czcionki RiptOPL oraz `CREDITS.txt`; kategorie są w menu START (`category_layout=menu`). Autorzy: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` z PSBBN Flow) |"
  }
 }

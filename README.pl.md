@@ -63,7 +63,60 @@ Bez przebudowy ELF. Zaufaj buildowi, nadaj mu motyw.</p>
 </p>
 <p align="center"><sub>Napisane dla ludzi i agentów programistycznych: <a href="AGENTS.md">AGENTS.md</a> zawiera zasady (<code>CLAUDE.md</code>, <code>GEMINI.md</code> i <code>.github/copilot-instructions.md</code> do niego odsyłają), <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> wszystko, co robi silnik, a narzędzia sprawdzają motyw, zanim zbliży się do PS2.</sub></p>
 
-> **[Pobierz motywy](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; edycja 136, 03.11.2026: nazwa źródła nad listą z paskiem bocznym, samo Pop In z kategoriami u góry; dwa pliki na motyw, `conf_theme.cfg` i `SCR43.png`, wszystko inne pochodzi z RIPPS2; jedno wydanie, zawsze najnowsze) | wymaga [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) lub nowszego (jego wbudowanej czcionki, odznak, pudełka i znacznika oczekiwania) | **RIPGRID** i **RIPFLOW** są wbudowane w RIPPS2: nic do kopiowania | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end PS2 | pokaż swój motyw albo zapytaj o jakiś w [wątku RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[Pobierz motywy](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; każdy we własnym `.tar`, jedno wydanie, zawsze najnowsze) | Adapt wymaga [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) lub nowszego, wyglądy RiptOPL build 163 | **RIPGRID** i **RIPFLOW** są wbudowane w RIPPS2: nic do kopiowania | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end na PS2 | pokaż swój motyw albo zapytaj o któryś w [wątku RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## Prosto na PS2: strona THEMES (RIPPS2 build 162 i nowsze)
+
+RIPPS2 sam instaluje te motywy przez sieć, jeden po drugim, bez komputera i bez zipa:
+
+1. **STATUS > Downloads and Updates** pokazuje, ile masz motywów (`2 themes installed`), zanim cokolwiek pójdzie do sieci.
+2. **CHECK FOR UPDATES** uruchamia sieć i pyta GitHub, co jest w [wydaniu rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) tego repozytorium.
+3. **THEMES** wypisuje każdy motyw stamtąd z rozmiarem i krótkim opisem, każdy jako **Current**, **Update** lub **Not installed**,
+   a pod nimi **Added by hand**: motywy z twojego folderu `THM`, których nie ma w wydaniu (twoje albo motyw RiptOPL, który
+   skopiowałeś), żebyś widział wszystko, co masz, w jednym miejscu.
+4. **Cross** instaluje ten jeden motyw w `THM` na twoim dysku. Przychodzi przez HTTPS, jest sprawdzany względem skrótu SHA-256 z GitHuba
+   i zastępuje stary folder dopiero wtedy, gdy jest kompletny, więc przerwane pobieranie zostawia motyw, który miałeś.
+5. Wybierz go w **Settings > Interface > Theme**.
+
+Wydanie zawiera każdy motyw jako osobny `thm_<Name>.tar` oraz `themes.txt` (jedna linia na motyw: plik, folder, nazwa, opis),
+i nic więcej: aby zainstalować jeden ręcznie, rozpakuj jego `.tar` do swojego folderu `THM`. Motyw z wydania pojawia się na stronie THEMES każdego RIPPS2 przy
+następnym sprawdzeniu.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: grafika każdej gry pod matowym szkłem, obok lista na przezroczystym szkle. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt w odbiciu lustrzanym, lista po lewej, pudełko po prawej. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(wbudowany)*: lista gier w szkle nad filarami. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(wbudowany)*: gry jako strumień okładek. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(wbudowany)*: gry jako siatka kafelków nad grafiką wybranej gry.  | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: Korium z RiptOPL: lista na grafitowym tle, wybrana gra w pudełku z płytą. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: pudełka Korium w karuzeli, nazwa na górze. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: okładki w wachlarzu w perspektywie nad mgławicą. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: rama PSBBN Flow z listą i wybraną okładką. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## Umieść swój motyw w wydaniu (i na stronie THEMES każdego RIPPS2)
+
+Twórcy motywów są mile widziani, także ci z RiptOPL: motyw RiptOPL już działa na silniku RIPPS2, a
+[THEME_KEYS.md](docs/THEME_KEYS.md) dodaje to, co RIPPS2 potrafi ponadto.
+
+1. **Zrób fork tego repozytorium** i umieść swój motyw w `themes/thm_<Name>/`: jego `conf_theme.cfg`, obrazy, czcionki i opcjonalny `sound/`,
+   wszystko w tym jednym folderze (PS2 czyta jeden folder).
+2. **Postępuj według [AGENTS.md](AGENTS.md)**: nagłówek tworzenia na górze `conf_theme.cfg` (nazwa, autor, daty utworzenia i
+   aktualizacji, autor każdego zasobu), słownik kluczy, każdy PNG z 8-bitową paletą (`python3 tools/png8.py themes/thm_<Name>`).
+3. **Sprawdź go**: `python3 tools/check_theme.py themes/thm_<Name>` bez błędów, potem uruchom w PCSX2 (System > Start File,
+   RIPPS2.elf) albo na PS2: układ, ruch i zanikanie widać tylko tam.
+4. **Otwórz pull request** z nazwą motywu, jednoliniowym opisem na stronę THEMES, buildem RIPPS2, na którym testowałeś, oraz
+   krótkim klipem lub kilkoma zrzutami ekranu w samym pull requeście (obrazów nie commituje się do repozytorium).
+5. Gdy zostanie przetestowany i scalony, dostaje swoją linię w `tools/make_release_assets.py`, jego `.tar` i linia `themes.txt` trafiają do
+   wydania rolling, jego GIF trafia do `media/themes` w RIPPS2, a strona THEMES w RIPPS2 oferuje go wszystkim. Autor jest wymieniony w nagłówku i w
+   [themes/README.md](themes/README.md).
+
+Pytania albo motyw do pokazania najpierw: [Discord](https://discord.gg/Z7m9u5kby) lub
+[wątek RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/).
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ Bez przebudowy ELF. Zaufaj buildowi, nadaj mu motyw.</p>
 | Motyw | Wygląd | Wymaga RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | Adapt autorstwa akilluminati47 (RiptOPL): grafika każdej gry pod matowym szkłem (powiększona, nie rozciągnięta, w 16:9) z paskiem bocznym Adapt jako matowym pasem po lewej, okładka gry w pudełku RIPPS2 z odbiciem i płyta po jednej stronie, lista na przezroczystym szkle po drugiej (Rx zamienia listę z pudełkiem i stawia LAUNCH DISC po prawej stronie paska, nad płytą). Płyta zawsze leży tuż pod LAUNCH DISC. Strona informacji na przezroczystym szkle ze zrzutami 4:3, przechylana prawą gałką jako jeden arkusz; przejścia między stronami, Ustawienia nad kolumnami, bez wież na stronach gier. Bez własnych dźwięków (od 12.10.2026): grają twoje zgrane dźwięki z folderu AUDIO. Nazwa źródła wskakuje na ekran (od builda 81 jako powiadomienie: ALL GAMES, HDD GAMES...). Od edycji 113 trzy kategorie to glify w matowym pasku bocznym (`category_layout=sidebar`, build 113): Lewo na liście otwiera obok szufladę każdej z nich. Od edycji 115 każdy motyw to jego `conf_theme.cfg` i `SCR43.png`. Pudełko na liście pokazuje przód, potem tył, z przenikaniem; strona informacji umieszcza tekst po przeciwnej stronie niż lista (Adapt po prawej, Adapt Rx po lewej). | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Wbudowane wyglądy RiptOPL jako foldery motywów, każdy z drugim układem. Korium: lista na grafitowym tle, wybrana gra w niebieskim pudełku z płytą, napędy jako rząd błyszczących ikon. Korium Coverflow: te same pudełka w Coverflow z RiptOPL (trzy lub pięć, zależnie od Settings > Flow and Grid). PSBBN Flow: okładki w wachlarzu w perspektywie nad mgławicą, na wzór Game Collection z PSBBN Definitive Project. PSBBN List: jego mgławica z listą i wybraną okładką. Oba motywy PSBBN zachowują czarne pasy nagłówka i podpowiedzi na każdej stronie, a ich strona informacji to układ RIPFLOW pomiędzy nimi (odznaki RIPPS2, ocena, dwa zrzuty ekranu na przemian); nazwa wybranej gry stoi na środku u góry czcionką Roboto we wszystkich czterech. Własne odznaki Korium są w folderach wartości (`vmode/ntsc_Vmode.png` ...), tam gdzie RIPPS2 szuka ich w motywie-folderze. Każdy zawiera obrazy i osiem dźwięków RiptOPL, wolną czcionkę Istok Web zamiast własnej czcionki RiptOPL oraz `CREDITS.txt`; kategorie są w menu START (`category_layout=menu`). Autorzy: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` z PSBBN Flow) |
 | **RIPGRID** *(wbudowany w RIPPS2 od builda 91: wybierz go w Ustawienia > Interfejs > Motyw)* | Matowy ekran i pasek boczny Adapt z grami w wyśrodkowanej siatce okładek 4x2; zaznaczenie oddycha delikatną poświatą i przechyla się prawą gałką, gry bez okładki pokazują numer seryjny pikselową czcionką, a Kółko przełącza źródła. Przytrzymanie prawej gałki przez 0,42 s odwraca wybrane pudełko tyłem (build 97; zostaje odwrócone), strony wsuwają się i wysuwają z L2 / R2 lub na krawędzi rzędu, płyta gry wskakuje przy uruchomieniu, a nazwa wybranej gry stoi pod siatką w RIPPS2 Sleek Bold. Jest w środku ELF, więc nie ma go już w tej paczce. | wbudowany |
 
 Instalacja: skopiuj folder `thm_...` do folderu `THM` na swoim nośniku (USB, HDD, MMCE, karta pamięci), jak każdy motyw OPL, a potem wybierz go w RIPPS2 w Ustawienia > Interfejs > Motyw albo przytrzymaj SELECT na liście gier przez 4,2 sekundy, by przechodzić między motywami. RIPGRID i RIPFLOW już tam są.

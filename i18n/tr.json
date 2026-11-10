@@ -7,13 +7,29 @@
   "en": "0c45826c8579",
   "t": "## Kendi temanızı yapın"
  },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Temanı sürüme ekle (ve her RIPPS2'nin THEMES sayfasına)"
+ },
  "1144ffa53adf": {
   "en": "1144ffa53adf",
   "t": "## Temalar"
  },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Korium'un kutuları bir karuselde, ad üstte. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: kapaklar bir bulutsunun üzerinde perspektifle yelpaze gibi açılmış. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: PSBBN Flow'un çerçevesi, bir liste ve seçilen kapakla. |"
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** ağı başlatır ve GitHub'a bu deponun [rolling sürümünde](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) neler olduğunu sorar."
+ },
  "1a94fa398820": {
   "en": "1a94fa398820",
   "t": "| `tools/png8.py` | Her görseli 8 bitlik paletli PNG yapar: RIPPS2 bunları 8 bitlik doku olarak, VRAM’in dörtte birinde tutar. |"
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. **Settings > Interface > Theme** içinden seç."
  },
  "2652c582cb93": {
   "en": "2652c582cb93",
@@ -27,9 +43,25 @@
   "en": "3e0cae90dd36",
   "t": "| **Ses** | 15 olaydan herhangi birini içeren bir `sound/` klasörü (açılış, imleç, onay, sayfaya giriş ve çıkış, oyun başlatma, disk...) ve kendi müziği için `sound/bgm.ogg`. |"
  },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates**, internete çıkmadan önce kaç temanız olduğunu gösterir (`2 themes installed`)."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Bu depoyu fork'la** ve temanı `themes/thm_<Name>/` içine koy: `conf_theme.cfg`, görseller, yazı tipleri ve isteğe bağlı `sound/`,\n   hepsi o tek klasörde (PS2 tek klasör okur)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **[AGENTS.md](AGENTS.md) dosyasını izle**: `conf_theme.cfg` başındaki oluşturma başlığı (ad, yapımcı, oluşturma ve güncelleme\n   tarihleri, her öğenin yapımcısı), anahtar sözlüğü, her PNG 8 bit paletli (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
  "446021ba8a7b": {
   "en": "446021ba8a7b",
   "t": "| **RIPGRID** *(91. derlemeden beri RIPPS2’ye yerleşik: Ayarlar > Arayüz > Tema’dan seçin)* | Adapt’in buzlu ekranı ve kenar çubuğu, oyunlar ortalanmış 4x2 kapak ızgarasında; seçim yumuşak bir parıltıyla nefes alır ve sağ çubukla eğilir, kapağı olmayan oyunlar seri numaralarını piksel yazıyla gösterir, Daire ise kaynaklar arasında geçiş yapar. Sağ çubuğu 0,42 sn tutmak seçili kutuyu arka kapağına çevirir (97. derleme; öyle kalır), sayfalar L2 / R2 ile ya da bir satırın kenarında girip çıkar, oyunun diski başlarken belirir, seçili oyunun adı da ızgaranın altında RIPPS2 Sleek Bold ile durur. ELF’in içinde gelir, bu yüzden artık bu pakette değildir. | yerleşik |"
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. Test edilip birleştirildikten sonra `tools/make_release_assets.py` içinde satırını alır, `.tar` dosyası ve `themes.txt` satırı\n   rolling sürüme gider, GIF'i RIPPS2'nin `media/themes` klasörüne girer ve RIPPS2'nin THEMES sayfası onu herkese sunar. Yapımcısı başlığında ve\n   [themes/README.md](themes/README.md) içinde anılır."
  },
  "4e08d416026d": {
   "en": "4e08d416026d",
@@ -47,6 +79,10 @@
   "en": "53285e51ab94",
   "t": "- Sonraki temaya geçmek için oyun listesinde **SELECT’i 4,2 saniye basılı tutun** (kısa bir basış listeyi yine yeniler)."
  },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Doğrudan PS2'den: THEMES sayfası (RIPPS2 build 162 ve üstü)"
+ },
  "619d902079f1": {
   "en": "619d902079f1",
   "t": "<h1 align=\"center\">RIPPS2 temaları</h1>"
@@ -54,6 +90,10 @@
  "679a2187fbce": {
   "en": "679a2187fbce",
   "t": "Buradaki her `conf_theme.cfg` oluşturma başlığıyla (ad, yapan, oluşturma ve güncelleme tarihleri, teşekkürler), ardından **anahtar sözlüğüyle** ([docs/key_glossary.cfg](docs/key_glossary.cfg): bir temanın kullanabileceği her anahtar, yorum olarak), ardından temayla başlar. Sözlüğü elinizin altında olsun diye kendi temanızın yapılandırmasına kopyalayın."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | RiptOPL'ün yerleşik görünümleri tema klasörleri olarak ve her birinin ikinci bir düzeni. Korium: liste kömür rengi üzerinde, seçilen oyun mavi kutusunda diskiyle, sürücüler parlak simgelerden oluşan bir sıra olarak. Korium Coverflow: aynı kutular RiptOPL'ün Coverflow'unda (üç veya beş, Settings > Flow and Grid ayarına göre). PSBBN Flow: kapaklar bir bulutsunun üzerinde perspektifle yelpaze gibi açılmış, PSBBN Definitive Project'in Game Collection'ı örnek alınarak. PSBBN List: aynı bulutsu, bir liste ve seçilen kapakla. İki PSBBN teması da her sayfada siyah başlık ve ipucu bantlarını korur; bilgi sayfaları bunların arasında RIPFLOW'un düzenidir (RIPPS2'nin rozetleri, puan, sırayla iki ekran görüntüsü); seçilen oyunun adı dördünde de üstte ortada Roboto ile durur. Korium'un kendi rozetleri değer klasörlerindedir (`vmode/ntsc_Vmode.png` ...), RIPPS2 klasör temaları için onları orada arar. Her biri RiptOPL'ün görsellerini ve sekiz sesi, RiptOPL'ün kendi yazı tipi yerine ücretsiz Istok Web'i ve bir `CREDITS.txt` getirir; kategoriler START menüsündedir (`category_layout=menu`). Emeği geçenler: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (PSBBN Flow'un `type=PSBBNFlow` ayarı) |"
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
@@ -67,9 +107,21 @@
   "en": "7051ebfe012c",
   "t": "| **Hareket** | Bütün bir sayfayı tek yaprak (ya da tek kapak) gibi oynatan sağ çubuk eğimi, liste ile bilgi sayfası arasında geçişler, yumuşakça giren görseller, kayan açıklamalar, bilgi sayfasında slayt gösterileri, bildirim olarak kaynağın adı. |"
  },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES**, oradaki her temayı boyutu ve kısa bir açıklamayla listeler; her biri **Current**, **Update** veya **Not installed** olarak görünür,\n   altlarında ise **Added by hand** yer alır: `THM` klasörünüzdeki ve sürümde olmayan temalar (sizin yaptıklarınız ya da kopyaladığınız\n   bir RiptOPL teması), böylece elinizdeki her şeyi tek yerde görürsünüz."
+ },
  "731008b29b9b": {
   "en": "731008b29b9b",
   "t": "| **Görünüm** | Her oyunun görselinin üstünde buzlu cam paneller, tam ekran buzlu katman, kenar çubukları, şeffaf cam, bir kapak **ızgarası**, yansımalı RIPPS2 kutusu, 16:9’da 4:3 ekran görüntüleri, geniş kırpılmış arka planlar, kuleler açık ya da kapalı. |"
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Bir pull request aç**: temanın adı, THEMES sayfası için tek satırlık açıklama, denediğin RIPPS2 build'i ve\n   pull request'in kendisinde kısa bir klip veya birkaç ekran görüntüsü ile (görseller depoya eklenmez)."
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Temaları indir](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; her biri kendi `.tar` dosyası, tek sürüm, hep en yenisi) | Adapt için [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) veya üstü gerekir, RiptOPL görünümleri için build 163 | **RIPGRID** ve **RIPFLOW** RIPPS2'ye yerleşiktir: kopyalanacak bir şey yok | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2 arayüzü | temanı göster ya da bir tema hakkında [psx-place'teki RIPPS2 konusunda](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) sor"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -86,6 +138,10 @@
  "8e9c8a7f0e1e": {
   "en": "8e9c8a7f0e1e",
   "t": "| **Adapt** / **Adapt Rx** | akilluminati47’nin Adapt’i (RiptOPL): her oyunun görseli buzlu cam altında (16:9’da büyütülmüş, gerilmemiş), solda buzlu bir şerit olarak Adapt’in kenar çubuğu, bir yanda oyunun kapağı yansımasıyla RIPPS2 kutusunda ve disk, diğer yanda şeffaf cam üzerinde liste (Rx listeyle kutunun yerini değiştirir ve LAUNCH DISC’i çubuğun sağına, diskinin üstüne koyar). Disk her zaman LAUNCH DISC’in hemen altındadır. Şeffaf cam üzerinde 4:3 ekran görüntülü bilgi sayfası, sağ çubukla tek bir yaprak gibi eğilir; sayfalar arası geçişler, sütunların üstünde Ayarlar, oyun sayfalarında kule yok. Kendi sesleri yok (12.10.2026’dan beri): AUDIO klasörünüze çıkardığınız sesler çalar. Kaynağın adı belirir (81. derlemeden beri bildirim olarak: ALL GAMES, HDD GAMES...). 113. sürümden beri üç kategori buzlu kenar çubuğunda gliflerdir (`category_layout=sidebar`, 113. derleme): listede Sol, her birinin çekmecesini yanında açar. 115. sürümden beri her tema kendi `conf_theme.cfg` ve `SCR43.png` dosyasıdır. Listedeki kutu önce ön kapağı, sonra arka kapağı geçişle gösterir; bilgi sayfası metnini listenin karşı tarafına koyar (Adapt sağda, Adapt Rx solda). | 80. derleme |"
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Denetle**: `python3 tools/check_theme.py themes/thm_<Name>` hatasız çalışsın, sonra PCSX2'de (System > Start File,\n   RIPPS2.elf) veya bir PS2'de çalıştır: yerleşim, hareket ve geçişler yalnızca orada görünür."
  },
  "92c67cd0325f": {
   "en": "92c67cd0325f",
@@ -111,17 +167,45 @@
   "en": "ba4e6cde3c2e",
   "t": "| **Renk** | Temanın renkleri ve kendi **Colors and More** ayarı: renk teması (RIPPS2, Ember, Blood, Ectoplasm, Amethyst, Bone), kategori çubuğu, ipuçları, glifler, kategori sırası. Son söz her zaman kullanıcınındır. |"
  },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "Sürüm her temayı kendi `thm_<Name>.tar` dosyası olarak ve bir de `themes.txt` ile (tema başına bir satır: dosya, klasör, ad, açıklama) taşır,\nbaşka hiçbir şey yok: elle kurmak için `.tar` dosyasını `THM` klasörünüze açın. Sürümdeki bir tema, her RIPPS2'nin THEMES sayfasında\nbir sonraki denetimde görünür."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Sorular veya önce göstermek istediğin bir tema: [Discord](https://discord.gg/Z7m9u5kby) ya da\n[psx-place'teki RIPPS2 konusu](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 bu temaları ağ üzerinden kendisi kurar, tek tek, PC ve zip olmadan:"
+ },
  "cadea0c18980": {
   "en": "cadea0c18980",
   "t": "Kurulum: bir `thm_...` klasörünü sürücünüzdeki bir `THM` klasörüne kopyalayın (USB, HDD, MMCE, hafıza kartı), her OPL temasında olduğu gibi; sonra RIPPS2’de Ayarlar > Arayüz > Tema’dan seçin ya da temalar arasında geçmek için oyun listesinde SELECT’i 4,2 saniye basılı tutun. RIPGRID ve RIPFLOW zaten orada."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: her oyunun görseli buzlu camın altında, liste yanında şeffaf camda. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt aynalanmış: liste solda, kutu sağda. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(yerleşik)*: oyun listesi sütunların üzerinde camda. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
   "t": "| `tools/gen_adapt_family.py` | Adapt ve Adapt Rx’i tek bir düzenden, her birini başlığı ve sözlüğüyle yazar (bunu düzenleyin, onların `conf_theme.cfg` dosyalarını değil; değiştiklerinde `EDITION_DATE` değerini ayarlayın). |"
  },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** o temayı sürücünüzdeki `THM` içine kurar. HTTPS ile gelir, GitHub'ın SHA-256 özetiyle doğrulanır\n   ve eski klasörün yerini ancak tamamlandığında alır; yani yarıda kesilen bir indirme eldeki temayı korur."
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Tema yapımcıları, RiptOPL tema yapımcıları dahil, memnuniyetle karşılanır: bir RiptOPL teması RIPPS2'nin motorunda zaten çalışır ve\n[THEME_KEYS.md](docs/THEME_KEYS.md) RIPPS2'nin bunun üstüne neler yapabildiğini ekler."
+ },
  "e5e575c74786": {
   "en": "e5e575c74786",
   "t": "| | Bir tema neler yapabilir |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(yerleşik)*: oyunlar bir kapak akışı olarak. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(yerleşik)*: oyunlar, seçilen oyunun görseli üzerinde bir karo ızgarası olarak. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL'ün Korium'u: liste kömür rengi üzerinde, seçilen oyun diskiyle kutusunda. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

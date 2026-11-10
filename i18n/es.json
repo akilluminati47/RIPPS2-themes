@@ -134,5 +134,89 @@
  "f81bd15c8d50": {
   "en": "f81bd15c8d50",
   "t": "| [docs/key_glossary.cfg](docs/key_glossary.cfg) | Todas las claves en una página, como comentarios `#`: el glosario al principio de cada `conf_theme.cfg` de aquí. |"
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Descarga los temas](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; cada uno en su propio `.tar`, una sola versión, siempre la más nueva) | Adapt necesita [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) o posterior, los looks de RiptOPL el build 163 | **RIPGRID** y **RIPFLOW** vienen dentro de RIPPS2: nada que copiar | [RIPPS2](https://github.com/akilluminati47/RIPPS2), el front end de PS2 | enseña tu tema o pregunta por alguno en [el hilo de RIPPS2 en psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+ },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Directo a la PS2: la página THEMES (RIPPS2 build 162 y posterior)"
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "RIPPS2 instala estos temas él mismo por la red, de uno en uno, sin PC y sin zip:"
+ },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. **STATUS > Downloads and Updates** muestra cuántos temas tienes (`2 themes installed`) antes de conectarse."
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. **CHECK FOR UPDATES** inicia la red y pregunta a GitHub qué hay en la [versión rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) de este repo."
+ },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. **THEMES** lista cada tema de ahí con su tamaño y una breve descripción, cada uno **Current**, **Update** o **Not installed**,\n   y debajo, **Added by hand**: los temas de tu carpeta `THM` que no están en la versión (tuyos, o un tema de RiptOPL que\n   copiaste), para que veas todo lo que tienes en un solo sitio."
+ },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. **Cross** instala ese tema en `THM` de tu disco. Llega por HTTPS, se comprueba con el SHA-256 de GitHub\n   y solo reemplaza la carpeta anterior cuando está completo, así que una descarga cortada conserva el tema que tenías."
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Elígelo en **Settings > Interface > Theme**."
+ },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "La versión lleva cada tema como su propio `thm_<Name>.tar` más `themes.txt` (una línea por tema: archivo, carpeta, nombre, descripción),\ny nada más: para instalar uno a mano, descomprime su `.tar` en tu carpeta `THM`. Un tema de la versión aparece en la página THEMES de todos los RIPPS2 la\nsiguiente vez que comprueban."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: el arte de cada juego bajo cristal esmerilado, la lista en cristal claro a su lado. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt en espejo, la lista a la izquierda y la caja a la derecha. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(integrado)*: la lista de juegos en cristal sobre los pilares. |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(integrado)*: los juegos como un flujo de carátulas. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(integrado)*: los juegos como una cuadrícula de teselas sobre el arte del juego elegido.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: el Korium de RiptOPL: la lista sobre carbón, el juego elegido en su caja con el disco. |"
+ },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: las cajas de Korium en un carrusel, el nombre arriba. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: las carátulas en abanico en perspectiva sobre una nebulosa. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: el marco de PSBBN Flow con una lista y la carátula elegida. |"
+ },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Pon tu tema en la versión (y en la página THEMES de todos los RIPPS2)"
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "Los creadores de temas son bienvenidos, también los de RiptOPL: un tema de RiptOPL ya funciona con el motor de RIPPS2, y\n[THEME_KEYS.md](docs/THEME_KEYS.md) añade lo que RIPPS2 puede hacer además."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Haz un fork de este repo** y pon tu tema en `themes/thm_<Name>/`: su `conf_theme.cfg`, imágenes, fuentes y `sound/` opcional,\n   todo en esa única carpeta (la PS2 lee una sola carpeta)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Sigue [AGENTS.md](AGENTS.md)**: la cabecera de creación al inicio de `conf_theme.cfg` (nombre, autor, fechas de creación y\n   actualización, el autor de cada recurso), el glosario de claves, cada PNG con paleta de 8 bits (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Compruébalo**: `python3 tools/check_theme.py themes/thm_<Name>` sin errores, y luego pruébalo en PCSX2 (System > Start File,\n   RIPPS2.elf) o en una PS2: el diseño, el movimiento y los fundidos solo se ven ahí."
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Abre un pull request** con el nombre del tema, una descripción de una línea para la página THEMES, el build de RIPPS2 en el que lo probaste, y un\n   clip corto o unas capturas en el propio pull request (las imágenes no se suben al repo)."
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. Cuando esté probado y fusionado, recibe su línea en `tools/make_release_assets.py`, su `.tar` y su línea de `themes.txt` van a\n   la versión rolling, su GIF va a `media/themes` de RIPPS2, y la página THEMES de RIPPS2 se lo ofrece a todos. Su autor figura en su cabecera y en\n   [themes/README.md](themes/README.md)."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Preguntas o un tema que enseñar primero: [Discord](https://discord.gg/Z7m9u5kby) o\n[el hilo de RIPPS2 en psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | Los looks integrados de RiptOPL como carpetas de tema, y un segundo diseño de cada uno. Korium: la lista sobre carbón, el juego elegido en su caja azul con el disco, las unidades como una fila de iconos brillantes. Korium Coverflow: las mismas cajas en el Coverflow de RiptOPL (tres o cinco, según Settings > Flow and Grid). PSBBN Flow: las carátulas en abanico en perspectiva sobre una nebulosa, según la Game Collection del PSBBN Definitive Project. PSBBN List: su nebulosa con una lista y la carátula elegida. Los dos temas PSBBN mantienen las bandas negras de cabecera y de pistas en cada página, y su página de info es el diseño de RIPFLOW entre ellas (las insignias de RIPPS2, la valoración, dos capturas por turnos); el nombre del juego elegido va centrado arriba en Roboto en los cuatro. Las insignias propias de Korium están en carpetas de valores (`vmode/ntsc_Vmode.png` ...), donde RIPPS2 las busca en un tema de carpeta. Cada uno lleva las imágenes y ocho sonidos de RiptOPL, la Istok Web libre en lugar de la fuente propia de RiptOPL, y un `CREDITS.txt`; las categorías viven en el menú START (`category_layout=menu`). Créditos: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (el `type=PSBBNFlow` de PSBBN Flow) |"
  }
 }

@@ -63,7 +63,60 @@ ELF を作り直す必要はありません。ビルドに任せて、テーマ�
 </p>
 <p align="center"><sub>人にもコーディングエージェントにも向けて書かれています：<a href="AGENTS.md">AGENTS.md</a> にルールがあり（<code>CLAUDE.md</code>、<code>GEMINI.md</code>、<code>.github/copilot-instructions.md</code> はそこを指します）、<a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> にエンジンのすべてがあり、ツールはテーマが PS2 に届く前にチェックします。</sub></p>
 
-> **[テーマをダウンロード](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)**（Adapt、Adapt Rx。エディション 136、2026/11/03：サイドバーではソース名をリストの上にも表示し、カテゴリが上に並ぶときは Pop In のみにに。テーマごとに `conf_theme.cfg` と `SCR43.png` の 2 ファイル、それ以外はすべて RIPPS2 側のもの。リリースは一つ、常に最新） | [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 以降が必要（内蔵フォント、バッジ、ケース、待機マークのため） | **RIPGRID** と **RIPFLOW** は RIPPS2 に内蔵：コピー不要 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)、PS2 フロントエンド | 自分のテーマを見せたり、質問したりは [psx-place の RIPPS2 スレッド](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)へ
+> **[テーマをダウンロード](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt、Adapt Rx、Korium、Korium Coverflow、PSBBN Flow、PSBBN List。それぞれ個別の `.tar`、リリースは1つで常に最新) | Adaptには [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 以降、RiptOPLの見た目にはbuild 163が必要 | **RIPGRID** と **RIPFLOW** はRIPPS2に内蔵: コピー不要 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)、PS2のフロントエンド | 自作テーマの紹介や質問は [psx-placeのRIPPS2スレッド](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) へ
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## PS2から直接: THEMESページ (RIPPS2 build 162以降)
+
+RIPPS2はこれらのテーマをネットワーク経由で自分で1つずつインストールします。PCもzipも不要です:
+
+1. **STATUS > Downloads and Updates** には、ネットに接続する前に入っているテーマの数 (`2 themes installed`) が表示されます。
+2. **CHECK FOR UPDATES** はネットワークを開始し、このリポジトリの [rollingリリース](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) に何があるかをGitHubに問い合わせます。
+3. **THEMES** は、そこにある全テーマをサイズと短い説明つきで一覧にし、それぞれ **Current**、**Update**、**Not installed** のいずれかを示します。
+   その下に **Added by hand** があり、リリースにはない `THM` フォルダ内のテーマ (自作、またはコピーしたRiptOPLテーマ) が並ぶので、
+   持っているものをすべて1か所で確認できます。
+4. **Cross** でそのテーマ1つをドライブの `THM` にインストールします。HTTPSで届き、GitHubのSHA-256ダイジェストで確認され、
+   完全に揃ってから古いフォルダを置き換えるので、途中で切れたダウンロードでも元のテーマは残ります。
+5. **Settings > Interface > Theme** で選びます。
+
+リリースには各テーマが個別の `thm_<Name>.tar` として入り、ほかに `themes.txt` (1テーマ1行: ファイル、フォルダ、名前、説明) があるだけです。
+手動で入れるには、`.tar` を `THM` フォルダに展開してください。リリースにあるテーマは、次に確認したときすべてのRIPPS2の
+THEMESページに表示されます。
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**： 各ゲームのアートをすりガラスの下に、リストを隣の透明なガラスに。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**： Adaptを反転したもの。リストは左、ケースは右。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(内蔵)*： 柱の上のガラスにゲームリスト。 |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(内蔵)*： ゲームをカバーの流れとして表示。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(内蔵)*： 選んだゲームのアートの上に、ゲームをタイルのグリッドとして表示。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**： RiptOPLのKorium。リストは炭色の上、選んだゲームはディスク付きのケースに入った状態。 |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**： Koriumのケースをカルーセルで表示し、名前を上に。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**： カバーを星雲の上に遠近法で扇状に広げた表示。 | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**： PSBBN Flowのフレームに、リストと選んだカバー。 |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## テーマをリリースに載せる (すべてのRIPPS2のTHEMESページにも)
+
+テーマ制作者は大歓迎です。RiptOPLのテーマ制作者も歓迎します。RiptOPLのテーマはすでにRIPPS2のエンジンで動き、
+[THEME_KEYS.md](docs/THEME_KEYS.md) にはRIPPS2でさらにできることが載っています。
+
+1. **このリポジトリをforkし**、テーマを `themes/thm_<Name>/` に置きます。`conf_theme.cfg`、画像、フォント、任意の `sound/` を
+   すべてその1つのフォルダに入れます (PS2は1つのフォルダを読みます)。
+2. **[AGENTS.md](AGENTS.md) に従います**: `conf_theme.cfg` の先頭に作成ヘッダー (名前、作者、作成日と更新日、
+   各素材の作者)、キー用語集、すべてのPNGを8ビットパレットに (`python3 tools/png8.py themes/thm_<Name>`)。
+3. **確認します**: `python3 tools/check_theme.py themes/thm_<Name>` をエラーなしで通し、PCSX2 (System > Start File、
+   RIPPS2.elf) かPS2で動かします。レイアウト、動き、フェードはそこでしか確認できません。
+4. **pull requestを開きます**。テーマ名、THEMESページ用の1行の説明、テストしたRIPPS2のbuild、そして
+   短いクリップか数枚のスクリーンショットをpull request本文に添えます (画像はリポジトリにコミットしません)。
+5. テストされてマージされると、`tools/make_release_assets.py` に行が追加され、その `.tar` と `themes.txt` の行がrollingリリースに載り、
+   GIFはRIPPS2の `media/themes` に入り、RIPPS2のTHEMESページで全員に提供されます。制作者はヘッダーと
+   [themes/README.md](themes/README.md) に記載されます。
+
+質問や先に見せたいテーマは [Discord](https://discord.gg/Z7m9u5kby) または
+[psx-placeのRIPPS2スレッド](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) へ。
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@ ELF を作り直す必要はありません。ビルドに任せて、テーマ�
 | テーマ | 見た目 | 必要な RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | akilluminati47 の Adapt（RiptOPL）：各ゲームのアートをすりガラスの下に（16:9 で伸ばさず拡大）、左に Adapt のサイドバーをすりガラスの帯として、片側に RIPPS2 のケースに入ったゲームのカバーと反射、それにディスク、反対側に透明ガラスのリスト（Rx はリストとケースを入れ替え、LAUNCH DISC をバーの右、ディスクの上に置きます）。ディスクは常に LAUNCH DISC のすぐ下。情報ページは 4:3 スクリーンショット付きの透明ガラスで、右スティックで一枚のシートとして傾きます。ページ間のトランジション、柱の上の設定画面、ゲームページにはタワーなし。独自のサウンドはなし（2026/10/12 から）：AUDIO フォルダーにリッピングした音が鳴ります。ソース名がポップインします（build 81 からトースト表示：ALL GAMES、HDD GAMES...）。エディション 113 から三つのカテゴリーはすりガラスのサイドバー上のグリフ（`category_layout=sidebar`、build 113）：リストで左を押すと、それぞれの引き出しが隣に開きます。エディション 115 から、各テーマは自分の `conf_theme.cfg` と `SCR43.png` だけ。リストのケースは表カバー、次に裏カバーをクロスフェードで表示し、情報ページはテキストをリストと反対側に置きます（Adapt は右、Adapt Rx は左）。 | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | RiptOPL内蔵の見た目をテーマフォルダにしたもので、それぞれに2つ目のレイアウトがあります。Korium: リストは炭色の上、選んだゲームは青いケースにディスク付き、ドライブは光沢アイコンの列。Korium Coverflow: 同じケースをRiptOPLのCoverflowで表示 (3つか5つ、Settings > Flow and Gridの設定による)。PSBBN Flow: PSBBN Definitive ProjectのGame Collectionにならい、カバーを星雲の上に遠近法で扇状に広げた表示。PSBBN List: その星雲にリストと選んだカバー。2つのPSBBNテーマはどのページでも黒いヘッダーとヒントの帯を保ち、情報ページはその間にRIPFLOWのレイアウトを置いたものです (RIPPS2のバッジ、評価、2枚のスクリーンショットが交互に表示)。選んだゲームの名前は4つとも上部中央にRobotoで表示されます。Korium独自のバッジは値フォルダ (`vmode/ntsc_Vmode.png` ...) にあり、RIPPS2はフォルダテーマ用にそこを探します。それぞれにRiptOPLの画像と8つのサウンド、RiptOPL独自の書体の代わりに無料のIstok Web、`CREDITS.txt` が付属します。カテゴリはSTARTメニューにあります (`category_layout=menu`)。クレジット: Berion、KrahJohlito、Ripto、darkladark、CosmicScale。 | build 103 (PSBBN Flowの `type=PSBBNFlow`) |
 | **RIPGRID** *（build 91 から RIPPS2 に内蔵：設定 > インターフェース > テーマで選択）* | Adapt のすりガラス画面とサイドバーに、ゲームを中央寄せの 4x2 カバーグリッドで。選択中はやわらかく光りながら呼吸し、右スティックで傾きます。カバーのないゲームはシリアルをピクセル文字で表示し、○ボタンでソースを切り替えます。右スティックを 0.42 秒倒し続けると選んだケースが裏返り（build 97。裏のまま）、ページは L2 / R2 か行の端で出入りし、起動時にはゲームのディスクがポップインし、選んだゲームの名前がグリッドの下に RIPPS2 Sleek Bold で表示されます。ELF に入っているので、このパックにはもう含まれません。 | 内蔵 |
 
 インストール：`thm_...` フォルダーを、ドライブ（USB、HDD、MMCE、メモリーカード）の `THM` フォルダーにコピーします（ほかの OPL テーマと同じ）。そのあと RIPPS2 の設定 > インターフェース > テーマで選ぶか、ゲームリストで SELECT を 4.2 秒押し続けてテーマを順に切り替えます。RIPGRID と RIPFLOW は最初から入っています。

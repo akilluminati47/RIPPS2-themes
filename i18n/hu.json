@@ -7,13 +7,29 @@
   "en": "0c45826c8579",
   "t": "## Készítsd el a sajátodat"
  },
+ "0d16c979ec92": {
+  "en": "0d16c979ec92",
+  "t": "## Told fel a témádat a kiadásra (és minden RIPPS2 THEMES oldalára)"
+ },
  "1144ffa53adf": {
   "en": "1144ffa53adf",
   "t": "## A témák"
  },
+ "1988b4347dab": {
+  "en": "1988b4347dab",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: a Korium tokjai körhintán, felül a névvel. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: a borítók legyezőszerűen, perspektívában egy köd felett. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: a PSBBN Flow kerete listával és a kiválasztott borítóval. |"
+ },
+ "19cb5eb726ab": {
+  "en": "19cb5eb726ab",
+  "t": "2. A **CHECK FOR UPDATES** elindítja a hálózatot, és megkérdezi a GitHubot, mi van ennek a repónak a [rolling kiadásában](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling)."
+ },
  "1a94fa398820": {
   "en": "1a94fa398820",
   "t": "| `tools/png8.py` | Minden képből 8 bites palettás PNG-t készít: a RIPPS2 8 bites textúraként tartja őket, a VRAM negyedében. |"
+ },
+ "1cde23210684": {
+  "en": "1cde23210684",
+  "t": "5. Válaszd ki a **Settings > Interface > Theme** alatt."
  },
  "2652c582cb93": {
   "en": "2652c582cb93",
@@ -27,9 +43,25 @@
   "en": "3e0cae90dd36",
   "t": "| **Hang** | Egy `sound/` mappa a 15 esemény bármelyikével (indulás, kurzor, megerősítés, oldal be és ki, játékindítás, lemez...) és `sound/bgm.ogg` a saját zenéhez. |"
  },
+ "413c64e01aaf": {
+  "en": "413c64e01aaf",
+  "t": "1. A **STATUS > Downloads and Updates** megmutatja, hány témád van (`2 themes installed`), mielőtt bármi a netre menne."
+ },
+ "414968642b89": {
+  "en": "414968642b89",
+  "t": "1. **Forkold ezt a repót**, és told a témádat a `themes/thm_<Name>/` mappába: a `conf_theme.cfg`, a képek, a betűtípusok és az opcionális `sound/`,\n   mind abban az egy mappában (a PS2 egy mappát olvas)."
+ },
+ "42d12c2998df": {
+  "en": "42d12c2998df",
+  "t": "2. **Kövesd az [AGENTS.md](AGENTS.md)-t**: a `conf_theme.cfg` tetején a létrehozási fejléc (név, készítő, létrehozás és frissítés\n   dátuma, minden elem készítője), a kulcsszójegyzék, minden PNG 8 bites palettás (`python3 tools/png8.py themes/thm_<Name>`)."
+ },
  "446021ba8a7b": {
   "en": "446021ba8a7b",
   "t": "| **RIPGRID** *(a 91-es buildtől be van építve a RIPPS2-be: válaszd a Beállítások > Felület > Téma menüben)* | Az Adapt matt képernyője és oldalsávja, a játékok középre igazított 4x2-es borítórácsban; a kijelölés lágy fénnyel lélegzik és a jobb karral billen, a borító nélküli játékok pixelbetűkkel mutatják a sorozatszámukat, a Kör pedig a források között vált. A jobb kar 0,42 mp-es tartása a hátlapjára fordítja a kiválasztott tokot (97-es build; úgy is marad), az oldalak L2 / R2-vel vagy egy sor szélén csúsznak be és ki, a játék lemeze indításkor felugrik, a kiválasztott játék neve pedig a rács alatt áll RIPPS2 Sleek Bold betűvel. Az ELF-ben van, ezért már nincs ebben a csomagban. | beépített |"
+ },
+ "495176319a4e": {
+  "en": "495176319a4e",
+  "t": "5. Ha tesztelték és beolvasztották, kap egy sort a `tools/make_release_assets.py`-ban, a `.tar` fájlja és a `themes.txt` sora felkerül\n   a rolling kiadásra, a GIF-je a RIPPS2 `media/themes` mappájába megy, és a RIPPS2 THEMES oldala mindenkinek felkínálja. Készítője szerepel a fejlécében és a\n   [themes/README.md](themes/README.md)-ben."
  },
  "4e08d416026d": {
   "en": "4e08d416026d",
@@ -47,6 +79,10 @@
   "en": "53285e51ab94",
   "t": "- **Tartsd lenyomva a SELECT-et 4,2 másodpercig** a játéklistán, hogy a következő témára lépj (egy rövid nyomás továbbra is frissíti a listát)."
  },
+ "5ad1eeb7082d": {
+  "en": "5ad1eeb7082d",
+  "t": "## Egyenesen a PS2-n: a THEMES oldal (RIPPS2 build 162 vagy újabb)"
+ },
  "619d902079f1": {
   "en": "619d902079f1",
   "t": "<h1 align=\"center\">RIPPS2-témák</h1>"
@@ -54,6 +90,10 @@
  "679a2187fbce": {
   "en": "679a2187fbce",
   "t": "Minden `conf_theme.cfg` itt a létrehozási fejlécével kezdődik (név, készítő, létrehozás és frissítés dátuma, köszönet), aztán jön a **kulcsszótár** ([docs/key_glossary.cfg](docs/key_glossary.cfg): minden kulcs, amit egy téma használhat, megjegyzésként), aztán a téma. Másold a szótárat a saját témád konfigurációjába, hogy kéznél legyen."
+ },
+ "6a9aa2c8ff29": {
+  "en": "6a9aa2c8ff29",
+  "t": "| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | A RiptOPL beépített kinézetei témamappaként, mindegyikhez egy második elrendezés. Korium: a lista szénszürkén, a kiválasztott játék kék tokjában a lemezzel, a meghajtók fényes ikonok sorában. Korium Coverflow: ugyanezek a tokok a RiptOPL Coverflow-jában (három vagy öt, ahogy a Settings > Flow and Grid beállítja). PSBBN Flow: a borítók legyezőszerűen, perspektívában egy köd felett, a PSBBN Definitive Project Game Collectionje nyomán. PSBBN List: ugyanaz a köd listával és a kiválasztott borítóval. Mindkét PSBBN téma minden oldalon megtartja a fekete fejléc- és súgósávot, az infóoldaluk pedig a RIPFLOW elrendezése közöttük (a RIPPS2 jelvényei, az értékelés, két képernyőkép felváltva); a kiválasztott játék neve középen áll felül, Roboto betűvel mind a négyen. A Korium saját jelvényei értékmappákban vannak (`vmode/ntsc_Vmode.png` ...), ahol a RIPPS2 a mappatémáknál keresi őket. Mindegyik a RiptOPL képeit és nyolc hangját hozza, a RiptOPL saját betűtípusa helyett az ingyenes Istok Webet, és egy `CREDITS.txt`-t; a kategóriák a START menüben vannak (`category_layout=menu`). Közreműködők: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (a PSBBN Flow `type=PSBBNFlow`-ja) |"
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
@@ -67,9 +107,21 @@
   "en": "7051ebfe012c",
   "t": "| **Mozgás** | Jobb karos billentés, amely egy egész oldalt egy lapként mozgat (vagy egy borítót), átmenetek a lista és az infóoldal között, lágyan beúszó képek, gördülő leírások, diavetítés az infóoldalon, a forrás neve értesítésként. |"
  },
+ "72d67fdc908e": {
+  "en": "72d67fdc908e",
+  "t": "3. A **THEMES** felsorol minden ottani témát a méretével és egy rövid leírással, mindegyik **Current**, **Update** vagy **Not installed**,\n   alattuk pedig az **Added by hand**: a `THM` mappádban lévő témák, amelyek nincsenek a kiadáson (a sajátjaid, vagy egy átmásolt\n   RiptOPL téma), így mindened egy helyen látszik."
+ },
  "731008b29b9b": {
   "en": "731008b29b9b",
   "t": "| **Kinézet** | Matt üvegpanelek minden játék képe fölött, teljes képernyős matt réteg, oldalsávok, átlátszó üveg, borító-**rács**, a RIPPS2 tokja tükörképpel, 4:3-as képernyőképek 16:9-en, szélesen vágott hátterek, tornyok be vagy ki. |"
+ },
+ "74c7144cce7e": {
+  "en": "74c7144cce7e",
+  "t": "4. **Nyiss egy pull requestet** a téma nevével, egysoros leírással a THEMES oldalhoz, a RIPPS2 builddel, amelyen teszteltél, és\n   egy rövid klippel vagy néhány képernyőképpel magában a pull requestben (a képek nem kerülnek a repóba)."
+ },
+ "7b6e9686e647": {
+  "en": "7b6e9686e647",
+  "t": "> **[Töltsd le a témákat](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; mindegyik külön `.tar`, egy kiadás, mindig a legújabb) | Az Adapthoz [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) vagy újabb kell, a RiptOPL kinézetekhez build 163 | A **RIPGRID** és a **RIPFLOW** be van építve a RIPPS2-be: nincs mit másolni | [RIPPS2](https://github.com/akilluminati47/RIPPS2), a PS2 front end | mutasd meg a témádat, vagy kérdezz egyről a [RIPPS2 szálban a psx-place-en](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -86,6 +138,10 @@
  "8e9c8a7f0e1e": {
   "en": "8e9c8a7f0e1e",
   "t": "| **Adapt** / **Adapt Rx** | akilluminati47 Adaptja (RiptOPL): minden játék képe matt üveg alatt (nagyítva, nem nyújtva, 16:9-ben), bal oldalon az Adapt oldalsávja matt csíkként, az egyik oldalon a játék borítója a RIPPS2 tokjában a tükörképével és a lemezzel, a másikon a lista átlátszó üvegen (az Rx megcseréli a listát és a tokot, és a LAUNCH DISC-et a sáv jobb oldalára, a lemeze fölé teszi). A lemez mindig közvetlenül a LAUNCH DISC alatt van. Infóoldal átlátszó üvegen 4:3-as képernyőképekkel, amely a jobb karral egy lapként billen; átmenetek az oldalak között, Beállítások az oszlopok fölött, a játékoldalakon nincsenek tornyok. Nincsenek saját hangjai (2026. 10. 12. óta): az AUDIO mappádba rippelt hangok szólnak. A forrás neve felugrik (a 81-es buildtől értesítésként: ALL GAMES, HDD GAMES...). A 113. kiadástól a három kategória jelek a matt oldalsávban (`category_layout=sidebar`, 113-as build): a listán a Balra mellette kinyitja mindegyik fiókját. A 115. kiadástól minden téma a saját `conf_theme.cfg` és `SCR43.png` fájlja. A lista tokja az előlapot, majd a hátlapot mutatja áttűnéssel; az infóoldal a listával ellentétes oldalra teszi a szövegét (Adapt jobbra, Adapt Rx balra). | 80-as build |"
+ },
+ "8fc8092d5b1a": {
+  "en": "8fc8092d5b1a",
+  "t": "3. **Ellenőrizd**: `python3 tools/check_theme.py themes/thm_<Name>` hibák nélkül, majd futtasd PCSX2-ben (System > Start File,\n   RIPPS2.elf) vagy PS2-n: az elrendezés, a mozgás és az áttűnések csak ott látszanak."
  },
  "92c67cd0325f": {
   "en": "92c67cd0325f",
@@ -111,17 +167,45 @@
   "en": "ba4e6cde3c2e",
   "t": "| **Szín** | A téma színei és saját **Colors and More** beállítása: színtéma (RIPPS2, Ember, Blood, Ectoplasm, Amethyst, Bone), kategóriasáv, tippek, jelek, a kategóriák sorrendje. Az utolsó szó mindig a felhasználóé. |"
  },
+ "be3925d17878": {
+  "en": "be3925d17878",
+  "t": "A kiadás minden témát külön `thm_<Name>.tar` fájlként hordoz, plusz a `themes.txt`-t (témánként egy sor: fájl, mappa, név, leírás),\nés semmi mást: kézi telepítéshez csomagold ki a `.tar`-t a `THM` mappádba. A kiadáson lévő téma a következő ellenőrzéskor\nmegjelenik minden RIPPS2 THEMES oldalán."
+ },
+ "c243d52b2b95": {
+  "en": "c243d52b2b95",
+  "t": "Kérdés, vagy egy téma, amit először megmutatnál: [Discord](https://discord.gg/Z7m9u5kby) vagy\n[a RIPPS2 szál a psx-place-en](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)."
+ },
+ "c36a9f331f36": {
+  "en": "c36a9f331f36",
+  "t": "A RIPPS2 magától, hálózaton telepíti ezeket a témákat, egyenként, PC és zip nélkül:"
+ },
  "cadea0c18980": {
   "en": "cadea0c18980",
   "t": "Telepítés: másolj egy `thm_...` mappát egy `THM` mappába a meghajtódon (USB, HDD, MMCE, memóriakártya), mint bármely OPL-témát, majd válaszd ki a RIPPS2 Beállítások > Felület > Téma menüjében, vagy tartsd lenyomva a SELECT-et a játéklistán 4,2 másodpercig, hogy végiglépj a témákon. A RIPGRID és a RIPFLOW már ott van."
+ },
+ "d43a4d62d89f": {
+  "en": "d43a4d62d89f",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: minden játék borítója matt üveg alatt, mellette a lista tiszta üvegen. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: az Adapt tükrözve, a lista balra, a tok jobbra. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(beépített)*: a játéklista üvegben az oszlopok felett. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
   "t": "| `tools/gen_adapt_family.py` | Egy elrendezésből írja meg az Adaptot és az Adapt Rx-et, mindkettőt a fejlécével és a szótárral (ezt szerkeszd, ne a `conf_theme.cfg` fájljaikat; állítsd be az `EDITION_DATE` értékét, ha változnak). |"
  },
+ "dc6de9135916": {
+  "en": "dc6de9135916",
+  "t": "4. A **Cross** telepíti azt az egy témát a meghajtód `THM` mappájába. HTTPS-en jön, a GitHub SHA-256 kivonatával ellenőrzik,\n   és a régi mappát csak akkor váltja le, ha teljes, így egy megszakadt letöltés megtartja a meglévő témát."
+ },
+ "e23cbc04c13b": {
+  "en": "e23cbc04c13b",
+  "t": "A témakészítők szívesen látottak, a RiptOPL témakészítők is: egy RiptOPL téma már fut a RIPPS2 motorján, és a\n[THEME_KEYS.md](docs/THEME_KEYS.md) leírja, mit tud még hozzá a RIPPS2."
+ },
  "e5e575c74786": {
   "en": "e5e575c74786",
   "t": "| | Mire képes egy téma |"
+ },
+ "eef41305fca9": {
+  "en": "eef41305fca9",
+  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(beépített)*: a játékok borítók folyamaként. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(beépített)*: a játékok csempék rácsában, a kiválasztott játék képe fölött. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: a RiptOPL Koriumja: a lista szénszürkén, a kiválasztott játék tokban a lemezzel. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

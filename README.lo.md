@@ -63,7 +63,60 @@
 </p>
 <p align="center"><sub>ຂຽນສຳລັບທັງຄົນ ແລະ ຕົວແທນຂຽນໂປຣແກຣມ: <a href="AGENTS.md">AGENTS.md</a> ມີກົດ (<code>CLAUDE.md</code>, <code>GEMINI.md</code> ແລະ <code>.github/copilot-instructions.md</code> ຊີ້ໄປຫາມັນ), <a href="docs/THEME_KEYS.md">THEME_KEYS.md</a> ມີທຸກຢ່າງທີ່ເຄື່ອງຈັກເຮັດ, ແລະເຄື່ອງມືກວດທີມກ່ອນມັນຈະໄປໃກ້ PS2.</sub></p>
 
-> **[ດາວໂຫຼດທີມ](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; ສະບັບ 136, 03/11/2026: ຊື່ແຫຼ່ງຢູ່ເທິງລາຍການເມື່ອມີແຖບຂ້າງ, ມີແຕ່ Pop In ເມື່ອໝວດຢູ່ດ້ານເທິງ; ສອງໄຟລ໌ຕໍ່ທີມ, `conf_theme.cfg` ແລະ `SCR43.png`, ທີ່ເຫຼືອເປັນຂອງ RIPPS2 ເອງ; ການປ່ອຍດຽວ, ໃໝ່ສຸດສະເໝີ) | ຕ້ອງການ [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ຫຼືໃໝ່ກວ່າ (ຟອນໃນຕົວ, ປ້າຍ, ກ່ອງ ແລະ ເຄື່ອງໝາຍລໍຖ້າຂອງມັນ) | **RIPGRID** ແລະ **RIPFLOW** ມີໃນ RIPPS2 ແລ້ວ: ບໍ່ຕ້ອງສຳເນົາຫຍັງ | [RIPPS2](https://github.com/akilluminati47/RIPPS2), ໜ້າໂປຣແກຣມສຳລັບ PS2 | ອວດທີມຂອງທ່ານ ຫຼືຖາມກ່ຽວກັບທີມໃນ [ກະທູ້ RIPPS2 ຢູ່ psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+> **[ດາວໂຫຼດທີມ](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; ແຕ່ລະອັນມີ `.tar` ຂອງຕົນເອງ, ຮຸ່ນປ່ອຍດຽວ, ໃໝ່ສຸດສະເໝີ) | Adapt ຕ້ອງການ [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ຫຼືໃໝ່ກວ່າ, ລຸ້ນ RiptOPL ຕ້ອງການ build 163 | **RIPGRID** ແລະ **RIPFLOW** ມີໃນຕົວ RIPPS2 ແລ້ວ: ບໍ່ຕ້ອງສຳເນົາຫຍັງ | [RIPPS2](https://github.com/akilluminati47/RIPPS2), ໜ້າຈໍຫຼັກຂອງ PS2 | ໂຊທີມຂອງເຈົ້າ ຫຼື ຖາມກ່ຽວກັບທີມໃນ [ກະທູ້ RIPPS2 ໃນ psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)
+
+<a id="straight-to-the-ps2-the-themes-page-ripps2-build-162-and-later"></a>
+
+## ໄປທີ່ PS2 ໂດຍກົງ: ໜ້າ THEMES (RIPPS2 build 162 ແລະ ໃໝ່ກວ່າ)
+
+RIPPS2 ຕິດຕັ້ງທີມເຫຼົ່ານີ້ເອງຜ່ານເຄືອຂ່າຍ, ເທື່ອລະອັນ, ບໍ່ຕ້ອງມີ PC ແລະ ບໍ່ຕ້ອງມີ zip:
+
+1. **STATUS > Downloads and Updates** ສະແດງວ່າເຈົ້າມີຈັກທີມ (`2 themes installed`) ກ່ອນທີ່ຈະເຂົ້າອິນເຕີເນັດ.
+2. **CHECK FOR UPDATES** ເລີ່ມເຄືອຂ່າຍ ແລະ ຖາມ GitHub ວ່າມີຫຍັງໃນ [ຮຸ່ນ rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) ຂອງ repo ນີ້.
+3. **THEMES** ລາຍຊື່ທຸກທີມຢູ່ບ່ອນນັ້ນພ້ອມຂະໜາດ ແລະ ຄຳອະທິບາຍສັ້ນໆ, ແຕ່ລະອັນເປັນ **Current**, **Update** ຫຼື **Not installed**,
+   ແລະ ຢູ່ລຸ່ມນັ້ນແມ່ນ **Added by hand**: ທີມໃນໂຟນເດີ `THM` ຂອງເຈົ້າທີ່ບໍ່ມີໃນຮຸ່ນປ່ອຍ (ຂອງເຈົ້າເອງ, ຫຼື ທີມ RiptOPL ທີ່ເຈົ້າ
+   ສຳເນົາມາ), ເພື່ອໃຫ້ເຫັນທຸກຢ່າງທີ່ມີໃນບ່ອນດຽວ.
+4. **Cross** ຕິດຕັ້ງທີມນັ້ນອັນດຽວລົງໃນ `THM` ຢູ່ໄດຣຟ໌ຂອງເຈົ້າ. ມັນມາທາງ HTTPS, ກວດດ້ວຍ SHA-256 digest ຂອງ GitHub,
+   ແລະ ແທນໂຟນເດີເກົ່າກໍຕໍ່ເມື່ອຄົບແລ້ວເທົ່ານັ້ນ, ສະນັ້ນການດາວໂຫຼດທີ່ຂາດກາງຄັນຍັງເກັບທີມທີ່ເຈົ້າມີໄວ້.
+5. ເລືອກມັນໃນ **Settings > Interface > Theme**.
+
+ຮຸ່ນປ່ອຍມີແຕ່ລະທີມເປັນ `thm_<Name>.tar` ຂອງຕົນເອງ ພ້ອມ `themes.txt` (ໜຶ່ງແຖວຕໍ່ທີມ: ໄຟລ໌, ໂຟນເດີ, ຊື່, ຄຳອະທິບາຍ),
+ແລະ ບໍ່ມີຫຍັງອື່ນ: ເພື່ອຕິດຕັ້ງດ້ວຍມື, ແຕກ `.tar` ຂອງມັນໃສ່ໂຟນເດີ `THM` ຂອງເຈົ້າ. ທີມໃນຮຸ່ນປ່ອຍຈະຂຶ້ນໃນໜ້າ THEMES ຂອງທຸກ RIPPS2
+ໃນເທື່ອຕໍ່ໄປທີ່ມັນກວດ.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pillars-quick-menu.gif" width="32%" alt="The pillars rise at boot, the game list comes up, and START opens the menu over them">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-status-downloads.gif" width="32%" alt="STATUS, CHECK FOR UPDATES, and Downloads and Updates">
+<img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/pages-themes.gif" width="32%" alt="The THEMES page: each theme Current or Update, with its size">
+</p>
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif" alt="Adapt"> **Adapt**: ຮູບຂອງແຕ່ລະເກມຢູ່ໃຕ້ແກ້ວຂຸ່ນ, ລາຍການຢູ່ເທິງແກ້ວໃສຂ້າງໆ. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif" alt="Adapt Rx"> **Adapt Rx**: Adapt ກັບດ້ານ: ລາຍການຢູ່ຊ້າຍ ແລະ ກ່ອງຢູ່ຂວາ. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif" alt="RIPPS2"> **RIPPS2** *(ມີໃນຕົວ)*: ລາຍການເກມໃນແກ້ວເໜືອເສົາ. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif" alt="RIPFLOW"> **RIPFLOW** *(ມີໃນຕົວ)*: ເກມເປັນສາຍຂອງໜ້າປົກ. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif" alt="RIPGRID"> **RIPGRID** *(ມີໃນຕົວ)*: ເກມເປັນຕາຕະລາງກະເບື້ອງເໜືອຮູບຂອງເກມທີ່ເລືອກ. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif" alt="Korium"> **Korium**: Korium ຂອງ RiptOPL: ລາຍການເທິງສີຖ່ານ, ເກມທີ່ເລືອກຢູ່ໃນກ່ອງພ້ອມແຜ່ນ. |
+| <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif" alt="Korium Coverflow"> **Korium Coverflow**: ກ່ອງຂອງ Korium ໃນແບບໝູນວຽນ, ຊື່ຢູ່ເທິງ. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif" alt="PSBBN Flow"> **PSBBN Flow**: ໜ້າປົກກາງອອກເປັນພັດໃນທັດສະນີຍະພາບເໜືອເນບິວລາ. | <img src="https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif" alt="PSBBN List"> **PSBBN List**: ກອບຂອງ PSBBN Flow ພ້ອມລາຍການ ແລະ ໜ້າປົກທີ່ເລືອກ. |
+
+<a id="get-your-theme-on-the-release-and-on-every-ripps2s-themes-page"></a>
+
+## ເອົາທີມຂອງເຈົ້າໃສ່ຮຸ່ນປ່ອຍ (ແລະ ໜ້າ THEMES ຂອງທຸກ RIPPS2)
+
+ຍິນດີຕ້ອນຮັບຜູ້ສ້າງທີມ, ລວມທັງຜູ້ສ້າງທີມ RiptOPL: ທີມ RiptOPL ເຮັດວຽກໃນເອັນຈິນຂອງ RIPPS2 ຢູ່ແລ້ວ, ແລະ
+[THEME_KEYS.md](docs/THEME_KEYS.md) ເພີ່ມສິ່ງທີ່ RIPPS2 ເຮັດໄດ້ຫຼາຍກວ່ານັ້ນ.
+
+1. **Fork repo ນີ້** ແລ້ວວາງທີມຂອງເຈົ້າໃນ `themes/thm_<Name>/`: `conf_theme.cfg`, ຮູບ, ຟອນ ແລະ `sound/` (ເລືອກໄດ້),
+   ທັງໝົດໃນໂຟນເດີດຽວນັ້ນ (PS2 ອ່ານໜຶ່ງໂຟນເດີ).
+2. **ເຮັດຕາມ [AGENTS.md](AGENTS.md)**: ສ່ວນຫົວການສ້າງຢູ່ເທິງສຸດຂອງ `conf_theme.cfg` (ຊື່, ຜູ້ສ້າງ, ວັນທີສ້າງ ແລະ ອັບເດດ,
+   ຜູ້ສ້າງຂອງທຸກຊັບສິນ), ວັດຈະນານຸກົມຂອງຄີ, ທຸກ PNG ເປັນ palette 8 ບິດ (`python3 tools/png8.py themes/thm_<Name>`).
+3. **ກວດມັນ**: `python3 tools/check_theme.py themes/thm_<Name>` ໂດຍບໍ່ມີຂໍ້ຜິດພາດ, ແລ້ວແລ່ນໃນ PCSX2 (System > Start File,
+   RIPPS2.elf) ຫຼືໃນ PS2: ໂຄງຮ່າງ, ການເຄື່ອນໄຫວ ແລະ ການຈາງຈະເຫັນໄດ້ຢູ່ບ່ອນນັ້ນເທົ່ານັ້ນ.
+4. **ເປີດ pull request** ພ້ອມຊື່ທີມ, ຄຳອະທິບາຍໜຶ່ງແຖວສຳລັບໜ້າ THEMES, build RIPPS2 ທີ່ເຈົ້າທົດສອບ, ແລະ
+   ຄລິບສັ້ນໆ ຫຼື ພາບໜ້າຈໍສອງສາມພາບໃນ pull request ເອງ (ຮູບບໍ່ຖືກ commit ເຂົ້າ repo).
+5. ເມື່ອທົດສອບ ແລະ ລວມແລ້ວ, ມັນໄດ້ແຖວຂອງຕົນໃນ `tools/make_release_assets.py`, `.tar` ແລະ ແຖວ `themes.txt` ຂອງມັນໄປຢູ່
+   ຮຸ່ນ rolling, GIF ຂອງມັນໄປຢູ່ `media/themes` ຂອງ RIPPS2, ແລະ ໜ້າ THEMES ຂອງ RIPPS2 ສະເໜີມັນໃຫ້ທຸກຄົນ. ຜູ້ສ້າງຖືກໃຫ້ເຄຣດິດໃນສ່ວນຫົວ ແລະ ໃນ
+   [themes/README.md](themes/README.md).
+
+ຄຳຖາມ ຫຼື ທີມທີ່ຢາກໂຊກ່ອນ: [Discord](https://discord.gg/Z7m9u5kby) ຫຼື
+[ກະທູ້ RIPPS2 ໃນ psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/).
 
 <a id="the-themes"></a>
 
@@ -72,6 +125,7 @@
 | ທີມ | ໜ້າຕາ | ຕ້ອງການ RIPPS2 |
 |---|---|---|
 | **Adapt** / **Adapt Rx** | Adapt ຂອງ akilluminati47 (RiptOPL): ພາບຂອງແຕ່ລະເກມໃຕ້ແກ້ວຝ້າ (ຂະຫຍາຍ ບໍ່ຢືດ ໃນ 16:9) ໂດຍມີແຖບຂ້າງຂອງ Adapt ເປັນແຖບຝ້າຢູ່ເບື້ອງຊ້າຍ, ໜ້າປົກເກມໃນກ່ອງ RIPPS2 ພ້ອມເງົາສະທ້ອນ ແລະ ແຜ່ນຢູ່ເບື້ອງໜຶ່ງ, ລາຍການເທິງແກ້ວໃສຢູ່ອີກເບື້ອງ (Rx ສະຫຼັບລາຍການກັບກ່ອງ ແລະ ວາງ LAUNCH DISC ໄວ້ເບື້ອງຂວາຂອງແຖບ ເທິງແຜ່ນຂອງມັນ). ແຜ່ນຢູ່ໃຕ້ LAUNCH DISC ສະເໝີ. ໜ້າຂໍ້ມູນເທິງແກ້ວໃສພ້ອມພາບໜ້າຈໍ 4:3 ທີ່ອຽງດ້ວຍຄັນໂຍກຂວາຄືແຜ່ນດຽວ; ການປ່ຽນລະຫວ່າງໜ້າ, ການຕັ້ງຄ່າຢູ່ເທິງເສົາ, ບໍ່ມີຫໍຄອຍໃນໜ້າເກມ. ບໍ່ມີສຽງຂອງຕົນເອງ (ຕັ້ງແຕ່ 12/10/2026): ສຽງທີ່ທ່ານຣິບໄວ້ໃນໂຟນເດີ AUDIO ຈະຫຼິ້ນ. ຊື່ແຫຼ່ງຈະເດັ້ງຂຶ້ນ (ຕັ້ງແຕ່ build 81 ເປັນການແຈ້ງເຕືອນ: ALL GAMES, HDD GAMES...). ຕັ້ງແຕ່ສະບັບ 113 ສາມໝວດແມ່ນກລິບໃນແຖບຂ້າງຝ້າ (`category_layout=sidebar`, build 113): ກົດຊ້າຍໃນລາຍການເປີດລິ້ນຊັກຂອງແຕ່ລະໝວດຢູ່ຂ້າງ. ຕັ້ງແຕ່ສະບັບ 115 ແຕ່ລະທີມແມ່ນ `conf_theme.cfg` ແລະ `SCR43.png` ຂອງມັນ. ກ່ອງໃນລາຍການສະແດງໜ້າປົກ ແລ້ວຫຼັງປົກ ແບບຈາງເຂົ້າກັນ; ໜ້າຂໍ້ມູນວາງຂໍ້ຄວາມໄວ້ເບື້ອງກົງກັນຂ້າມກັບລາຍການ (Adapt ຂວາ, Adapt Rx ຊ້າຍ). | build 80 |
+| **Korium** / **Korium Coverflow** / **PSBBN Flow** / **PSBBN List** | ລຸ້ນທີ່ມີໃນຕົວຂອງ RiptOPL ເປັນໂຟນເດີທີມ, ແລະ ໂຄງຮ່າງທີສອງຂອງແຕ່ລະອັນ. Korium: ລາຍການເທິງສີຖ່ານ, ເກມທີ່ເລືອກໃນກ່ອງສີຟ້າພ້ອມແຜ່ນ, ໄດຣຟ໌ເປັນແຖວໄອຄອນເງົາ. Korium Coverflow: ກ່ອງດຽວກັນໃນ Coverflow ຂອງ RiptOPL (ສາມ ຫຼື ຫ້າ, ຕາມທີ່ Settings > Flow and Grid ຕັ້ງ). PSBBN Flow: ໜ້າປົກກາງອອກເປັນພັດໃນທັດສະນີຍະພາບເໜືອເນບິວລາ, ຕາມ Game Collection ຂອງ PSBBN Definitive Project. PSBBN List: ເນບິວລານັ້ນພ້ອມລາຍການ ແລະ ໜ້າປົກທີ່ເລືອກ. ທີມ PSBBN ທັງສອງຮັກສາແຖບຫົວ ແລະ ແຖບຄຳແນະນຳສີດຳໄວ້ທຸກໜ້າ, ແລະ ໜ້າຂໍ້ມູນຂອງມັນແມ່ນໂຄງຮ່າງ RIPFLOW ລະຫວ່າງສອງແຖບນັ້ນ (ປ້າຍຂອງ RIPPS2, ຄະແນນ, ພາບໜ້າຈໍສອງພາບສະຫຼັບກັນ); ຊື່ເກມທີ່ເລືອກຢູ່ກາງເທິງດ້ວຍ Roboto ທັງສີ່ອັນ. ປ້າຍຂອງ Korium ເອງຢູ່ໃນໂຟນເດີຄ່າ (`vmode/ntsc_Vmode.png` ...), ບ່ອນທີ່ RIPPS2 ຊອກຫາສຳລັບທີມແບບໂຟນເດີ. ແຕ່ລະອັນມາພ້ອມຮູບຂອງ RiptOPL ແລະ ສຽງແປດສຽງ, ຟອນຟຣີ Istok Web ແທນຟອນຂອງ RiptOPL ເອງ, ແລະ `CREDITS.txt`; ໝວດໝູ່ຢູ່ໃນເມນູ START (`category_layout=menu`). ເຄຣດິດ: Berion, KrahJohlito, Ripto, darkladark, CosmicScale. | build 103 (`type=PSBBNFlow` ຂອງ PSBBN Flow) |
 | **RIPGRID** *(ມີໃນ RIPPS2 ຕັ້ງແຕ່ build 91: ເລືອກໃນ ການຕັ້ງຄ່າ > ສ່ວນຕິດຕໍ່ > ທີມ)* | ໜ້າຈໍຝ້າ ແລະ ແຖບຂ້າງຂອງ Adapt ໂດຍມີເກມໃນຕາໜ່າງໜ້າປົກ 4x2 ຢູ່ກາງ; ລາຍການທີ່ເລືອກ "ຫາຍໃຈ" ດ້ວຍແສງອ່ອນໆ ແລະ ອຽງດ້ວຍຄັນໂຍກຂວາ, ເກມທີ່ບໍ່ມີໜ້າປົກສະແດງເລກຊີຣີດ້ວຍຕົວອັກສອນພິກເຊວ, ແລະ ວົງມົນປ່ຽນແຫຼ່ງ. ການຄ້າງຄັນໂຍກຂວາ 0,42 ວິນາທີ ພິກກ່ອງທີ່ເລືອກໄປຫາຫຼັງປົກ (build 97; ຍັງພິກຢູ່), ໜ້າເລື່ອນເຂົ້າອອກດ້ວຍ L2 / R2 ຫຼືຢູ່ຂອບແຖວ, ແຜ່ນເກມເດັ້ງຂຶ້ນເມື່ອເລີ່ມ, ແລະ ຊື່ເກມທີ່ເລືອກຢູ່ໃຕ້ຕາໜ່າງດ້ວຍ RIPPS2 Sleek Bold. ມັນມາພ້ອມ ELF ຈຶ່ງບໍ່ຢູ່ໃນແພັກນີ້ອີກ. | ມີໃນຕົວ |
 
 ການຕິດຕັ້ງ: ສຳເນົາໂຟນເດີ `thm_...` ໃສ່ໂຟນເດີ `THM` ໃນໄດຣຟ໌ຂອງທ່ານ (USB, HDD, MMCE, ບັດຄວາມຈຳ) ຄືກັບທີມ OPL ທົ່ວໄປ, ແລ້ວເລືອກໃນ ການຕັ້ງຄ່າ > ສ່ວນຕິດຕໍ່ > ທີມ ຂອງ RIPPS2, ຫຼືກົດ SELECT ຄ້າງໄວ້ໃນລາຍການເກມ 4,2 ວິນາທີ ເພື່ອປ່ຽນທີມໄປເລື້ອຍໆ. RIPGRID ແລະ RIPFLOW ມີຢູ່ແລ້ວ.
