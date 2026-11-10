@@ -1,0 +1,24 @@
+PSBBN Flow: RiptOPL's PSBBN Flow view, as a theme folder
+
+Perspective cover fan: darkladark (github.com/dnunezx), from LUNA's Collection display (github.com/dnunezx/LUNA),
+contributed to RiptOPL in Open-PS2-Loader PR #733. The fan is drawn by the engine (type=PSBBNFlow).
+The look follows the PSBBN Definitive Project's Game Collection (CosmicScale,
+github.com/CosmicScale/PSBBN-Definitive-Project).
+Layout: the RiptOPL project's built-in theme_psbbn_flow.cfg (github.com/NathanNeurotic/RiptOPL, misc/), kept as
+written except its font1=builtin line, which names RiptOPL's built-in font and does nothing in a folder theme.
+Port to a theme folder: NathanNeurotic (Ripto), 11/10/2026, from RiptOPL rebuild/main 9bd25cb.
+psbbn_bg.png: the background RiptOPL ships for this view. Its maker is not recorded in RiptOPL's history.
+The other pictures are RiptOPL's IncebtIon-edition art by Berion.
+Font: IstokWeb-Regular.ttf is Istok Web by Andrey V. Panov, under the SIL Open Font License 1.1 (IstokWeb-OFL.txt),
+shipped unchanged. RiptOPL's own face, POE Vetica New, is all rights reserved and is not shipped; Istok Web is
+the free face nearest it (RIPPS2-fonts carries it too).
+apps.png: the drive row with APPS lit (RiptOPL's app.png). On a PS2 drive app.png and APP.png are one file, so
+the row takes its own name and APP.png stays the APP badge.
+bezel_top.png, bezel_bottom.png: the black header and hint bands with their rules, drawn 11/10/2026 for RIPPS2-themes
+to the measures of RiptOPL's PSBBN frame (62 and 64 high, the rules from x 56 to 584), so every page keeps them.
+Info page: RIPFLOW's layout (RIPPS2) between the bands, with RIPPS2's own badges (badge_set=ripps2).
+Sounds: sound/*.adp are RiptOPL's own eight sounds (audio/ in RiptOPL).
+No music: RiptOPL's bgm.ogg has no recorded maker, so it is left out until its source is known.
+
+Licence: the layout is RiptOPL's, under RiptOPL's Academic Free License 3.0 (AFL-3.0); credit darkladark for the
+PSBBN Flow look and Berion for the pictures.

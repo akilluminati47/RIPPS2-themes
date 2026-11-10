@@ -8,6 +8,9 @@
 - **RIPGRID** left this pack: it is built into RIPPS2 (from build 91; pick it in Settings > Interface > Theme).
   Its type, [RIPPS2 Sleek](https://github.com/akilluminati47/RIPPS2-fonts) (OFL-1.1), and the Grunge theme's
   button glyphs it used are credited in RIPPS2.
+- **Korium Coverflow** and **PSBBN List** (11/10/2026, akilluminati47): Korium's art in RiptOPL's Coverflow layout, and
+  PSBBN Flow's nebula with a list; the PSBBN bezels on every page (`bezel_top.png`, `bezel_bottom.png`, drawn to the
+  measures of RiptOPL's PSBBN frame) and an info page after RIPFLOW's. Credits as for Korium and PSBBN Flow, below.
 - **Korium** and **PSBBN Flow**: RiptOPL's built-in looks as theme folders, ported 11/10/2026 from
   [RiptOPL](https://github.com/NathanNeurotic/RiptOPL) by **NathanNeurotic (Ripto)**. Korium: **Berion**, **KrahJohlito**,
   **Ripto**. PSBBN Flow: **darkladark** ([LUNA](https://github.com/dnunezx/LUNA)), after the

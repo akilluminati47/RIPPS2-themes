@@ -14,6 +14,9 @@ shipped unchanged. RiptOPL's own face, POE Vetica New, is all rights reserved an
 the free face nearest it (RIPPS2-fonts carries it too).
 apps.png: the drive row with APPS lit (RiptOPL's app.png). On a PS2 drive app.png and APP.png are one file, so
 the row takes its own name and APP.png stays the APP badge.
+bezel_top.png, bezel_bottom.png: the black header and hint bands with their rules, drawn 11/10/2026 for RIPPS2-themes
+to the measures of RiptOPL's PSBBN frame (62 and 64 high, the rules from x 56 to 584), so every page keeps them.
+Info page: RIPFLOW's layout (RIPPS2) between the bands, with RIPPS2's own badges (badge_set=ripps2).
 Sounds: sound/*.adp are RiptOPL's own eight sounds (audio/ in RiptOPL).
 No music: RiptOPL's bgm.ogg has no recorded maker, so it is left out until its source is known.
 

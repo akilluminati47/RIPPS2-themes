@@ -23,8 +23,11 @@ THEMES = {
                                  'right of the bar.'),
     'thm_Korium': ('Korium', "RiptOPL's Korium edition: the list on charcoal, the chosen game in its blue case with the disc, "
                              'the drives in a row of glossy icons.'),
+    'thm_Korium Coverflow': ('Korium Coverflow', "Korium's cases in RiptOPL's Coverflow: three or five in a carousel, the "
+                                                 "game's name on top, the drives in their row below."),
     'thm_PSBBN Flow': ('PSBBN Flow', "RiptOPL's PSBBN Flow: the covers fanned in perspective over a nebula, the PSBBN Definitive "
                                      "Project's Game Collection look."),
+    'thm_PSBBN List': ('PSBBN List', "PSBBN Flow's nebula and bezels with the games as a list and the chosen cover beside it."),
 }
 
 
