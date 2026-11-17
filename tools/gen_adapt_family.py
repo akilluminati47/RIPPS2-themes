@@ -41,7 +41,7 @@ HEAD = RULE + """
 #   the left, clear glass panels under the text, page morphs between the list and the info page, the pillars
 #   behind Settings (no settings_bg), right-stick tilt on the art. Art eases in; no stock disc or case.
 #   {side}
-# Written by tools/gen_adapt_family.py (github.com/akilluminati47/RIPPS2-themes): change the layout there.
+# Written by tools/gen_adapt_family.py (gitlab.com/akilluminati247/RIPPS2-themes): change the layout there.
 """ + RULE + """
 #
 {glossary}
