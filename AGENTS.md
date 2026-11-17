@@ -1,6 +1,6 @@
 # Building RIPPS2 themes: rules for agents
 
-You are helping make themes for **RIPPS2** (github.com/akilluminati47/RIPPS2), a PS2 front end on
+You are helping make themes for **RIPPS2** (gitlab.com/akilluminati247/RIPPS2), a PS2 front end on
 RiptOPL's theme engine. Read these before changing anything.
 
 1. **A theme is a folder** `themes/thm_<Name>/` with `conf_theme.cfg` and its own images, fonts and
