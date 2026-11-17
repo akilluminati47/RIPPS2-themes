@@ -57,7 +57,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Κατεβάστε τα θέματα](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx· έκδοση 136, 03/11/2026: το όνομα της πηγής πάνω από τη λίστα με την πλαϊνή μπάρα, μόνο Pop In με τις κατηγορίες επάνω· δύο αρχεία ανά θέμα, `conf_theme.cfg` και `SCR43.png`, όλα τα άλλα είναι του RIPPS2· μία κυκλοφορία, πάντα η νεότερη) | χρειάζεται [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ή νεότερο (την ενσωματωμένη γραμματοσειρά του, τα σήματα, τη θήκη και το σημάδι αναμονής) | τα **RIPGRID** και **RIPFLOW** είναι ενσωματωμένα στο RIPPS2: τίποτα για αντιγραφή | [RIPPS2](https://github.com/akilluminati47/RIPPS2), το front end του PS2 | δείξτε το θέμα σας ή ρωτήστε για κάποιο στο [νήμα του RIPPS2 στο psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Κατεβάστε τα θέματα](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx· έκδοση 136, 03/11/2026: το όνομα της πηγής πάνω από τη λίστα με την πλαϊνή μπάρα, μόνο Pop In με τις κατηγορίες επάνω· δύο αρχεία ανά θέμα, `conf_theme.cfg` και `SCR43.png`, όλα τα άλλα είναι του RIPPS2· μία κυκλοφορία, πάντα η νεότερη) | χρειάζεται [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ή νεότερο (την ενσωματωμένη γραμματοσειρά του, τα σήματα, τη θήκη και το σημάδι αναμονής) | τα **RIPGRID** και **RIPFLOW** είναι ενσωματωμένα στο RIPPS2: τίποτα για αντιγραφή | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), το front end του PS2 | δείξτε το θέμα σας ή ρωτήστε για κάποιο στο [νήμα του RIPPS2 στο psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -137,7 +137,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Κατεβάστε τα θέματα](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List· το καθένα στο δικό του `.tar`, μία κυκλοφορία, πάντα η νεότερη) | το Adapt θέλει [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ή νεότερο, οι εμφανίσεις του RiptOPL build 163 | τα **RIPGRID** και **RIPFLOW** είναι ενσωματωμένα στο RIPPS2: τίποτα για αντιγραφή | [RIPPS2](https://github.com/akilluminati47/RIPPS2), το front end για PS2 | δείξτε το θέμα σας ή ρωτήστε για κάποιο στο [νήμα του RIPPS2 στο psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Κατεβάστε τα θέματα](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List· το καθένα στο δικό του `.tar`, μία κυκλοφορία, πάντα η νεότερη) | το Adapt θέλει [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ή νεότερο, οι εμφανίσεις του RiptOPL build 163 | τα **RIPGRID** και **RIPFLOW** είναι ενσωματωμένα στο RIPPS2: τίποτα για αντιγραφή | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), το front end για PS2 | δείξτε το θέμα σας ή ρωτήστε για κάποιο στο [νήμα του RIPPS2 στο psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "5ad1eeb7082d": {
   "en": "5ad1eeb7082d",
@@ -153,7 +153,7 @@
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. Το **CHECK FOR UPDATES** ξεκινά το δίκτυο και ρωτά το GitHub τι υπάρχει στην [rolling κυκλοφορία](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) αυτού του αποθετηρίου."
+  "t": "2. Το **CHECK FOR UPDATES** ξεκινά το δίκτυο και ρωτά το GitHub τι υπάρχει στην [rolling κυκλοφορία](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) αυτού του αποθετηρίου."
  },
  "72d67fdc908e": {
   "en": "72d67fdc908e",
@@ -173,15 +173,15 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: η εικόνα κάθε παιχνιδιού κάτω από θαμπό γυαλί, η λίστα σε διάφανο γυαλί δίπλα της. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: το Adapt καθρεφτισμένο, η λίστα αριστερά και το κουτί δεξιά. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(ενσωματωμένο)*: η λίστα παιχνιδιών σε γυαλί πάνω από τους πυλώνες. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: η εικόνα κάθε παιχνιδιού κάτω από θαμπό γυαλί, η λίστα σε διάφανο γυαλί δίπλα της. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: το Adapt καθρεφτισμένο, η λίστα αριστερά και το κουτί δεξιά. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(ενσωματωμένο)*: η λίστα παιχνιδιών σε γυαλί πάνω από τους πυλώνες. |"
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(ενσωματωμένο)*: τα παιχνίδια ως ροή από εξώφυλλα. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(ενσωματωμένο)*: τα παιχνίδια ως πλέγμα από πλακίδια πάνω στην εικόνα του επιλεγμένου παιχνιδιού.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: το Korium του RiptOPL: η λίστα σε ανθρακί, το επιλεγμένο παιχνίδι στο κουτί του με το δίσκο. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(ενσωματωμένο)*: τα παιχνίδια ως ροή από εξώφυλλα. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(ενσωματωμένο)*: τα παιχνίδια ως πλέγμα από πλακίδια πάνω στην εικόνα του επιλεγμένου παιχνιδιού.  | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: το Korium του RiptOPL: η λίστα σε ανθρακί, το επιλεγμένο παιχνίδι στο κουτί του με το δίσκο. |"
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: τα κουτιά του Korium σε καρουζέλ, το όνομα από πάνω. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: τα εξώφυλλα σε βεντάλια με προοπτική πάνω από ένα νεφέλωμα. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: το πλαίσιο του PSBBN Flow με λίστα και το επιλεγμένο εξώφυλλο. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: τα κουτιά του Korium σε καρουζέλ, το όνομα από πάνω. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: τα εξώφυλλα σε βεντάλια με προοπτική πάνω από ένα νεφέλωμα. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: το πλαίσιο του PSBBN Flow με λίστα και το επιλεγμένο εξώφυλλο. |"
  },
  "0d16c979ec92": {
   "en": "0d16c979ec92",

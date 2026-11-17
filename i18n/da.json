@@ -57,7 +57,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Hent temaerne](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; udgave 136, 03-11-2026: kildens navn over listen med sidebjælken, kun Pop In med kategorierne øverst; to filer pr. tema, `conf_theme.cfg` og `SCR43.png`, alt andet er RIPPS2s eget; én udgivelse, altid den nyeste) | kræver [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) eller nyere (dens indbyggede skrift, mærker, æske og ventetegn) | **RIPGRID** og **RIPFLOW** er bygget ind i RIPPS2: intet at kopiere | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2-frontenden | vis dit tema eller spørg om et i [RIPPS2-tråden på psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Hent temaerne](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; udgave 136, 03-11-2026: kildens navn over listen med sidebjælken, kun Pop In med kategorierne øverst; to filer pr. tema, `conf_theme.cfg` og `SCR43.png`, alt andet er RIPPS2s eget; én udgivelse, altid den nyeste) | kræver [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) eller nyere (dens indbyggede skrift, mærker, æske og ventetegn) | **RIPGRID** og **RIPFLOW** er bygget ind i RIPPS2: intet at kopiere | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), PS2-frontenden | vis dit tema eller spørg om et i [RIPPS2-tråden på psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -137,7 +137,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Hent temaerne](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; hvert i sin egen `.tar`, én udgivelse, altid den nyeste) | Adapt kræver [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) eller nyere, RiptOPL-udseenderne build 163 | **RIPGRID** og **RIPFLOW** er indbygget i RIPPS2: intet at kopiere | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2-front enden | vis dit tema eller spørg om et i [RIPPS2-tråden på psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Hent temaerne](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; hvert i sin egen `.tar`, én udgivelse, altid den nyeste) | Adapt kræver [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) eller nyere, RiptOPL-udseenderne build 163 | **RIPGRID** og **RIPFLOW** er indbygget i RIPPS2: intet at kopiere | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), PS2-front enden | vis dit tema eller spørg om et i [RIPPS2-tråden på psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "5ad1eeb7082d": {
   "en": "5ad1eeb7082d",
@@ -153,7 +153,7 @@
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** starter netværket og spørger GitHub, hvad der ligger i dette repos [rolling-udgivelse](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling)."
+  "t": "2. **CHECK FOR UPDATES** starter netværket og spørger GitHub, hvad der ligger i dette repos [rolling-udgivelse](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling)."
  },
  "72d67fdc908e": {
   "en": "72d67fdc908e",
@@ -173,15 +173,15 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: hvert spils billede under matteret glas, listen på klart glas ved siden af. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt spejlvendt, listen til venstre og æsken til højre. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(indbygget)*: spillisten i glas over søjlerne. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: hvert spils billede under matteret glas, listen på klart glas ved siden af. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt spejlvendt, listen til venstre og æsken til højre. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(indbygget)*: spillisten i glas over søjlerne. |"
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(indbygget)*: spillene som en strøm af covers. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(indbygget)*: spillene som et gitter af felter over det valgte spils billede.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPLs Korium: listen på trækul, det valgte spil i sin æske med disken. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(indbygget)*: spillene som en strøm af covers. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(indbygget)*: spillene som et gitter af felter over det valgte spils billede.  | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPLs Korium: listen på trækul, det valgte spil i sin æske med disken. |"
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Koriums æsker i en karrusel, navnet øverst. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: covers i vifte i perspektiv over en tåge. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: PSBBN Flows ramme med en liste og det valgte cover. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Koriums æsker i en karrusel, navnet øverst. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: covers i vifte i perspektiv over en tåge. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: PSBBN Flows ramme med en liste og det valgte cover. |"
  },
  "0d16c979ec92": {
   "en": "0d16c979ec92",

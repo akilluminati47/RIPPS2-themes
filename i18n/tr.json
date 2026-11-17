@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Korium'un kutuları bir karuselde, ad üstte. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: kapaklar bir bulutsunun üzerinde perspektifle yelpaze gibi açılmış. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: PSBBN Flow'un çerçevesi, bir liste ve seçilen kapakla. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Korium'un kutuları bir karuselde, ad üstte. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: kapaklar bir bulutsunun üzerinde perspektifle yelpaze gibi açılmış. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: PSBBN Flow'un çerçevesi, bir liste ve seçilen kapakla. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** ağı başlatır ve GitHub'a bu deponun [rolling sürümünde](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) neler olduğunu sorar."
+  "t": "2. **CHECK FOR UPDATES** ağı başlatır ve GitHub'a bu deponun [rolling sürümünde](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) neler olduğunu sorar."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Temaları indirin](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; 136. sürüm, 03.11.2026: kaynağın adı kenar çubuğuyla listenin üstünde, kategoriler üstteyken yalnızca Pop In; tema başına iki dosya, `conf_theme.cfg` ve `SCR43.png`, geri kalan her şey RIPPS2’nin kendisi; tek sürüm, her zaman en yenisi) | [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) veya daha yenisi gerekir (yerleşik yazı tipi, rozetleri, kutusu ve bekleme işareti için) | **RIPGRID** ve **RIPFLOW** RIPPS2’ye yerleşiktir: kopyalanacak bir şey yok | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2 ön ucu | temanızı gösterin ya da bir tema hakkında [psx-place’teki RIPPS2 konusunda](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) sorun"
+  "t": "> **[Temaları indirin](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; 136. sürüm, 03.11.2026: kaynağın adı kenar çubuğuyla listenin üstünde, kategoriler üstteyken yalnızca Pop In; tema başına iki dosya, `conf_theme.cfg` ve `SCR43.png`, geri kalan her şey RIPPS2’nin kendisi; tek sürüm, her zaman en yenisi) | [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) veya daha yenisi gerekir (yerleşik yazı tipi, rozetleri, kutusu ve bekleme işareti için) | **RIPGRID** ve **RIPFLOW** RIPPS2’ye yerleşiktir: kopyalanacak bir şey yok | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), PS2 ön ucu | temanızı gösterin ya da bir tema hakkında [psx-place’teki RIPPS2 konusunda](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) sorun"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Temaları indir](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; her biri kendi `.tar` dosyası, tek sürüm, hep en yenisi) | Adapt için [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) veya üstü gerekir, RiptOPL görünümleri için build 163 | **RIPGRID** ve **RIPFLOW** RIPPS2'ye yerleşiktir: kopyalanacak bir şey yok | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2 arayüzü | temanı göster ya da bir tema hakkında [psx-place'teki RIPPS2 konusunda](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) sor"
+  "t": "> **[Temaları indir](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; her biri kendi `.tar` dosyası, tek sürüm, hep en yenisi) | Adapt için [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) veya üstü gerekir, RiptOPL görünümleri için build 163 | **RIPGRID** ve **RIPFLOW** RIPPS2'ye yerleşiktir: kopyalanacak bir şey yok | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), PS2 arayüzü | temanı göster ya da bir tema hakkında [psx-place'teki RIPPS2 konusunda](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) sor"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: her oyunun görseli buzlu camın altında, liste yanında şeffaf camda. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt aynalanmış: liste solda, kutu sağda. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(yerleşik)*: oyun listesi sütunların üzerinde camda. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: her oyunun görseli buzlu camın altında, liste yanında şeffaf camda. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt aynalanmış: liste solda, kutu sağda. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(yerleşik)*: oyun listesi sütunların üzerinde camda. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(yerleşik)*: oyunlar bir kapak akışı olarak. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(yerleşik)*: oyunlar, seçilen oyunun görseli üzerinde bir karo ızgarası olarak. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL'ün Korium'u: liste kömür rengi üzerinde, seçilen oyun diskiyle kutusunda. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(yerleşik)*: oyunlar bir kapak akışı olarak. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(yerleşik)*: oyunlar, seçilen oyunun görseli üzerinde bir karo ızgarası olarak. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL'ün Korium'u: liste kömür rengi üzerinde, seçilen oyun diskiyle kutusunda. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

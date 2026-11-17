@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: قاب‌های Korium در یک چرخ‌وفلک، نام بالا. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: جلدها در پرسپکتیو مثل بادبزن روی یک سحابی باز شده‌اند. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: چارچوب PSBBN Flow با یک فهرست و جلد انتخاب‌شده. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: قاب‌های Korium در یک چرخ‌وفلک، نام بالا. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: جلدها در پرسپکتیو مثل بادبزن روی یک سحابی باز شده‌اند. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: چارچوب PSBBN Flow با یک فهرست و جلد انتخاب‌شده. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** شبکه را راه می‌اندازد و از GitHub می‌پرسد در [انتشار rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) این مخزن چه چیزی هست."
+  "t": "2. **CHECK FOR UPDATES** شبکه را راه می‌اندازد و از GitHub می‌پرسد در [انتشار rolling](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) این مخزن چه چیزی هست."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[پوسته‌ها را دانلود کنید](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt و Adapt Rx؛ نسخهٔ ۱۳۶، ۰۳/۱۱/۲۰۲۶: نام منبع بالای فهرست با نوار کناری، و فقط Pop In وقتی دسته‌ها در بالا هستند؛ دو فایل برای هر پوسته، `conf_theme.cfg` و `SCR43.png`، بقیه از خود RIPPS2 است؛ یک انتشار، همیشه تازه‌ترین) | به [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) یا تازه‌تر نیاز دارد (قلم درونی، نشان‌ها، جعبه و نشانهٔ انتظارش) | **RIPGRID** و **RIPFLOW** درون RIPPS2 هستند: چیزی برای کپی نیست | [RIPPS2](https://github.com/akilluminati47/RIPPS2)، فرانت‌اند PS2 | پوسته‌تان را نشان دهید یا دربارهٔ یکی بپرسید در [رشتهٔ RIPPS2 در psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[پوسته‌ها را دانلود کنید](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt و Adapt Rx؛ نسخهٔ ۱۳۶، ۰۳/۱۱/۲۰۲۶: نام منبع بالای فهرست با نوار کناری، و فقط Pop In وقتی دسته‌ها در بالا هستند؛ دو فایل برای هر پوسته، `conf_theme.cfg` و `SCR43.png`، بقیه از خود RIPPS2 است؛ یک انتشار، همیشه تازه‌ترین) | به [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) یا تازه‌تر نیاز دارد (قلم درونی، نشان‌ها، جعبه و نشانهٔ انتظارش) | **RIPGRID** و **RIPFLOW** درون RIPPS2 هستند: چیزی برای کپی نیست | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)، فرانت‌اند PS2 | پوسته‌تان را نشان دهید یا دربارهٔ یکی بپرسید در [رشتهٔ RIPPS2 در psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[تم‌ها را دانلود کنید](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt، Adapt Rx، Korium، Korium Coverflow، PSBBN Flow، PSBBN List؛ هرکدام `.tar` جداگانه، یک انتشار، همیشه جدیدترین) | Adapt به [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) یا بالاتر نیاز دارد، ظاهرهای RiptOPL به build 163 | **RIPGRID** و **RIPFLOW** در RIPPS2 داخلی هستند: چیزی برای کپی نیست | [RIPPS2](https://github.com/akilluminati47/RIPPS2)، رابط PS2 | تم خود را نشان بدهید یا دربارهٔ یکی در [تاپیک RIPPS2 در psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) بپرسید"
+  "t": "> **[تم‌ها را دانلود کنید](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt، Adapt Rx، Korium، Korium Coverflow، PSBBN Flow، PSBBN List؛ هرکدام `.tar` جداگانه، یک انتشار، همیشه جدیدترین) | Adapt به [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) یا بالاتر نیاز دارد، ظاهرهای RiptOPL به build 163 | **RIPGRID** و **RIPFLOW** در RIPPS2 داخلی هستند: چیزی برای کپی نیست | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)، رابط PS2 | تم خود را نشان بدهید یا دربارهٔ یکی در [تاپیک RIPPS2 در psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) بپرسید"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: تصویر هر بازی زیر شیشهٔ مات، فهرست روی شیشهٔ شفاف کنارش. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt آینه‌ای: فهرست در چپ و قاب در راست. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(داخلی)*: فهرست بازی‌ها در شیشه روی ستون‌ها. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: تصویر هر بازی زیر شیشهٔ مات، فهرست روی شیشهٔ شفاف کنارش. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt آینه‌ای: فهرست در چپ و قاب در راست. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(داخلی)*: فهرست بازی‌ها در شیشه روی ستون‌ها. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(داخلی)*: بازی‌ها به‌صورت جریانی از جلدها. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(داخلی)*: بازی‌ها به‌صورت شبکه‌ای از کاشی‌ها روی تصویر بازی انتخاب‌شده. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium از RiptOPL: فهرست روی رنگ زغالی، بازی انتخاب‌شده در قاب خود با دیسک. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(داخلی)*: بازی‌ها به‌صورت جریانی از جلدها. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(داخلی)*: بازی‌ها به‌صورت شبکه‌ای از کاشی‌ها روی تصویر بازی انتخاب‌شده. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium از RiptOPL: فهرست روی رنگ زغالی، بازی انتخاب‌شده در قاب خود با دیسک. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

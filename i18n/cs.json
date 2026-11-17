@@ -57,7 +57,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Stáhnout motivy](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; vydání 136, 3. 11. 2026: název zdroje nad seznamem s postranním panelem, jen Pop In s kategoriemi nahoře; dva soubory na motiv, `conf_theme.cfg` a `SCR43.png`, vše ostatní je z RIPPS2; jedno vydání, vždy nejnovější) | vyžaduje [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) nebo novější (jeho vestavěné písmo, odznaky, obal a značku čekání) | **RIPGRID** a **RIPFLOW** jsou vestavěné v RIPPS2: nic se nekopíruje | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end pro PS2 | ukažte svůj motiv nebo se zeptejte v [tématu RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Stáhnout motivy](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; vydání 136, 3. 11. 2026: název zdroje nad seznamem s postranním panelem, jen Pop In s kategoriemi nahoře; dva soubory na motiv, `conf_theme.cfg` a `SCR43.png`, vše ostatní je z RIPPS2; jedno vydání, vždy nejnovější) | vyžaduje [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) nebo novější (jeho vestavěné písmo, odznaky, obal a značku čekání) | **RIPGRID** a **RIPFLOW** jsou vestavěné v RIPPS2: nic se nekopíruje | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), front end pro PS2 | ukažte svůj motiv nebo se zeptejte v [tématu RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -137,7 +137,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Stáhnout motivy](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; každý ve vlastním `.tar`, jedno vydání, vždy nejnovější) | Adapt vyžaduje [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) nebo novější, vzhledy RiptOPL build 163 | **RIPGRID** a **RIPFLOW** jsou součástí RIPPS2: není co kopírovat | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end pro PS2 | ukaž svůj motiv nebo se zeptej na nějaký ve [vlákně RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Stáhnout motivy](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; každý ve vlastním `.tar`, jedno vydání, vždy nejnovější) | Adapt vyžaduje [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) nebo novější, vzhledy RiptOPL build 163 | **RIPGRID** a **RIPFLOW** jsou součástí RIPPS2: není co kopírovat | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), front end pro PS2 | ukaž svůj motiv nebo se zeptej na nějaký ve [vlákně RIPPS2 na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "5ad1eeb7082d": {
   "en": "5ad1eeb7082d",
@@ -153,7 +153,7 @@
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** spustí síť a zeptá se GitHubu, co je v [rolling vydání](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) tohoto repozitáře."
+  "t": "2. **CHECK FOR UPDATES** spustí síť a zeptá se GitHubu, co je v [rolling vydání](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) tohoto repozitáře."
  },
  "72d67fdc908e": {
   "en": "72d67fdc908e",
@@ -173,15 +173,15 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: obrázek každé hry pod mléčným sklem, vedle seznam na čirém skle. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt zrcadlově, seznam vlevo a krabice vpravo. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(vestavěný)*: seznam her ve skle nad pilíři. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: obrázek každé hry pod mléčným sklem, vedle seznam na čirém skle. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt zrcadlově, seznam vlevo a krabice vpravo. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(vestavěný)*: seznam her ve skle nad pilíři. |"
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(vestavěný)*: hry jako proud obalů. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(vestavěný)*: hry jako mřížka dlaždic nad obrázkem vybrané hry.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium z RiptOPL: seznam na antracitu, vybraná hra ve své krabici s diskem. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(vestavěný)*: hry jako proud obalů. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(vestavěný)*: hry jako mřížka dlaždic nad obrázkem vybrané hry.  | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium z RiptOPL: seznam na antracitu, vybraná hra ve své krabici s diskem. |"
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: krabice Korium v karuselu, název nahoře. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: obaly rozložené do vějíře v perspektivě nad mlhovinou. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: rámec PSBBN Flow se seznamem a vybraným obalem. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: krabice Korium v karuselu, název nahoře. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: obaly rozložené do vějíře v perspektivě nad mlhovinou. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: rámec PSBBN Flow se seznamem a vybraným obalem. |"
  },
  "0d16c979ec92": {
   "en": "0d16c979ec92",

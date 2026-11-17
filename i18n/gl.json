@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: as caixas de Korium nun carrusel, co nome enriba. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: as portadas abertas en abano, en perspectiva, sobre unha nebulosa. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: o marco de PSBBN Flow cunha lista e a portada escollida. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: as caixas de Korium nun carrusel, co nome enriba. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: as portadas abertas en abano, en perspectiva, sobre unha nebulosa. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: o marco de PSBBN Flow cunha lista e a portada escollida. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** inicia a rede e pregúntalle a GitHub que hai na [versión rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) deste repositorio."
+  "t": "2. **CHECK FOR UPDATES** inicia a rede e pregúntalle a GitHub que hai na [versión rolling](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) deste repositorio."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Descarga os temas](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; edición 136, 03/11/2026: o nome da fonte sobre a lista coa barra lateral, só Pop In coas categorías arriba; dous ficheiros por tema, `conf_theme.cfg` e `SCR43.png`, o resto é de RIPPS2; unha soa versión, sempre a máis nova) | require [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ou posterior (a súa fonte integrada, insignias, carcasa e marca de espera) | **RIPGRID** e **RIPFLOW** veñen dentro de RIPPS2: nada que copiar | [RIPPS2](https://github.com/akilluminati47/RIPPS2), o front end de PS2 | amosa o teu tema ou pregunta por un no [fío de RIPPS2 en psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Descarga os temas](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; edición 136, 03/11/2026: o nome da fonte sobre a lista coa barra lateral, só Pop In coas categorías arriba; dous ficheiros por tema, `conf_theme.cfg` e `SCR43.png`, o resto é de RIPPS2; unha soa versión, sempre a máis nova) | require [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ou posterior (a súa fonte integrada, insignias, carcasa e marca de espera) | **RIPGRID** e **RIPFLOW** veñen dentro de RIPPS2: nada que copiar | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), o front end de PS2 | amosa o teu tema ou pregunta por un no [fío de RIPPS2 en psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Descarga os temas](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; cada un co seu `.tar`, unha soa versión, sempre a máis nova) | Adapt precisa [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ou posterior, os aspectos de RiptOPL o build 163 | **RIPGRID** e **RIPFLOW** vén integrados en RIPPS2: nada que copiar | [RIPPS2](https://github.com/akilluminati47/RIPPS2), a interface para PS2 | amosa o teu tema ou pregunta por un no [fío de RIPPS2 en psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Descarga os temas](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; cada un co seu `.tar`, unha soa versión, sempre a máis nova) | Adapt precisa [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ou posterior, os aspectos de RiptOPL o build 163 | **RIPGRID** e **RIPFLOW** vén integrados en RIPPS2: nada que copiar | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), a interface para PS2 | amosa o teu tema ou pregunta por un no [fío de RIPPS2 en psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: a arte de cada xogo baixo vidro esmerilado, a lista sobre vidro claro ao lado. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt en espello, a lista á esquerda e a caixa á dereita. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(integrado)*: a lista de xogos en vidro sobre os pilares. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: a arte de cada xogo baixo vidro esmerilado, a lista sobre vidro claro ao lado. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt en espello, a lista á esquerda e a caixa á dereita. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(integrado)*: a lista de xogos en vidro sobre os pilares. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(integrado)*: os xogos coma un fluxo de portadas. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(integrado)*: os xogos nunha grella de mosaicos sobre a arte do xogo escollido. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: o Korium de RiptOPL: a lista sobre carbón, o xogo escollido na súa caixa co disco. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(integrado)*: os xogos coma un fluxo de portadas. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(integrado)*: os xogos nunha grella de mosaicos sobre a arte do xogo escollido. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: o Korium de RiptOPL: a lista sobre carbón, o xogo escollido na súa caixa co disco. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

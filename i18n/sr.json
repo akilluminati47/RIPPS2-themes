@@ -57,7 +57,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Preuzmite teme](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; izdanje 136, 3. 11. 2026: naziv izvora iznad liste sa bočnom trakom, samo Pop In sa kategorijama gore; dve datoteke po temi, `conf_theme.cfg` i `SCR43.png`, sve ostalo je RIPPS2-ovo; jedno izdanje, uvek najnovije) | potreban je [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ili noviji (njegov ugrađeni font, značke, kutija i oznaka čekanja) | **RIPGRID** i **RIPFLOW** su ugrađeni u RIPPS2: ništa za kopiranje | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end za PS2 | pokažite svoju temu ili pitajte o nekoj u [RIPPS2 temi na psx-place-u](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Preuzmite teme](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; izdanje 136, 3. 11. 2026: naziv izvora iznad liste sa bočnom trakom, samo Pop In sa kategorijama gore; dve datoteke po temi, `conf_theme.cfg` i `SCR43.png`, sve ostalo je RIPPS2-ovo; jedno izdanje, uvek najnovije) | potreban je [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ili noviji (njegov ugrađeni font, značke, kutija i oznaka čekanja) | **RIPGRID** i **RIPFLOW** su ugrađeni u RIPPS2: ništa za kopiranje | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), front end za PS2 | pokažite svoju temu ili pitajte o nekoj u [RIPPS2 temi na psx-place-u](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -137,7 +137,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Preuzmite teme](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; svaka u svom `.tar`, jedno izdanje, uvek najnovije) | Adapt traži [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ili noviji, RiptOPL izgledi build 163 | **RIPGRID** i **RIPFLOW** su ugrađeni u RIPPS2: nema šta da se kopira | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end za PS2 | pokažite svoju temu ili pitajte za neku u [RIPPS2 temi na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Preuzmite teme](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; svaka u svom `.tar`, jedno izdanje, uvek najnovije) | Adapt traži [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ili noviji, RiptOPL izgledi build 163 | **RIPGRID** i **RIPFLOW** su ugrađeni u RIPPS2: nema šta da se kopira | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), front end za PS2 | pokažite svoju temu ili pitajte za neku u [RIPPS2 temi na psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "5ad1eeb7082d": {
   "en": "5ad1eeb7082d",
@@ -153,7 +153,7 @@
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** pokreće mrežu i pita GitHub šta je u [rolling izdanju](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) ovog repozitorijuma."
+  "t": "2. **CHECK FOR UPDATES** pokreće mrežu i pita GitHub šta je u [rolling izdanju](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) ovog repozitorijuma."
  },
  "72d67fdc908e": {
   "en": "72d67fdc908e",
@@ -173,15 +173,15 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: slika svake igre pod mat staklom, lista na bistrom staklu pored nje. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt u ogledalu, lista levo i kutija desno. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(ugrađeno)*: lista igara u staklu iznad stubova. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: slika svake igre pod mat staklom, lista na bistrom staklu pored nje. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt u ogledalu, lista levo i kutija desno. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(ugrađeno)*: lista igara u staklu iznad stubova. |"
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(ugrađeno)*: igre kao tok korica. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(ugrađeno)*: igre kao mreža pločica iznad slike izabrane igre.  | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL-ov Korium: lista na antracitu, izabrana igra u svojoj kutiji sa diskom. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(ugrađeno)*: igre kao tok korica. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(ugrađeno)*: igre kao mreža pločica iznad slike izabrane igre.  | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL-ov Korium: lista na antracitu, izabrana igra u svojoj kutiji sa diskom. |"
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Koriumove kutije u vrtešci, naziv na vrhu. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: korice u lepezi u perspektivi iznad magline. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: okvir PSBBN Flowa sa listom i izabranim koricama. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Koriumove kutije u vrtešci, naziv na vrhu. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: korice u lepezi u perspektivi iznad magline. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: okvir PSBBN Flowa sa listom i izabranim koricama. |"
  },
  "0d16c979ec92": {
   "en": "0d16c979ec92",

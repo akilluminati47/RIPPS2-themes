@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: a Korium tokjai körhintán, felül a névvel. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: a borítók legyezőszerűen, perspektívában egy köd felett. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: a PSBBN Flow kerete listával és a kiválasztott borítóval. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: a Korium tokjai körhintán, felül a névvel. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: a borítók legyezőszerűen, perspektívában egy köd felett. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: a PSBBN Flow kerete listával és a kiválasztott borítóval. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. A **CHECK FOR UPDATES** elindítja a hálózatot, és megkérdezi a GitHubot, mi van ennek a repónak a [rolling kiadásában](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling)."
+  "t": "2. A **CHECK FOR UPDATES** elindítja a hálózatot, és megkérdezi a GitHubot, mi van ennek a repónak a [rolling kiadásában](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling)."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Töltsd le a témákat](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; 136. kiadás, 2026. 11. 03.: a forrás neve a lista fölött az oldalsávval, csak Pop In, ha a kategóriák felül vannak; témánként két fájl, `conf_theme.cfg` és `SCR43.png`, minden más a RIPPS2 saját része; egy kiadás, mindig a legújabb) | [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) vagy újabb kell (a beépített betűtípusa, jelvényei, tokja és várakozásjele miatt) | a **RIPGRID** és a **RIPFLOW** be van építve a RIPPS2-be: nincs mit másolni | [RIPPS2](https://github.com/akilluminati47/RIPPS2), a PS2 front end | mutasd meg a témádat, vagy kérdezz egyről [a RIPPS2-szálban a psx-place-en](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Töltsd le a témákat](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; 136. kiadás, 2026. 11. 03.: a forrás neve a lista fölött az oldalsávval, csak Pop In, ha a kategóriák felül vannak; témánként két fájl, `conf_theme.cfg` és `SCR43.png`, minden más a RIPPS2 saját része; egy kiadás, mindig a legújabb) | [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) vagy újabb kell (a beépített betűtípusa, jelvényei, tokja és várakozásjele miatt) | a **RIPGRID** és a **RIPFLOW** be van építve a RIPPS2-be: nincs mit másolni | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), a PS2 front end | mutasd meg a témádat, vagy kérdezz egyről [a RIPPS2-szálban a psx-place-en](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Töltsd le a témákat](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; mindegyik külön `.tar`, egy kiadás, mindig a legújabb) | Az Adapthoz [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) vagy újabb kell, a RiptOPL kinézetekhez build 163 | A **RIPGRID** és a **RIPFLOW** be van építve a RIPPS2-be: nincs mit másolni | [RIPPS2](https://github.com/akilluminati47/RIPPS2), a PS2 front end | mutasd meg a témádat, vagy kérdezz egyről a [RIPPS2 szálban a psx-place-en](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Töltsd le a témákat](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; mindegyik külön `.tar`, egy kiadás, mindig a legújabb) | Az Adapthoz [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) vagy újabb kell, a RiptOPL kinézetekhez build 163 | A **RIPGRID** és a **RIPFLOW** be van építve a RIPPS2-be: nincs mit másolni | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), a PS2 front end | mutasd meg a témádat, vagy kérdezz egyről a [RIPPS2 szálban a psx-place-en](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: minden játék borítója matt üveg alatt, mellette a lista tiszta üvegen. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: az Adapt tükrözve, a lista balra, a tok jobbra. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(beépített)*: a játéklista üvegben az oszlopok felett. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: minden játék borítója matt üveg alatt, mellette a lista tiszta üvegen. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: az Adapt tükrözve, a lista balra, a tok jobbra. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(beépített)*: a játéklista üvegben az oszlopok felett. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(beépített)*: a játékok borítók folyamaként. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(beépített)*: a játékok csempék rácsában, a kiválasztott játék képe fölött. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: a RiptOPL Koriumja: a lista szénszürkén, a kiválasztott játék tokban a lemezzel. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(beépített)*: a játékok borítók folyamaként. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(beépített)*: a játékok csempék rácsában, a kiválasztott játék képe fölött. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: a RiptOPL Koriumja: a lista szénszürkén, a kiválasztott játék tokban a lemezzel. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

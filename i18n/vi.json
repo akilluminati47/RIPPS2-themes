@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: các hộp của Korium trong một vòng quay, tên ở trên cùng. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: các bìa xòe quạt theo phối cảnh trên một tinh vân. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: khung của PSBBN Flow với một danh sách và bìa đang chọn. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: các hộp của Korium trong một vòng quay, tên ở trên cùng. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: các bìa xòe quạt theo phối cảnh trên một tinh vân. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: khung của PSBBN Flow với một danh sách và bìa đang chọn. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** bật mạng và hỏi GitHub xem [bản phát hành rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) của kho này có gì."
+  "t": "2. **CHECK FOR UPDATES** bật mạng và hỏi GitHub xem [bản phát hành rolling](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) của kho này có gì."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Tải các giao diện](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; phiên bản 136, 03/11/2026: tên nguồn phía trên danh sách khi có thanh bên, chỉ Pop In khi danh mục ở trên cùng; hai tệp mỗi giao diện, `conf_theme.cfg` và `SCR43.png`, mọi thứ khác là của RIPPS2; chỉ một bản phát hành, luôn là bản mới nhất) | cần [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) trở lên (phông chữ tích hợp, huy hiệu, hộp đĩa và dấu chờ của nó) | **RIPGRID** và **RIPFLOW** có sẵn trong RIPPS2: không cần sao chép | [RIPPS2](https://github.com/akilluminati47/RIPPS2), giao diện mặt trước cho PS2 | khoe giao diện của bạn hoặc hỏi về một giao diện trong [chủ đề RIPPS2 trên psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Tải các giao diện](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; phiên bản 136, 03/11/2026: tên nguồn phía trên danh sách khi có thanh bên, chỉ Pop In khi danh mục ở trên cùng; hai tệp mỗi giao diện, `conf_theme.cfg` và `SCR43.png`, mọi thứ khác là của RIPPS2; chỉ một bản phát hành, luôn là bản mới nhất) | cần [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) trở lên (phông chữ tích hợp, huy hiệu, hộp đĩa và dấu chờ của nó) | **RIPGRID** và **RIPFLOW** có sẵn trong RIPPS2: không cần sao chép | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), giao diện mặt trước cho PS2 | khoe giao diện của bạn hoặc hỏi về một giao diện trong [chủ đề RIPPS2 trên psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Tải các theme](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; mỗi theme một `.tar` riêng, một bản phát hành, luôn là bản mới nhất) | Adapt cần [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) trở lên, giao diện RiptOPL cần build 163 | **RIPGRID** và **RIPFLOW** có sẵn trong RIPPS2: không cần chép gì | [RIPPS2](https://github.com/akilluminati47/RIPPS2), giao diện cho PS2 | khoe theme của bạn hoặc hỏi về một theme trong [chủ đề RIPPS2 trên psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Tải các theme](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; mỗi theme một `.tar` riêng, một bản phát hành, luôn là bản mới nhất) | Adapt cần [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) trở lên, giao diện RiptOPL cần build 163 | **RIPGRID** và **RIPFLOW** có sẵn trong RIPPS2: không cần chép gì | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), giao diện cho PS2 | khoe theme của bạn hoặc hỏi về một theme trong [chủ đề RIPPS2 trên psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: ảnh của mỗi game dưới lớp kính mờ, danh sách trên kính trong suốt bên cạnh. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt lật gương: danh sách bên trái, hộp bên phải. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(có sẵn)*: danh sách game bằng kính phía trên các cột trụ. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: ảnh của mỗi game dưới lớp kính mờ, danh sách trên kính trong suốt bên cạnh. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt lật gương: danh sách bên trái, hộp bên phải. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(có sẵn)*: danh sách game bằng kính phía trên các cột trụ. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(có sẵn)*: các game như một dòng chảy bìa. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(có sẵn)*: các game như lưới ô vuông phía trên ảnh của game đang chọn. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium của RiptOPL: danh sách trên nền than, game đang chọn trong hộp cùng đĩa. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(có sẵn)*: các game như một dòng chảy bìa. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(có sẵn)*: các game như lưới ô vuông phía trên ảnh của game đang chọn. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium của RiptOPL: danh sách trên nền than, game đang chọn trong hộp cùng đĩa. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: kutitë e Korium në një karusel, emri sipër. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: kopertinat e hapura në erashkë, në perspektivë, mbi një mjegullnajë. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: kuadri i PSBBN Flow me një listë dhe kopertinën e zgjedhur. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: kutitë e Korium në një karusel, emri sipër. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: kopertinat e hapura në erashkë, në perspektivë, mbi një mjegullnajë. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: kuadri i PSBBN Flow me një listë dhe kopertinën e zgjedhur. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** nis rrjetin dhe i pyet GitHub çfarë ka në [botimin rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) të këtij depoje."
+  "t": "2. **CHECK FOR UPDATES** nis rrjetin dhe i pyet GitHub çfarë ka në [botimin rolling](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) të këtij depoje."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Shkarko temat](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; botimi 136, 03.11.2026: emri i burimit mbi listë me shiritin anësor, vetëm Pop In me kategoritë sipër; dy skedarë për temë, `conf_theme.cfg` dhe `SCR43.png`, gjithçka tjetër është e RIPPS2; një botim, gjithmonë më i riu) | kërkon [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ose më të ri (shkronjën e integruar, distinktivët, kutinë dhe shenjën e pritjes) | **RIPGRID** dhe **RIPFLOW** janë të integruara në RIPPS2: asgjë për të kopjuar | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end-i i PS2 | trego temën tënde ose pyet për një në [temën e RIPPS2 në psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Shkarko temat](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; botimi 136, 03.11.2026: emri i burimit mbi listë me shiritin anësor, vetëm Pop In me kategoritë sipër; dy skedarë për temë, `conf_theme.cfg` dhe `SCR43.png`, gjithçka tjetër është e RIPPS2; një botim, gjithmonë më i riu) | kërkon [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ose më të ri (shkronjën e integruar, distinktivët, kutinë dhe shenjën e pritjes) | **RIPGRID** dhe **RIPFLOW** janë të integruara në RIPPS2: asgjë për të kopjuar | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), front end-i i PS2 | trego temën tënde ose pyet për një në [temën e RIPPS2 në psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Shkarko temat](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; secila me `.tar` të vet, një botim, gjithmonë më i riu) | Adapt kërkon [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) ose më të ri, pamjet e RiptOPL build 163 | **RIPGRID** dhe **RIPFLOW** janë të integruara në RIPPS2: s'ka çfarë të kopjosh | [RIPPS2](https://github.com/akilluminati47/RIPPS2), ndërfaqja e PS2 | trego temën tënde ose pyet për një në [temën e RIPPS2 në psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Shkarko temat](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; secila me `.tar` të vet, një botim, gjithmonë më i riu) | Adapt kërkon [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) ose më të ri, pamjet e RiptOPL build 163 | **RIPGRID** dhe **RIPFLOW** janë të integruara në RIPPS2: s'ka çfarë të kopjosh | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), ndërfaqja e PS2 | trego temën tënde ose pyet për një në [temën e RIPPS2 në psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: arti i çdo loje nën xham të mjegullt, lista në xham të pastër pranë tij. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt i pasqyruar, lista majtas dhe kutia djathtas. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(e integruar)*: lista e lojërave në xham mbi shtyllat. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: arti i çdo loje nën xham të mjegullt, lista në xham të pastër pranë tij. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt i pasqyruar, lista majtas dhe kutia djathtas. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(e integruar)*: lista e lojërave në xham mbi shtyllat. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(e integruar)*: lojërat si një rrjedhë kopertinash. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(e integruar)*: lojërat si një rrjetë pllakash mbi artin e lojës së zgjedhur. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium i RiptOPL: lista mbi qymyr, loja e zgjedhur në kutinë e saj me diskun. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(e integruar)*: lojërat si një rrjedhë kopertinash. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(e integruar)*: lojërat si një rrjetë pllakash mbi artin e lojës së zgjedhur. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium i RiptOPL: lista mbi qymyr, loja e zgjedhur në kutinë e saj me diskun. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

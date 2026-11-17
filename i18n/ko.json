@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Korium의 케이스를 회전목마로, 이름은 위에. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: 커버를 성운 위에 원근감 있게 부채꼴로 펼친 모습. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: PSBBN Flow의 틀에 목록과 선택한 커버. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: Korium의 케이스를 회전목마로, 이름은 위에. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: 커버를 성운 위에 원근감 있게 부채꼴로 펼친 모습. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: PSBBN Flow의 틀에 목록과 선택한 커버. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES**는 네트워크를 시작하고 이 저장소의 [rolling 릴리스](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling)에 무엇이 있는지 GitHub에 묻습니다."
+  "t": "2. **CHECK FOR UPDATES**는 네트워크를 시작하고 이 저장소의 [rolling 릴리스](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling)에 무엇이 있는지 GitHub에 묻습니다."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[테마 다운로드](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; 에디션 136, 2026/11/03: 사이드바에서는 소스 이름을 목록 위에도, 카테고리가 위에 있을 때는 Pop In만; 테마마다 `conf_theme.cfg`와 `SCR43.png` 두 파일, 나머지는 모두 RIPPS2 자체의 것; 릴리스는 하나, 항상 최신) | [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 이상 필요(내장 글꼴, 배지, 케이스, 대기 표시 때문) | **RIPGRID**와 **RIPFLOW**는 RIPPS2에 내장: 복사할 것 없음 | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2 프런트엔드 | 테마를 보여 주거나 질문하려면 [psx-place의 RIPPS2 스레드](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)로"
+  "t": "> **[테마 다운로드](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; 에디션 136, 2026/11/03: 사이드바에서는 소스 이름을 목록 위에도, 카테고리가 위에 있을 때는 Pop In만; 테마마다 `conf_theme.cfg`와 `SCR43.png` 두 파일, 나머지는 모두 RIPPS2 자체의 것; 릴리스는 하나, 항상 최신) | [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) 이상 필요(내장 글꼴, 배지, 케이스, 대기 표시 때문) | **RIPGRID**와 **RIPFLOW**는 RIPPS2에 내장: 복사할 것 없음 | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), PS2 프런트엔드 | 테마를 보여 주거나 질문하려면 [psx-place의 RIPPS2 스레드](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)로"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[테마 다운로드](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; 각각 별도의 `.tar`, 릴리스는 하나, 항상 최신) | Adapt는 [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 이상이, RiptOPL 룩은 build 163이 필요 | **RIPGRID**와 **RIPFLOW**는 RIPPS2에 내장: 복사할 것 없음 | [RIPPS2](https://github.com/akilluminati47/RIPPS2), PS2 프런트엔드 | 내 테마를 보여 주거나 궁금한 점은 [psx-place의 RIPPS2 글](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)에 남기세요"
+  "t": "> **[테마 다운로드](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; 각각 별도의 `.tar`, 릴리스는 하나, 항상 최신) | Adapt는 [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) 이상이, RiptOPL 룩은 build 163이 필요 | **RIPGRID**와 **RIPFLOW**는 RIPPS2에 내장: 복사할 것 없음 | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), PS2 프런트엔드 | 내 테마를 보여 주거나 궁금한 점은 [psx-place의 RIPPS2 글](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)에 남기세요"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: 각 게임의 아트가 젖빛 유리 아래에, 목록은 그 옆 투명 유리 위에. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt를 좌우 반전한 것: 목록은 왼쪽, 케이스는 오른쪽. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(내장)*: 기둥 위 유리에 놓인 게임 목록. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: 각 게임의 아트가 젖빛 유리 아래에, 목록은 그 옆 투명 유리 위에. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt를 좌우 반전한 것: 목록은 왼쪽, 케이스는 오른쪽. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(내장)*: 기둥 위 유리에 놓인 게임 목록. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(내장)*: 게임을 커버의 흐름으로 표시. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(내장)*: 선택한 게임의 아트 위에 게임을 타일 격자로 표시. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL의 Korium: 목록은 숯색 위에, 선택한 게임은 디스크가 든 케이스 안에. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(내장)*: 게임을 커버의 흐름으로 표시. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(내장)*: 선택한 게임의 아트 위에 게임을 타일 격자로 표시. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: RiptOPL의 Korium: 목록은 숯색 위에, 선택한 게임은 디스크가 든 케이스 안에. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: cutiile Korium într-un carusel, numele deasupra. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: coperțile desfăcute în evantai, în perspectivă, peste o nebuloasă. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: cadrul PSBBN Flow cu o listă și coperta aleasă. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**: cutiile Korium într-un carusel, numele deasupra. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**: coperțile desfăcute în evantai, în perspectivă, peste o nebuloasă. | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**: cadrul PSBBN Flow cu o listă și coperta aleasă. |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** pornește rețeaua și întreabă GitHub ce se află în [versiunea rolling](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) a acestui depozit."
+  "t": "2. **CHECK FOR UPDATES** pornește rețeaua și întreabă GitHub ce se află în [versiunea rolling](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) a acestui depozit."
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[Descarcă temele](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx; ediția 136, 03.11.2026: numele sursei deasupra listei cu bara laterală, doar Pop In cu categoriile sus; două fișiere pe temă, `conf_theme.cfg` și `SCR43.png`, restul e al RIPPS2; o singură versiune, mereu cea mai nouă) | necesită [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) sau mai nou (fontul integrat, insignele, carcasa și semnul de așteptare) | **RIPGRID** și **RIPFLOW** sunt integrate în RIPPS2: nimic de copiat | [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end-ul pentru PS2 | arată-ți tema sau întreabă de una în [firul RIPPS2 de pe psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Descarcă temele](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx; ediția 136, 03.11.2026: numele sursei deasupra listei cu bara laterală, doar Pop In cu categoriile sus; două fișiere pe temă, `conf_theme.cfg` și `SCR43.png`, restul e al RIPPS2; o singură versiune, mereu cea mai nouă) | necesită [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) sau mai nou (fontul integrat, insignele, carcasa și semnul de așteptare) | **RIPGRID** și **RIPFLOW** sunt integrate în RIPPS2: nimic de copiat | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), front end-ul pentru PS2 | arată-ți tema sau întreabă de una în [firul RIPPS2 de pe psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[Descarcă temele](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; fiecare cu `.tar` propriu, o singură versiune, mereu cea mai nouă) | Adapt cere [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) sau mai nou, aspectele RiptOPL cer build 163 | **RIPGRID** și **RIPFLOW** sunt încorporate în RIPPS2: nu ai ce copia | [RIPPS2](https://github.com/akilluminati47/RIPPS2), interfața PS2 | arată-ți tema sau întreabă despre una în [firul RIPPS2 de pe psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[Descarcă temele](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt, Adapt Rx, Korium, Korium Coverflow, PSBBN Flow, PSBBN List; fiecare cu `.tar` propriu, o singură versiune, mereu cea mai nouă) | Adapt cere [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) sau mai nou, aspectele RiptOPL cer build 163 | **RIPGRID** și **RIPFLOW** sunt încorporate în RIPPS2: nu ai ce copia | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), interfața PS2 | arată-ți tema sau întreabă despre una în [firul RIPPS2 de pe psx-place](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: arta fiecărui joc sub sticlă mată, lista pe sticlă transparentă alături. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt în oglindă, lista în stânga și cutia în dreapta. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(încorporată)*: lista de jocuri în sticlă peste piloni. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**: arta fiecărui joc sub sticlă mată, lista pe sticlă transparentă alături. | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**: Adapt în oglindă, lista în stânga și cutia în dreapta. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(încorporată)*: lista de jocuri în sticlă peste piloni. |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(încorporată)*: jocurile ca un șir de coperți. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(încorporată)*: jocurile ca o grilă de dale peste arta jocului ales. | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium de la RiptOPL: lista pe cărbune, jocul ales în cutia lui, cu discul. |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(încorporată)*: jocurile ca un șir de coperți. | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(încorporată)*: jocurile ca o grilă de dale peste arta jocului ales. | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**: Korium de la RiptOPL: lista pe cărbune, jocul ales în cutia lui, cu discul. |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

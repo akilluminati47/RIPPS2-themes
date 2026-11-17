@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**： Koriumのケースをカルーセルで表示し、名前を上に。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**： カバーを星雲の上に遠近法で扇状に広げた表示。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**： PSBBN Flowのフレームに、リストと選んだカバー。 |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**： Koriumのケースをカルーセルで表示し、名前を上に。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**： カバーを星雲の上に遠近法で扇状に広げた表示。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**： PSBBN Flowのフレームに、リストと選んだカバー。 |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** はネットワークを開始し、このリポジトリの [rollingリリース](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) に何があるかをGitHubに問い合わせます。"
+  "t": "2. **CHECK FOR UPDATES** はネットワークを開始し、このリポジトリの [rollingリリース](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) に何があるかをGitHubに問い合わせます。"
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[テーマをダウンロード](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)**（Adapt、Adapt Rx。エディション 136、2026/11/03：サイドバーではソース名をリストの上にも表示し、カテゴリが上に並ぶときは Pop In のみにに。テーマごとに `conf_theme.cfg` と `SCR43.png` の 2 ファイル、それ以外はすべて RIPPS2 側のもの。リリースは一つ、常に最新） | [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 以降が必要（内蔵フォント、バッジ、ケース、待機マークのため） | **RIPGRID** と **RIPFLOW** は RIPPS2 に内蔵：コピー不要 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)、PS2 フロントエンド | 自分のテーマを見せたり、質問したりは [psx-place の RIPPS2 スレッド](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)へ"
+  "t": "> **[テーマをダウンロード](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)**（Adapt、Adapt Rx。エディション 136、2026/11/03：サイドバーではソース名をリストの上にも表示し、カテゴリが上に並ぶときは Pop In のみにに。テーマごとに `conf_theme.cfg` と `SCR43.png` の 2 ファイル、それ以外はすべて RIPPS2 側のもの。リリースは一つ、常に最新） | [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) 以降が必要（内蔵フォント、バッジ、ケース、待機マークのため） | **RIPGRID** と **RIPFLOW** は RIPPS2 に内蔵：コピー不要 | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)、PS2 フロントエンド | 自分のテーマを見せたり、質問したりは [psx-place の RIPPS2 スレッド](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)へ"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[テーマをダウンロード](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt、Adapt Rx、Korium、Korium Coverflow、PSBBN Flow、PSBBN List。それぞれ個別の `.tar`、リリースは1つで常に最新) | Adaptには [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 以降、RiptOPLの見た目にはbuild 163が必要 | **RIPGRID** と **RIPFLOW** はRIPPS2に内蔵: コピー不要 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)、PS2のフロントエンド | 自作テーマの紹介や質問は [psx-placeのRIPPS2スレッド](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) へ"
+  "t": "> **[テーマをダウンロード](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt、Adapt Rx、Korium、Korium Coverflow、PSBBN Flow、PSBBN List。それぞれ個別の `.tar`、リリースは1つで常に最新) | Adaptには [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) 以降、RiptOPLの見た目にはbuild 163が必要 | **RIPGRID** と **RIPFLOW** はRIPPS2に内蔵: コピー不要 | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)、PS2のフロントエンド | 自作テーマの紹介や質問は [psx-placeのRIPPS2スレッド](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/) へ"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**： 各ゲームのアートをすりガラスの下に、リストを隣の透明なガラスに。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**： Adaptを反転したもの。リストは左、ケースは右。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(内蔵)*： 柱の上のガラスにゲームリスト。 |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**： 各ゲームのアートをすりガラスの下に、リストを隣の透明なガラスに。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**： Adaptを反転したもの。リストは左、ケースは右。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(内蔵)*： 柱の上のガラスにゲームリスト。 |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(内蔵)*： ゲームをカバーの流れとして表示。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(内蔵)*： 選んだゲームのアートの上に、ゲームをタイルのグリッドとして表示。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**： RiptOPLのKorium。リストは炭色の上、選んだゲームはディスク付きのケースに入った状態。 |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(内蔵)*： ゲームをカバーの流れとして表示。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(内蔵)*： 選んだゲームのアートの上に、ゲームをタイルのグリッドとして表示。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**： RiptOPLのKorium。リストは炭色の上、選んだゲームはディスク付きのケースに入った状態。 |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",

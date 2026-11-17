@@ -17,11 +17,11 @@
  },
  "1988b4347dab": {
   "en": "1988b4347dab",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**： Korium 的盒子排成转盘，名称在上方。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**： 封面在星云之上以透视方式扇形展开。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**： PSBBN Flow 的框架，配有列表和所选封面。 |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-korium-coverflow.gif\" alt=\"Korium Coverflow\"> **Korium Coverflow**： Korium 的盒子排成转盘，名称在上方。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-flow.gif\" alt=\"PSBBN Flow\"> **PSBBN Flow**： 封面在星云之上以透视方式扇形展开。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-psbbn-list.gif\" alt=\"PSBBN List\"> **PSBBN List**： PSBBN Flow 的框架，配有列表和所选封面。 |"
  },
  "19cb5eb726ab": {
   "en": "19cb5eb726ab",
-  "t": "2. **CHECK FOR UPDATES** 启动网络，并向 GitHub 询问本仓库的 [rolling 发布版](https://github.com/akilluminati47/RIPPS2-themes/releases/tag/rolling) 里有什么。"
+  "t": "2. **CHECK FOR UPDATES** 启动网络，并向 GitHub 询问本仓库的 [rolling 发布版](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/rolling) 里有什么。"
  },
  "1a94fa398820": {
   "en": "1a94fa398820",
@@ -97,7 +97,7 @@
  },
  "6bf7262dba7d": {
   "en": "6bf7262dba7d",
-  "t": "> **[下载主题](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)**（Adapt、Adapt Rx；第 136 版，2026/11/03：有侧边栏时来源名称也显示在列表上方，类别在顶部时只弹出显示；每个主题两个文件，`conf_theme.cfg` 和 `SCR43.png`，其余都是 RIPPS2 自带；只有一个发布，始终是最新） | 需要 [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 或更新（用到它内置的字体、徽章、游戏盒和等待标记） | **RIPGRID** 和 **RIPFLOW** 内置于 RIPPS2：无需复制 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)，PS2 前端 | 展示你的主题或提问，请到 [psx-place 上的 RIPPS2 帖子](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[下载主题](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)**（Adapt、Adapt Rx；第 136 版，2026/11/03：有侧边栏时来源名称也显示在列表上方，类别在顶部时只弹出显示；每个主题两个文件，`conf_theme.cfg` 和 `SCR43.png`，其余都是 RIPPS2 自带；只有一个发布，始终是最新） | 需要 [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) 或更新（用到它内置的字体、徽章、游戏盒和等待标记） | **RIPGRID** 和 **RIPFLOW** 内置于 RIPPS2：无需复制 | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)，PS2 前端 | 展示你的主题或提问，请到 [psx-place 上的 RIPPS2 帖子](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "6c11c02cd8ed": {
   "en": "6c11c02cd8ed",
@@ -121,7 +121,7 @@
  },
  "7b6e9686e647": {
   "en": "7b6e9686e647",
-  "t": "> **[下载主题](https://github.com/akilluminati47/RIPPS2-themes/releases/latest)** (Adapt、Adapt Rx、Korium、Korium Coverflow、PSBBN Flow、PSBBN List；各有独立的 `.tar`，只有一个发布版，永远是最新的) | Adapt 需要 [RIPPS2 build 115](https://github.com/akilluminati47/RIPPS2/releases/latest) 或更新版本，RiptOPL 外观需要 build 163 | **RIPGRID** 和 **RIPFLOW** 已内置于 RIPPS2：无需复制 | [RIPPS2](https://github.com/akilluminati47/RIPPS2)，PS2 前端 | 展示你的主题或提问，请到 [psx-place 上的 RIPPS2 帖子](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
+  "t": "> **[下载主题](https://gitlab.com/akilluminati247/RIPPS2-themes/-/releases/permalink/latest)** (Adapt、Adapt Rx、Korium、Korium Coverflow、PSBBN Flow、PSBBN List；各有独立的 `.tar`，只有一个发布版，永远是最新的) | Adapt 需要 [RIPPS2 build 115](https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest) 或更新版本，RiptOPL 外观需要 build 163 | **RIPGRID** 和 **RIPFLOW** 已内置于 RIPPS2：无需复制 | [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)，PS2 前端 | 展示你的主题或提问，请到 [psx-place 上的 RIPPS2 帖子](https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/)"
  },
  "7c8d89712946": {
   "en": "7c8d89712946",
@@ -185,7 +185,7 @@
  },
  "d43a4d62d89f": {
   "en": "d43a4d62d89f",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**： 每款游戏的图片在磨砂玻璃下，列表在旁边的透明玻璃上。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**： Adapt 的镜像：列表在左，盒子在右。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(内置)*： 游戏列表在立柱之上的玻璃里。 |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt.gif\" alt=\"Adapt\"> **Adapt**： 每款游戏的图片在磨砂玻璃下，列表在旁边的透明玻璃上。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-adapt-rx.gif\" alt=\"Adapt Rx\"> **Adapt Rx**： Adapt 的镜像：列表在左，盒子在右。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripps2.gif\" alt=\"RIPPS2\"> **RIPPS2** *(内置)*： 游戏列表在立柱之上的玻璃里。 |"
  },
  "d57cf0047328": {
   "en": "d57cf0047328",
@@ -205,7 +205,7 @@
  },
  "eef41305fca9": {
   "en": "eef41305fca9",
-  "t": "| <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(内置)*： 游戏以封面流的形式排列。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(内置)*： 游戏以磁贴网格的形式排列在所选游戏的图片之上。 | <img src=\"https://raw.githubusercontent.com/akilluminati47/RIPPS2/main/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**： RiptOPL 的 Korium：列表在炭灰色上，所选游戏连同光盘在它的盒子里。 |"
+  "t": "| <img src=\"https://ripps2.pages.dev/media/themes/theme-ripflow.gif\" alt=\"RIPFLOW\"> **RIPFLOW** *(内置)*： 游戏以封面流的形式排列。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-ripgrid.gif\" alt=\"RIPGRID\"> **RIPGRID** *(内置)*： 游戏以磁贴网格的形式排列在所选游戏的图片之上。 | <img src=\"https://ripps2.pages.dev/media/themes/theme-korium.gif\" alt=\"Korium\"> **Korium**： RiptOPL 的 Korium：列表在炭灰色上，所选游戏连同光盘在它的盒子里。 |"
  },
  "f318ec5e2455": {
   "en": "f318ec5e2455",
